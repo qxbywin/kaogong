@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-28",
-  "time": "21:03",
-  "generatedAt": "2026-11-28T21:03:36.896Z",
-  "source_summary": "中国新闻网(30) · 百度热搜(56)",
+  "date": "2026-11-29",
+  "time": "02:17",
+  "generatedAt": "2026-11-29T02:17:54.146Z",
+  "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
+      "title": "金观平：稳资本市场就是稳发展大局",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -16,8 +16,18 @@
       ]
     },
     {
-      "title": "国际乒联成都混团世界杯签表出炉",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
+      "title": "福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739497.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026年海上丝绸之路国际文化旅游节在福州开幕",
+      "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739490.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,28 +36,18 @@
       ]
     },
     {
-      "title": "美国媒体人：中国电动汽车何以领跑全球？",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "title": "西安交通大学举办第八届“金色梧桐节”",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739488.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "高交会观察：AI技术成果迭代升级 加速场景落地",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml",
+      "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739494.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -56,19 +56,49 @@
       ]
     },
     {
-      "title": "双奥文化进校园活动走进北京科技大学",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739437.shtml",
+      "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中央文献翻译与研究研讨会专家谈：以“译”为桥，融通中外",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739436.shtml",
+      "title": "美国纽约举行第100届梅西百货感恩节大游行",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211908.shtml",
       "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "30万亿市场大调整：大额存单10万能买",
+      "url": "https://www.baidu.com/s?wd=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "梅朗雄：不会帮美国人对付中国人",
+      "url": "https://www.baidu.com/s?wd=%E6%A2%85%E6%9C%97%E9%9B%84%EF%BC%9A%E4%B8%8D%E4%BC%9A%E5%B8%AE%E7%BE%8E%E5%9B%BD%E4%BA%BA%E5%AF%B9%E4%BB%98%E4%B8%AD%E5%9B%BD%E4%BA%BA",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "这次的国务院常务会议很不寻常",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%99%E6%AC%A1%E7%9A%84%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%B8%B8%E5%8A%A1%E4%BC%9A%E8%AE%AE%E5%BE%88%E4%B8%8D%E5%AF%BB%E5%B8%B8",
+      "source": "百度热搜",
       "cat": "policy",
       "score": 1,
       "exams": [
@@ -76,9 +106,19 @@
       ]
     },
     {
-      "title": "助力海洋文化产业培育 第三届新时代海洋文化建设论坛举行",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739433.shtml",
-      "source": "中国新闻网",
+      "title": "宇树机器人杀进美国达人秀总决赛",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "26年首次大修 存贷款利率新规来了",
+      "url": "https://www.baidu.com/s?wd=26%E5%B9%B4%E9%A6%96%E6%AC%A1%E5%A4%A7%E4%BF%AE+%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86",
+      "source": "百度热搜",
       "cat": "economy",
       "score": 1,
       "exams": [
@@ -96,8 +136,8 @@
       ]
     },
     {
-      "title": "胡锡进谈冯骥AI观点敲响警钟",
-      "url": "https://www.baidu.com/s?wd=%E8%83%A1%E9%94%A1%E8%BF%9B%E8%B0%88%E5%86%AF%E9%AA%A5AI%E8%A7%82%E7%82%B9%E6%95%B2%E5%93%8D%E8%AD%A6%E9%92%9F",
+      "title": "巴航天员见证中国空间站换班",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E8%A7%81%E8%AF%81%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E6%8D%A2%E7%8F%AD",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -106,68 +146,8 @@
       ]
     },
     {
-      "title": "法国已陷入经济衰退",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E5%B7%B2%E9%99%B7%E5%85%A5%E7%BB%8F%E6%B5%8E%E8%A1%B0%E9%80%80",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "俄罗斯堪察加半岛发生6.8级地震",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%A0%AA%E5%AF%9F%E5%8A%A0%E5%8D%8A%E5%B2%9B%E5%8F%91%E7%94%9F6.8%E7%BA%A7%E5%9C%B0%E9%9C%87",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "官方通报民办小学“卖惨骗捐”",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E6%B0%91%E5%8A%9E%E5%B0%8F%E5%AD%A6%E2%80%9C%E5%8D%96%E6%83%A8%E9%AA%97%E6%8D%90%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中央纪委国家监委网站：过去一周，5名中管干部被公布接受审查调查或受到处分，要继续保持惩治腐败高压态势，决不让腐败分子有藏身之地",
-      "url": "http://baijiahao.baidu.com/s?id=1883060416848408763",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "乒乓球重磅消息！30岁副队长梁靖崑将要留洋，登陆俄罗斯联赛，国乒已有22人海外征战",
-      "url": "http://baijiahao.baidu.com/s?id=1883073128846464613",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "国考"
-      ]
-    },
-    {
-      "title": "美方被曝正施压以色列落实加沙停火协议",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+      "title": "冬季寒潮来袭 这份预防冻伤和冻伤正确处理方法请收藏↓",
+      "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739506.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +156,8 @@
       ]
     },
     {
-      "title": "中国队晋级2027年世界棒球12强赛正赛",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
+      "title": "2026-2027羽超联赛常规赛：厦门银行胜瑞昌李宁羽球学院",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739493.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +166,8 @@
       ]
     },
     {
-      "title": "水利部：强化防范应对极端性水旱灾害",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
+      "title": "新疆伊宁六星街：奏响民族团结最美和声",
+      "url": "https://www.chinanews.com.cn/mz/2026/11-29/10739503.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +176,8 @@
       ]
     },
     {
-      "title": "香港举行2026年度勋衔颁授典礼 3人获颁大紫荆勋章",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
+      "title": "校园限定美景 东南大学“最美200米”梧桐景观如约登场",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739495.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +186,8 @@
       ]
     },
     {
-      "title": "2027澳网亚太区外卡赛收官 施晗斩获女单正赛外卡",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
+      "title": "还在“趁热吃”？餐桌上这个习惯，或是食管癌推手！",
+      "url": "https://www.chinanews.com.cn/life/2026/11-29/10739501.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +196,8 @@
       ]
     },
     {
-      "title": "福州海丝文旅合作再拓新圈",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
+      "title": "历时10年编纂 《岭南园林》丛书出版发布",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739500.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +206,8 @@
       ]
     },
     {
-      "title": "从“临居”到“邻居”：“旅居云南”有了新内涵",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739450.shtml",
+      "title": "前十个月物流需求向新 新动能支撑明显",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +216,28 @@
       ]
     },
     {
-      "title": "如何“树”立美丽云南新形象",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739449.shtml",
+      "title": "“双子星”联盟AE18航线首航厦门港",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739498.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "20家海外华文媒体代表踏访南方丝路侨乡 解码和顺侨韵",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739492.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "广西古镇腊味飘香 游客寻味“舌尖上的乡愁”",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739489.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
