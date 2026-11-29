@@ -1,13 +1,23 @@
 {
   "date": "2026-11-29",
-  "time": "10:39",
-  "generatedAt": "2026-11-29T10:39:28.438Z",
+  "time": "19:25",
+  "generatedAt": "2026-11-29T19:25:21.230Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "国际乒联混团世界杯：中国香港队战胜瑞典队",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739673.shtml",
+      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -16,8 +26,8 @@
       ]
     },
     {
-      "title": "学界聚首西安 共探中亚与环里海区域发展新路径",
-      "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739625.shtml",
+      "title": "成都混团世界杯开赛 国际乒联主席谈赛制发展与赛事前景",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739766.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,28 +36,8 @@
       ]
     },
     {
-      "title": "2026中国（广西）—东盟心血管病学术会议在南宁举行",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-29/10739614.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "湖北成立联合调查组 对公安县丹水河受污染情况展开调查",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739658.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（经济观察）一条运河的流量，如何变成广西的产业增量？",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739643.shtml",
+      "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,29 +46,9 @@
       ]
     },
     {
-      "title": "俄军一夜击落1017架乌克兰无人机",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%86%9B%E4%B8%80%E5%A4%9C%E5%87%BB%E8%90%BD1017%E6%9E%B6%E4%B9%8C%E5%85%8B%E5%85%B0%E6%97%A0%E4%BA%BA%E6%9C%BA",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国大使馆发声 “四问”美国大使",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E9%A6%86%E5%8F%91%E5%A3%B0+%E2%80%9C%E5%9B%9B%E9%97%AE%E2%80%9D%E7%BE%8E%E5%9B%BD%E5%A4%A7%E4%BD%BF",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“AI股神”167页内部信曝光",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9CAI%E8%82%A1%E7%A5%9E%E2%80%9D167%E9%A1%B5%E5%86%85%E9%83%A8%E4%BF%A1%E6%9B%9D%E5%85%89",
-      "source": "百度热搜",
+      "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+      "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
       "exams": [
@@ -86,10 +56,80 @@
       ]
     },
     {
-      "title": "一碗面闯出百亿大产业",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%A2%97%E9%9D%A2%E9%97%AF%E5%87%BA%E7%99%BE%E4%BA%BF%E5%A4%A7%E4%BA%A7%E4%B8%9A",
+      "title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "广西河池推出AI“数字三姐”开展精准普法",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "乡村振兴“好样子”",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "民生服务守护“一老一小”",
+      "url": "https://www.baidu.com/s?wd=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "投资千万元饮水工程没通水",
+      "url": "https://www.baidu.com/s?wd=%E6%8A%95%E8%B5%84%E5%8D%83%E4%B8%87%E5%85%83%E9%A5%AE%E6%B0%B4%E5%B7%A5%E7%A8%8B%E6%B2%A1%E9%80%9A%E6%B0%B4",
       "source": "百度热搜",
       "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "女子买养老保险发现两平台金额不一样",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B9%B0%E5%85%BB%E8%80%81%E4%BF%9D%E9%99%A9%E5%8F%91%E7%8E%B0%E4%B8%A4%E5%B9%B3%E5%8F%B0%E9%87%91%E9%A2%9D%E4%B8%8D%E4%B8%80%E6%A0%B7",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "人民日报发文定调资本市场",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%8F%91%E6%96%87%E5%AE%9A%E8%B0%83%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "东风着陆场将首次迎回外籍航天员",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E9%A3%8E%E7%9D%80%E9%99%86%E5%9C%BA%E5%B0%86%E9%A6%96%E6%AC%A1%E8%BF%8E%E5%9B%9E%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98",
+      "source": "百度热搜",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -106,8 +146,8 @@
       ]
     },
     {
-      "title": "尘封多年“法帖之祖”迎新展陈空间 肃府本刻石亮相甘博",
-      "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739679.shtml",
+      "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -116,8 +156,8 @@
       ]
     },
     {
-      "title": "巴基斯坦宣布：向沙特阿拉伯派遣部队",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml",
+      "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +166,8 @@
       ]
     },
     {
-      "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739682.shtml",
+      "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +176,8 @@
       ]
     },
     {
-      "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739688.shtml",
+      "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +186,8 @@
       ]
     },
     {
-      "title": "再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml",
+      "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
+      "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +196,8 @@
       ]
     },
     {
-      "title": "巴基斯坦军方宣布向沙特阿拉伯派兵",
-      "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739662.shtml",
+      "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +206,8 @@
       ]
     },
     {
-      "title": "香港学生代表参观抗战馆、卢沟桥",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211967.shtml",
+      "title": "广西第十一届残运会暨第六届特奥会首金诞生",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +216,8 @@
       ]
     },
     {
-      "title": "用旋律讲述青春故事 中美青年音乐人齐聚重庆共创音乐作品",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739631.shtml",
+      "title": "【百万庄小课堂】冰雪季当心：寒冷环境警惕代谢“收支错位”",
+      "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +226,8 @@
       ]
     },
     {
-      "title": "专家学者江西南昌共探国家生态文明试验区建设",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739627.shtml",
+      "title": "圭亚那：在“世界针灸周”遇见“中国”",
+      "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,48 +236,8 @@
       ]
     },
     {
-      "title": "“三能杭警”汇聚热血力量：以平凡之举，托举生命之重",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739621.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“穗商百姓提案”联络站共建启动 穗商同心献良策",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739612.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026年全国大众冰雪季暨湖南省百万人上冰活动在长沙启幕",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739604.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739660.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西谋划五年新局：五个关键词勾勒八桂未来",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739647.shtml",
+      "title": "短道速滑世巡赛上海站收官 荷兰队获5金成最大赢家",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
