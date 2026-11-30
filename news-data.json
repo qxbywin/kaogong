@@ -1,14 +1,44 @@
 {
   "date": "2026-11-30",
-  "time": "02:01",
-  "generatedAt": "2026-11-30T02:01:21.599Z",
+  "time": "11:53",
+  "generatedAt": "2026-11-30T11:53:19.402Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "美国通胀的火，烧到黄金身上",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739841.shtml",
+      "title": "10月中国新能源重卡市场渗透率达57%",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740216.shtml",
       "source": "中国新闻网",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "第十届中国金融科技学年会（2026）在深圳举行",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740214.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "武汉警方通报新能源车撞入无印良品",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E6%92%9E%E5%85%A5%E6%97%A0%E5%8D%B0%E8%89%AF%E5%93%81",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国科技巨头3倍工资抢电工",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B43%E5%80%8D%E5%B7%A5%E8%B5%84%E6%8A%A2%E7%94%B5%E5%B7%A5",
+      "source": "百度热搜",
       "cat": "international",
       "score": 2,
       "exams": [
@@ -16,8 +46,58 @@
       ]
     },
     {
-      "title": "圭亚那：留华骨科医生携手中国医疗队开展手术",
-      "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739860.shtml",
+      "title": "新修订《苏州市阳澄湖水源水质保护条例》将于12月1日起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740219.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "受权发布｜跨境赌博防治条例",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740232.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "受权发布丨中华人民共和国国务院令 第852号",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740229.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "李强签署国务院令 公布《跨境赌博防治条例》",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740228.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "全国首部地级市人工智能专项地方性法规将于12月1日起在苏州施行",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740205.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国交通运输部：料明年邮轮无目的地海上游基本实现常态化运营",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740194.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -26,8 +106,28 @@
       ]
     },
     {
-      "title": "国常会释放鲜明信号 资本市场稳市机制再升级",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739886.shtml",
+      "title": "黄海湿地监测到东方白鹳118只 “高空哨兵”助力科技护鸟",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740189.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "转化提速背后 杭州如何畅通创新闭环链条？",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740184.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026辽宁菱镁产业大会在沈阳召开",
+      "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740183.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -36,9 +136,9 @@
       ]
     },
     {
-      "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739877.shtml",
-      "source": "中国新闻网",
+      "title": "外交部：台湾没有什么“总统选举”",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%B0%E6%B9%BE%E6%B2%A1%E6%9C%89%E4%BB%80%E4%B9%88%E2%80%9C%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%E2%80%9D",
+      "source": "百度热搜",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -46,58 +146,8 @@
       ]
     },
     {
-      "title": "“量能负担” 落到实处 个税收入实现高速增长",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739874.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "巴基斯坦民众热议巴航天员太空之旅 期待中巴合作新篇",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739851.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "香港媒体高度关注航天员黎家盈返回地球",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739846.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "大连市各区市县召开党外人士情况通报会",
-      "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739837.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "乡村振兴“好样子”",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "金正恩将访华",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
+      "title": "美国家长骑中国产三蹦子接孩子放学",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E9%95%BF%E9%AA%91%E4%B8%AD%E5%9B%BD%E4%BA%A7%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%AD%A9%E5%AD%90%E6%94%BE%E5%AD%A6",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -106,8 +156,38 @@
       ]
     },
     {
-      "title": "民生服务守护“一老一小”",
-      "url": "https://www.baidu.com/s?wd=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D",
+      "title": "外交部介绍金正恩访华有关安排",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%9C%89%E5%85%B3%E5%AE%89%E6%8E%92",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国暴发麻疹疫情 世卫拉响警报",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%9A%B4%E5%8F%91%E9%BA%BB%E7%96%B9%E7%96%AB%E6%83%85+%E4%B8%96%E5%8D%AB%E6%8B%89%E5%93%8D%E8%AD%A6%E6%8A%A5",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "男子3次植入戒酒芯片一次2万管半年",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%903%E6%AC%A1%E6%A4%8D%E5%85%A5%E6%88%92%E9%85%92%E8%8A%AF%E7%89%87%E4%B8%80%E6%AC%A12%E4%B8%87%E7%AE%A1%E5%8D%8A%E5%B9%B4",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "湖北丹水河污染事件4名嫌犯被抓",
+      "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E4%B8%B9%E6%B0%B4%E6%B2%B3%E6%B1%A1%E6%9F%93%E4%BA%8B%E4%BB%B64%E5%90%8D%E5%AB%8C%E7%8A%AF%E8%A2%AB%E6%8A%93",
       "source": "百度热搜",
       "cat": "society",
       "score": 1,
@@ -116,8 +196,28 @@
       ]
     },
     {
-      "title": "巴航天员出舱 自己拉上拉链保暖",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1+%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96",
+      "title": "中国官宣金正恩即将访华，字少事大！",
+      "url": "http://baijiahao.baidu.com/s?id=1883263372993468791",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "视频丨金正恩在10月访问丹东后再次访华 外交部介绍有关安排",
+      "url": "http://baijiahao.baidu.com/s?id=1883266931911470512",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "A股科技板块又爆发：科创综指涨超6%，科创50涨超5%；沪深两市成交额突破1.5万亿",
+      "url": "http://baijiahao.baidu.com/s?id=1883263630136839991",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,58 +226,8 @@
       ]
     },
     {
-      "title": "一觉醒来3名航天员回地球了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A53%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%9B%9E%E5%9C%B0%E7%90%83%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "巴航天员中文受访：我的心留在天宫了",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%AD%E6%96%87%E5%8F%97%E8%AE%BF%EF%BC%9A%E6%88%91%E7%9A%84%E5%BF%83%E7%95%99%E5%9C%A8%E5%A4%A9%E5%AE%AB%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "巴基斯坦航天员在空间站忙了些啥",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%9C%A8%E7%A9%BA%E9%97%B4%E7%AB%99%E5%BF%99%E4%BA%86%E4%BA%9B%E5%95%A5",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "3名航天员返回后首餐吃什么",
-      "url": "https://www.baidu.com/s?wd=3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E5%9B%9E%E5%90%8E%E9%A6%96%E9%A4%90%E5%90%83%E4%BB%80%E4%B9%88",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "人民日报周末连发两文谈资本市场",
-      "url": "http://baijiahao.baidu.com/s?id=1883197028231345920",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "多地出台实施细则 房企融资渠道进一步拓宽",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739888.shtml",
+      "title": "东西问丨从香蜜湖畔到天宫星海，中国持续扩大开放的脚步坚定有力",
+      "url": "https://www.chinanews.com.cn/dxw/2026/11-30/10740223.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,58 +236,8 @@
       ]
     },
     {
-      "title": "中华民族共同体视域下的《史记》研究学术研讨会召开",
-      "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739859.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "直线拉升！黄金，大涨→",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739884.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "今日起A股融资保证金比例下限降至80%",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739883.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "赓续长征薪火，沪黔同心奋进！上海市知联会国情考察服务团赴贵州考察调研",
-      "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739857.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "纪念红军长征胜利90周年暨湾区青少年美术作品展开幕",
-      "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739856.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "石榴花开 美美与共——吉林市开展“石榴花开映吉航·结对交融促同心”结亲交友活动",
-      "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739853.shtml",
+      "title": "水利部：十年来中国河湖面貌发生历史性改善",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740202.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
