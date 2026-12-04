@@ -1,73 +1,13 @@
 {
-  "date": "2026-12-03",
-  "time": "19:40",
-  "generatedAt": "2026-12-03T19:40:50.448Z",
+  "date": "2026-12-04",
+  "time": "10:20",
+  "generatedAt": "2026-12-04T10:20:50.591Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "国际刑警组织第94届全体大会在香港闭幕 通过多项重要决议",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742393.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "五位农业农村领域代表共话科技兴农强农",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中央部署探索延长义务教育年限",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E9%83%A8%E7%BD%B2%E6%8E%A2%E7%B4%A2%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
-      "url": "http://baijiahao.baidu.com/s?id=1883538668624605308",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "外交部：日方应立即停止一切侵权挑衅举动",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+      "title": "湖北加快完善现代化综合交通运输体系",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742915.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -76,8 +16,8 @@
       ]
     },
     {
-      "title": "河北唐山多点搭建平台助残障人士就业",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
+      "title": "500余家产业链主体山西太原共探中药供应链协同发展新路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742894.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -86,79 +26,9 @@
       ]
     },
     {
-      "title": "侨商侨校双向赋能广州国际商业港建设",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742381.shtml",
+      "title": "旧报纸孕育“新”艺术 浙江路桥校园美育邂逅环保理念",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742908.shtml",
       "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027“在上海定制你的新年”跨年迎新消费季活动启动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742374.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "浙江龙泉千年青瓷焕新机 历史经典产业加速“蝶变”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742373.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI留给密码学的时间不多了",
-      "url": "https://www.baidu.com/s?wd=AI%E7%95%99%E7%BB%99%E5%AF%86%E7%A0%81%E5%AD%A6%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "加密货币全网爆仓",
-      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%85%A8%E7%BD%91%E7%88%86%E4%BB%93",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "技工学校纳入高中阶段教育",
-      "url": "https://www.baidu.com/s?wd=%E6%8A%80%E5%B7%A5%E5%AD%A6%E6%A0%A1%E7%BA%B3%E5%85%A5%E9%AB%98%E4%B8%AD%E9%98%B6%E6%AE%B5%E6%95%99%E8%82%B2",
-      "source": "百度热搜",
       "cat": "society",
       "score": 1,
       "exams": [
@@ -166,8 +36,128 @@
       ]
     },
     {
-      "title": "外交部：日方应立即停止一切侵权挑衅",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E6%97%A5%E6%96%B9%E5%BA%94%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E4%B8%80%E5%88%87%E4%BE%B5%E6%9D%83%E6%8C%91%E8%A1%85",
+      "title": "联合申遗数量激增 非遗保护国际合作体认多元价值",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742891.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "经合组织上调2026年全球经济增速预期至3.2%",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742905.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "三亚为企业全生命周期护航 推动重大产业项目加速落地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742889.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "统战赋能 江西永新“小红薯”串起富民产业链",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742886.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "波兰总理图斯克将访华 中方介绍此访有关安排和期待",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742888.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "复旦大学等探索构建从实验室到全球市场资本矩阵",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742882.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国同江口岸至俄罗斯下列宁斯阔耶港浮箱固冰通道正式开通运行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742874.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "广东省江门市人大常委会副主任凌传茂接受审查调查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742862.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "俄罗斯一核研究中心突发火灾 已致5人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742881.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国—东盟干线集装箱船舶交通组织一体化新成果在宁波发布",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742877.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "金融监管部门要求提前退保系谣言",
+      "url": "https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "马斯克要烧毁1000颗卫星",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%A6%81%E7%83%A7%E6%AF%811000%E9%A2%97%E5%8D%AB%E6%98%9F",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "俄方：美国不道歉立即报复",
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E6%96%B9%EF%BC%9A%E7%BE%8E%E5%9B%BD%E4%B8%8D%E9%81%93%E6%AD%89%E7%AB%8B%E5%8D%B3%E6%8A%A5%E5%A4%8D",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -176,71 +166,81 @@
       ]
     },
     {
-      "title": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
-      "url": "http://baijiahao.baidu.com/s?id=1883536026179189412",
+      "title": "燃油车少卖300万辆 消费者都去哪了",
+      "url": "https://www.baidu.com/s?wd=%E7%87%83%E6%B2%B9%E8%BD%A6%E5%B0%91%E5%8D%96300%E4%B8%87%E8%BE%86+%E6%B6%88%E8%B4%B9%E8%80%85%E9%83%BD%E5%8E%BB%E5%93%AA%E4%BA%86",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "美国探月器的轮子被偷了",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%8E%A2%E6%9C%88%E5%99%A8%E7%9A%84%E8%BD%AE%E5%AD%90%E8%A2%AB%E5%81%B7%E4%BA%86",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "DeepSeek首次划定AI安全红线",
+      "url": "https://www.baidu.com/s?wd=DeepSeek%E9%A6%96%E6%AC%A1%E5%88%92%E5%AE%9AAI%E5%AE%89%E5%85%A8%E7%BA%A2%E7%BA%BF",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "特朗普否认考虑撤换美防长赫格塞思",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "俄军正以罕见的强度对基辅发动袭击",
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%86%9B%E6%AD%A3%E4%BB%A5%E7%BD%95%E8%A7%81%E7%9A%84%E5%BC%BA%E5%BA%A6%E5%AF%B9%E5%9F%BA%E8%BE%85%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "AI时代 人们更需要干点“笨活儿”",
+      "url": "https://www.baidu.com/s?wd=AI%E6%97%B6%E4%BB%A3+%E4%BA%BA%E4%BB%AC%E6%9B%B4%E9%9C%80%E8%A6%81%E5%B9%B2%E7%82%B9%E2%80%9C%E7%AC%A8%E6%B4%BB%E5%84%BF%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "法国情报机构声称中国驻法国使馆外交官“活动异常频繁”“与间谍人员存在联系”，中使馆：恶意诽谤，中国外交人员是正常履职，光明磊落",
+      "url": "http://baijiahao.baidu.com/s?id=1883631176590181522",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "成都混团世界杯：中国队拿下八连胜 王楚钦称尚未到真正硬仗",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "title": "再赴美国会，黄仁勋说了什么？",
+      "url": "http://baijiahao.baidu.com/s?id=1883598939909403071",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "黄仁勋将接受美国国会委员会质询，被曝已聘请多家律所协助其应对长达数小时的“谋杀式盘问”，特朗普此前称“我们应当保护黄仁勋”",
+      "url": "http://baijiahao.baidu.com/s?id=1883334682292578061",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
