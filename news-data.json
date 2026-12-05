@@ -1,43 +1,23 @@
 {
-  "date": "2026-12-04",
-  "time": "19:15",
-  "generatedAt": "2026-12-04T19:15:34.161Z",
+  "date": "2026-12-05",
+  "time": "01:55",
+  "generatedAt": "2026-12-05T01:55:17.198Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+      "title": "第十届一丹奖峰会在港举行 探索AI时代教育方向",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743157.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
-      "score": 2,
+      "cat": "international",
+      "score": 3,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "经合组织上调英国经济增长预期",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml",
+      "title": "国际领先！CR450动车组完成设计定型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -46,38 +26,18 @@
       ]
     },
     {
-      "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743112.shtml",
+      "title": "沈海高速一隧道内发生交通事故 22人死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743163.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2026都会型大学全球联盟年会在澳门举行 专家共议城市治理转型创新",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10743110.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广东出台政策性银行与地方法人机构深化同业合作实施方案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743109.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "卫星互联网加速“上车” 业界呼吁破解规模化瓶颈",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743108.shtml",
+      "title": "前三季度科技活动获保险保障金额同比增63.9%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -86,28 +46,28 @@
       ]
     },
     {
-      "title": "云南算力金属产业如何发展？院士专家与行业代表出谋划策",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743106.shtml",
+      "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "第十三个国家宪法日：四川青年把人大制度“答”进心里",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743104.shtml",
+      "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743153.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2026国际汽联会员代表大会及颁奖活动将首次落户中国",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743086.shtml",
+      "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -126,8 +86,8 @@
       ]
     },
     {
-      "title": "AI写真风波 谢娜需要承担法律责任吗",
-      "url": "https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97",
+      "title": "美科技巨头喊话：赶紧换密码",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E5%96%8A%E8%AF%9D%EF%BC%9A%E8%B5%B6%E7%B4%A7%E6%8D%A2%E5%AF%86%E7%A0%81",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -136,8 +96,28 @@
       ]
     },
     {
-      "title": "延长义务教育年限 向前延还是向后延",
-      "url": "https://www.baidu.com/s?wd=%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90+%E5%90%91%E5%89%8D%E5%BB%B6%E8%BF%98%E6%98%AF%E5%90%91%E5%90%8E%E5%BB%B6",
+      "title": "AI交易遭重创 英伟达甲骨文暴跌",
+      "url": "https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "大雾、强对流！中央气象台发布双预警",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%9B%BE%E3%80%81%E5%BC%BA%E5%AF%B9%E6%B5%81%EF%BC%81%E4%B8%AD%E5%A4%AE%E6%B0%94%E8%B1%A1%E5%8F%B0%E5%8F%91%E5%B8%83%E5%8F%8C%E9%A2%84%E8%AD%A6",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "农夫山泉：控股股东拟向钱塘教育基金会捐赠2.5亿股公司H股，约合100亿元人民币",
+      "url": "http://baijiahao.baidu.com/s?id=1883643554792638990",
       "source": "百度热搜",
       "cat": "society",
       "score": 1,
@@ -146,38 +126,8 @@
       ]
     },
     {
-      "title": "币圈“末日”的锅量子计算替AI背了吗",
-      "url": "https://www.baidu.com/s?wd=%E5%B8%81%E5%9C%88%E2%80%9C%E6%9C%AB%E6%97%A5%E2%80%9D%E7%9A%84%E9%94%85%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%9B%BFAI%E8%83%8C%E4%BA%86%E5%90%97",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中关村营业收入突破10万亿元",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B3%E6%9D%91%E8%90%A5%E4%B8%9A%E6%94%B6%E5%85%A5%E7%AA%81%E7%A0%B410%E4%B8%87%E4%BA%BF%E5%85%83",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "河南封丘通报医院暗藏代孕手术室",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E5%B0%81%E4%B8%98%E9%80%9A%E6%8A%A5%E5%8C%BB%E9%99%A2%E6%9A%97%E8%97%8F%E4%BB%A3%E5%AD%95%E6%89%8B%E6%9C%AF%E5%AE%A4",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "俄罗斯一处核中心发生严重意外",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96",
+      "title": "俄罗斯一核研究中心发生严重事故致5人死亡，或与乌克兰无人机袭击有关",
+      "url": "http://baijiahao.baidu.com/s?id=1883636045279245529",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -186,48 +136,8 @@
       ]
     },
     {
-      "title": "杭州警方通报一警员处理事故时受伤",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E4%B8%80%E8%AD%A6%E5%91%98%E5%A4%84%E7%90%86%E4%BA%8B%E6%95%85%E6%97%B6%E5%8F%97%E4%BC%A4",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "法国情报机构声称中国驻法国使馆外交官“活动异常频繁”“与间谍人员存在联系”，中使馆：恶意诽谤，中国外交人员是正常履职，光明磊落",
-      "url": "http://baijiahao.baidu.com/s?id=1883631176590181522",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "再赴美国会，黄仁勋说了什么？",
-      "url": "http://baijiahao.baidu.com/s?id=1883598939909403071",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "黄仁勋将接受美国国会委员会质询，被曝已聘请多家律所协助其应对长达数小时的“谋杀式盘问”，特朗普此前称“我们应当保护黄仁勋”",
-      "url": "http://baijiahao.baidu.com/s?id=1883334682292578061",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
+      "title": "石头做衣服，看懂玄武岩“变身记”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743168.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +146,98 @@
       ]
     },
     {
-      "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
+      "title": "刘梦婷、苏翊鸣领衔 多名中国选手今日首钢大跳台冲金",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743162.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中方敦促少数西方国家彻底取消单边强制措施",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "这个小动作能防血栓、控血糖！躺着也能练",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743158.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "花开早了 会对果树生长有影响吗？专家解读→",
+      "url": "https://www.chinanews.com.cn/life/2026/12-05/10743156.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "强对流天气蓝色预警：河南安徽江苏等局地有雷暴大风或冰雹",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743155.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "大雾黄色预警：山东湖北四川云南等地部分地区有浓雾或强浓雾",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743154.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743152.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "人这一辈子，一定要去一趟“中国最年轻的土地”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743150.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743149.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
