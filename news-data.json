@@ -1,23 +1,33 @@
 {
   "date": "2026-12-05",
-  "time": "01:55",
-  "generatedAt": "2026-12-05T01:55:17.198Z",
+  "time": "10:54",
+  "generatedAt": "2026-12-05T10:54:38.880Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "第十届一丹奖峰会在港举行 探索AI时代教育方向",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743157.shtml",
+      "title": "湖北襄阳布局钠电产业 壮大新能源新材料产业集群",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743373.shtml",
       "source": "中国新闻网",
-      "cat": "international",
-      "score": 3,
+      "cat": "economy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "国际领先！CR450动车组完成设计定型",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "title": "Athropic和OpenAI面临欧盟调查",
+      "url": "https://www.baidu.com/s?wd=Athropic%E5%92%8COpenAI%E9%9D%A2%E4%B8%B4%E6%AC%A7%E7%9B%9F%E8%B0%83%E6%9F%A5",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国际乒联混团世界杯：日本队战胜韩国队",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743381.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,18 +36,28 @@
       ]
     },
     {
-      "title": "沈海高速一隧道内发生交通事故 22人死亡",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743163.shtml",
+      "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743378.shtml",
       "source": "中国新闻网",
-      "cat": "society",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "前三季度科技活动获保险保障金额同比增63.9%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+      "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "鼠鼠上天当航天员！国产脑机接口闯进太空，这波操作太敢想！",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743396.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -46,8 +66,8 @@
       ]
     },
     {
-      "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
+      "title": "2026西安国际创业大赛举办 搭建创业者与城市共生舞台",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743375.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -56,8 +76,8 @@
       ]
     },
     {
-      "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743153.shtml",
+      "title": "天津创新机制深化扫黑除恶 7月以来打掉黑恶势力团伙54个",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743374.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -66,18 +86,18 @@
       ]
     },
     {
-      "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
+      "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "金融监管部门要求提前退保系谣言",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
+      "title": "老产业闯出“新赛道”",
+      "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%A7%E4%B8%9A%E9%97%AF%E5%87%BA%E2%80%9C%E6%96%B0%E8%B5%9B%E9%81%93%E2%80%9D",
       "source": "百度热搜",
       "cat": "economy",
       "score": 1,
@@ -86,28 +106,18 @@
       ]
     },
     {
-      "title": "美科技巨头喊话：赶紧换密码",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E5%96%8A%E8%AF%9D%EF%BC%9A%E8%B5%B6%E7%B4%A7%E6%8D%A2%E5%AF%86%E7%A0%81",
+      "title": "南京通报“女子怀疑大爷偷拍”",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E9%80%9A%E6%8A%A5%E2%80%9C%E5%A5%B3%E5%AD%90%E6%80%80%E7%96%91%E5%A4%A7%E7%88%B7%E5%81%B7%E6%8B%8D%E2%80%9D",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "hot",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "AI交易遭重创 英伟达甲骨文暴跌",
-      "url": "https://www.baidu.com/s?wd=AI%E4%BA%A4%E6%98%93%E9%81%AD%E9%87%8D%E5%88%9B+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%94%B2%E9%AA%A8%E6%96%87%E6%9A%B4%E8%B7%8C",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "大雾、强对流！中央气象台发布双预警",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%9B%BE%E3%80%81%E5%BC%BA%E5%AF%B9%E6%B5%81%EF%BC%81%E4%B8%AD%E5%A4%AE%E6%B0%94%E8%B1%A1%E5%8F%B0%E5%8F%91%E5%B8%83%E5%8F%8C%E9%A2%84%E8%AD%A6",
+      "title": "国务院安委会对福建隧道火灾挂牌督办",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E",
       "source": "百度热搜",
       "cat": "policy",
       "score": 1,
@@ -116,8 +126,8 @@
       ]
     },
     {
-      "title": "农夫山泉：控股股东拟向钱塘教育基金会捐赠2.5亿股公司H股，约合100亿元人民币",
-      "url": "http://baijiahao.baidu.com/s?id=1883643554792638990",
+      "title": "环球时报：中国没有“反日教育”",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D",
       "source": "百度热搜",
       "cat": "society",
       "score": 1,
@@ -126,18 +136,18 @@
       ]
     },
     {
-      "title": "俄罗斯一核研究中心发生严重事故致5人死亡，或与乌克兰无人机袭击有关",
-      "url": "http://baijiahao.baidu.com/s?id=1883636045279245529",
+      "title": "盖茨：AI抢饭碗不是危言耸听",
+      "url": "https://www.baidu.com/s?wd=%E7%9B%96%E8%8C%A8%EF%BC%9AAI%E6%8A%A2%E9%A5%AD%E7%A2%97%E4%B8%8D%E6%98%AF%E5%8D%B1%E8%A8%80%E8%80%B8%E5%90%AC",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "石头做衣服，看懂玄武岩“变身记”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743168.shtml",
+      "title": "跨越千里，“拓印山川”公益团队累计帮助山区学生3323名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743395.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +156,8 @@
       ]
     },
     {
-      "title": "刘梦婷、苏翊鸣领衔 多名中国选手今日首钢大跳台冲金",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743162.shtml",
+      "title": "群众安全感达98.74%创历年新高 天津建设更高水平平安城市",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743385.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +166,8 @@
       ]
     },
     {
-      "title": "中方敦促少数西方国家彻底取消单边强制措施",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
+      "title": "直击沈海高速一隧道起火事故现场：滞留车辆疏导完毕 隧道仍限制通行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743382.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +176,8 @@
       ]
     },
     {
-      "title": "这个小动作能防血栓、控血糖！躺着也能练",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743158.shtml",
+      "title": "案件判了，三星堆文创设计者说要“甩开膀子干”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743398.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +186,8 @@
       ]
     },
     {
-      "title": "花开早了 会对果树生长有影响吗？专家解读→",
-      "url": "https://www.chinanews.com.cn/life/2026/12-05/10743156.shtml",
+      "title": "中国印记与世界回响：第21届非遗大会见证非遗凝聚人心",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743380.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +196,8 @@
       ]
     },
     {
-      "title": "强对流天气蓝色预警：河南安徽江苏等局地有雷暴大风或冰雹",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743155.shtml",
+      "title": "千余名新兵实弹射击",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212731.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +206,8 @@
       ]
     },
     {
-      "title": "大雾黄色预警：山东湖北四川云南等地部分地区有浓雾或强浓雾",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743154.shtml",
+      "title": "“暴热”后将直面寒潮降温“暴击”，大到暴雪范围同步扩大",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743404.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +216,8 @@
       ]
     },
     {
-      "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
+      "title": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743403.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +226,8 @@
       ]
     },
     {
-      "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743152.shtml",
+      "title": "首批三项湾区节水标准正式发布",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743401.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,18 +236,8 @@
       ]
     },
     {
-      "title": "人这一辈子，一定要去一趟“中国最年轻的土地”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743150.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743149.shtml",
+      "title": "2026闽台陈靖姑民俗文化交流暨陈靖姑文化海丝行活动在福州启幕",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743377.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
