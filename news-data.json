@@ -1,23 +1,13 @@
 {
   "date": "2026-12-06",
-  "time": "10:34",
-  "generatedAt": "2026-12-06T10:34:28.608Z",
+  "time": "19:23",
+  "generatedAt": "2026-12-06T19:23:14.479Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "百所高校学子南京竞逐电池创新 青年方案对接产业需求",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743755.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "粤北翁源2230株精品国兰“飞”向美国",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
+      "title": "民调：美国人对美军信心跌至新低",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,69 +16,9 @@
       ]
     },
     {
-      "title": "中国公安部原副部长孟庆丰被查",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743782.shtml",
+      "title": "中国航展开幕在即 外媒关注中国航空航天技术进步",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743942.shtml",
       "source": "中国新闻网",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "香江观澜：香港往来内地航线加密 国际航空枢纽地位再上层楼",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743781.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "日本北海道民众集会反对部署长射程导弹：漠视宪法 强烈愤怒",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743784.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国际多语种语料库建设与应用联盟在沪成立",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743771.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "什么是“漂亮饭”？一顿“漂亮饭”背后有着怎样一条产业链？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743777.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "211毕业生转行AI漫剧剪辑师月入8000",
-      "url": "https://www.baidu.com/s?wd=211%E6%AF%95%E4%B8%9A%E7%94%9F%E8%BD%AC%E8%A1%8CAI%E6%BC%AB%E5%89%A7%E5%89%AA%E8%BE%91%E5%B8%88%E6%9C%88%E5%85%A58000",
-      "source": "百度热搜",
       "cat": "tech",
       "score": 1,
       "exams": [
@@ -96,10 +26,40 @@
       ]
     },
     {
-      "title": "多家中小银行为何下调存款利率",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%B0%8F%E9%93%B6%E8%A1%8C%E4%B8%BA%E4%BD%95%E4%B8%8B%E8%B0%83%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87",
+      "title": "中企承建的刚果（金）卡米纳水厂缓解当地用水难题——“这是最实在的民生福祉”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743940.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国官方发布首批商业航天公共试验与中试验证平台目录",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "北京短池游泳世锦赛综述：美国一枝独秀  中国有亮点见差距",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743922.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "波兰总理德国外长为何同时访华",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E4%B8%BA%E4%BD%95%E5%90%8C%E6%97%B6%E8%AE%BF%E5%8D%8E",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
@@ -116,8 +76,8 @@
       ]
     },
     {
-      "title": "广东湛江“半马”开赛 逾万名跑者感受滨海生态魅力",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743742.shtml",
+      "title": "WCBA：山西18分胜广东  不败战绩领跑积分榜",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743947.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +86,8 @@
       ]
     },
     {
-      "title": "造船厂集聚的海岛，藏着一个各族群众的同心家园",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-06/10743736.shtml",
+      "title": "CBA常规赛第10轮：辽宁队逆转广东赢下“辽粤大战”",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743946.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +96,8 @@
       ]
     },
     {
-      "title": "巴西首届华人电商生态展：侨二代“上新”　生意经“迭代”",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743727.shtml",
+      "title": "新疆有“面”！它们是中餐申遗的一员",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743945.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +106,8 @@
       ]
     },
     {
-      "title": "武荆宜高速汉江特大桥完成荷载试验",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743793.shtml",
+      "title": "日本政府推防卫手册进校园 反响寥寥",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743943.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +116,8 @@
       ]
     },
     {
-      "title": "河北启动重大气象灾害（暴雪）Ⅳ级应急响应",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743792.shtml",
+      "title": "日本在野党高层强调应坚持“无核三原则”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743941.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +126,8 @@
       ]
     },
     {
-      "title": "北方多地积极应对雨雪降温天气",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743798.shtml",
+      "title": "武大靖谈中国队征战短道速滑世巡赛北京站：有惊喜也有意外",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743939.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +136,8 @@
       ]
     },
     {
-      "title": "广西举办航空体育暨低空场景应用大赛",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743790.shtml",
+      "title": "哈尔滨冰雪季推介会启幕  新玩法新场景邀约全球客",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743932.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +146,8 @@
       ]
     },
     {
-      "title": "【文化中国行】至味是中餐",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743796.shtml",
+      "title": "短道速滑世巡赛北京站：中国队1银1铜收官",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743931.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +156,8 @@
       ]
     },
     {
-      "title": "夯实粮食丰产基础 高标准农田加紧建设",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743789.shtml",
+      "title": "（走进中国乡村）千年侗寨过侗年 鼓楼笙歌引客来",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743929.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +166,8 @@
       ]
     },
     {
-      "title": "重大工程项目茁壮生长",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743787.shtml",
+      "title": "中国新一代大推力军用涡扇发动机“天山”将首次亮相",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743928.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +176,8 @@
       ]
     },
     {
-      "title": "上海局部地区气温突破30℃",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743773.shtml",
+      "title": "泰国公布2027年水果季产销管理计划  力争出口增长5%",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743927.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +186,8 @@
       ]
     },
     {
-      "title": "香港举行“香港残奥日2026” 促进伤健共融",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743772.shtml",
+      "title": "专家指由治及兴阶段的香港需统筹发展和安全",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743926.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +196,48 @@
       ]
     },
     {
-      "title": "在厦门 读懂“融入日常 开放共享”的中国非遗",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743785.shtml",
+      "title": "印尼警方称巴布亚局势趋稳  5人因传播虚假信息被捕",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743925.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "世界跨径最大钢拱桥凤来大溪河特大桥主体工程完工",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743924.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743923.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "侨乡莆田莆阳祖谱馆对外开放  馆藏700余册族谱",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743921.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "尼泊尔移交首批经DNA确认身份的泥石流遇难者遗体",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743917.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
