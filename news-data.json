@@ -1,33 +1,23 @@
 {
   "date": "2026-12-07",
-  "time": "01:56",
-  "generatedAt": "2026-12-07T01:56:05.794Z",
+  "time": "11:45",
+  "generatedAt": "2026-12-07T11:45:44.745Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "直播：“蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播",
-      "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743993.shtml",
+      "title": "定调2027年经济，中央政治局会议释放有力信号",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中央气象台：中东部有大范围雨雪和强降温天气 江南东部等地有大雾天气",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743989.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "职业教育如何锚定AI时代新坐标",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10743979.shtml",
+      "title": "全国教育专家羊城共话教育创新",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744419.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 2,
@@ -36,18 +26,58 @@
       ]
     },
     {
-      "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743967.shtml",
+      "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
       "source": "中国新闻网",
       "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中央政治局：完善资本市场稳市机制",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "对准市场需求 两款国产民机新品将在中国航展首发",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743971.shtml",
+      "title": "光影为桥 第八届海南岛国际电影节“东盟单元”在三亚揭幕",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744417.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "两部门公布《全国社会保障基金境内投资管理办法》",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744399.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,38 +86,28 @@
       ]
     },
     {
-      "title": "教育部：中小学幼儿园100%设置护学岗",
-      "url": "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97",
-      "source": "百度热搜",
-      "cat": "society",
+      "title": "法国外交部长巴罗将访华",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744398.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "被查的孟庆丰已卸任6年多",
-      "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%9F%A5%E7%9A%84%E5%AD%9F%E5%BA%86%E4%B8%B0%E5%B7%B2%E5%8D%B8%E4%BB%BB6%E5%B9%B4%E5%A4%9A",
+      "title": "习近平主持召开中共中央政治局会议",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%8F%AC%E5%BC%80%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "孟庆丰被查 曾领导“猎狐行动”",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%9F%E5%BA%86%E4%B8%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E9%A2%86%E5%AF%BC%E2%80%9C%E7%8C%8E%E7%8B%90%E8%A1%8C%E5%8A%A8%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "梅德韦杰夫再次当选统俄党主席",
-      "url": "https://www.baidu.com/s?wd=%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD",
+      "title": "神秘美国政府飞机夜间降落莫斯科",
+      "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E7%A7%98%E7%BE%8E%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%A3%9E%E6%9C%BA%E5%A4%9C%E9%97%B4%E9%99%8D%E8%90%BD%E8%8E%AB%E6%96%AF%E7%A7%91",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -96,8 +116,28 @@
       ]
     },
     {
-      "title": "一名华人厨师之死 暴露美国治安顽疾",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE",
+      "title": "国家数据集团发布严正声明",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "高层会议1个月三提稳市",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B1%82%E4%BC%9A%E8%AE%AE1%E4%B8%AA%E6%9C%88%E4%B8%89%E6%8F%90%E7%A8%B3%E5%B8%82",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国防部宣布停用“友军误击”",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%83%E5%81%9C%E7%94%A8%E2%80%9C%E5%8F%8B%E5%86%9B%E8%AF%AF%E5%87%BB%E2%80%9D",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -106,18 +146,8 @@
       ]
     },
     {
-      "title": "唐山通报小黑渣混入搅拌站",
-      "url": "https://www.baidu.com/s?wd=%E5%94%90%E5%B1%B1%E9%80%9A%E6%8A%A5%E5%B0%8F%E9%BB%91%E6%B8%A3%E6%B7%B7%E5%85%A5%E6%90%85%E6%8B%8C%E7%AB%99",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国证券交易所新增隔夜交易时段，每日交易时间延至23小时",
-      "url": "http://baijiahao.baidu.com/s?id=1883868628118131732",
+      "title": "梁杰财在纽约遇袭身亡 外交部回应",
+      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1+%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -126,8 +156,18 @@
       ]
     },
     {
-      "title": "押金显示“退款成功”，为何钱没回自己的账户",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
+      "title": "1名华人厨师之死 暴露美国治安顽疾",
+      "url": "https://www.baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +176,8 @@
       ]
     },
     {
-      "title": "（寻味中华｜节令）蜀地大雪：阿坝冰雪游蓄势待发 攀西暖阳生花",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744001.shtml",
+      "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +186,8 @@
       ]
     },
     {
-      "title": "马来西亚重启寻找MH370航班的搜索行动",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744002.shtml",
+      "title": "民建会员深耕东盟职教合作 以技能为桥促民心相通",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744426.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +196,8 @@
       ]
     },
     {
-      "title": "12月7日人民币对美元中间价报6.7073 下调23个基点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml",
+      "title": "中国—南亚东南亚商事法律合作论坛在云南昆明举办",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744407.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +206,8 @@
       ]
     },
     {
-      "title": "“雪假”这样放 家长更踏实",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744000.shtml",
+      "title": "从首尔到仁川，遇见中韩关系的过去、现在和未来",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744424.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +216,8 @@
       ]
     },
     {
-      "title": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743997.shtml",
+      "title": "强冷空气南下 广东气温大幅下降并伴有强对流",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744414.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +226,8 @@
       ]
     },
     {
-      "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743995.shtml",
+      "title": "“95后”网络作家以川味小说致敬“中餐”申遗成功",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744413.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,48 +236,8 @@
       ]
     },
     {
-      "title": "大雪节气到 饮食起居该如何调整？",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743994.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212957.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212954.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "北京短池游泳世锦赛：唐钱婷获女子50米蛙泳金牌",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212949.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743965.shtml",
+      "title": "侨界新生代“入戏”浙江横店：让中国文化在海外更“圈粉”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744412.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
