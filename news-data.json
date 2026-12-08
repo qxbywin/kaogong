@@ -1,43 +1,33 @@
 {
   "date": "2026-12-08",
-  "time": "02:18",
-  "generatedAt": "2026-12-08T02:18:53.573Z",
+  "time": "13:26",
+  "generatedAt": "2026-12-08T13:26:13.140Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "中央定调2027年经济 释放重要信号",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美股科技股重挫！特斯拉市值一夜蒸发1.1万亿元，闪迪跌超11%，Anthropic跌超8%，英伟达跌超5%；热门中概股拉升；国际油价下跌",
-      "url": "http://baijiahao.baidu.com/s?id=1883961621890755277",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI时代 手搓为何能成为年度流行语？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744679.shtml",
+      "title": "台股大跌后震荡修复 市场仍忧AI供应链风险",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745122.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
+      "cat": "economy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
+      "title": "6组数据 看懂2026中国经济新态势",
+      "url": "https://www.baidu.com/s?wd=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "云南侨务工作会议：聚力画好海内外“同心圆”",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745128.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -46,8 +36,8 @@
       ]
     },
     {
-      "title": "黑龙江省工商联亮出民营经济服务成绩单",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744667.shtml",
+      "title": "香港2025年外来直接投资总存量同比增9.4%",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745118.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,8 +46,8 @@
       ]
     },
     {
-      "title": "传承和平心声 南京航空航天大学话剧《生命》上演",
-      "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213218.shtml",
+      "title": "科技考古揭示晋中盆地两汉先民“食谱”",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745116.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -66,48 +56,8 @@
       ]
     },
     {
-      "title": "【新阶层主题月】金普新区统战部召开“科创大连·OPC 赋能”新阶层创新力量分享会",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744657.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "宜丰县：以“统战+”激活乡村振兴“新动能”",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744651.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744661.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "飞行表演中战机拉的彩烟是什么？有没有污染？",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744658.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国人寿荣获第十六届中国证券“金紫荆奖”双项大奖 长期价值与治理效能获资本市场认可",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744646.shtml",
+      "title": "独家视频丨习近平会见波兰总理：共同倡导平等有序的世界多极化 普惠包容的经济全球化",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745107.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -116,8 +66,8 @@
       ]
     },
     {
-      "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213198.shtml",
+      "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745115.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -126,8 +76,98 @@
       ]
     },
     {
-      "title": "英伟达、微软、OpenAI宣布结盟",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%81%E5%BE%AE%E8%BD%AF%E3%80%81OpenAI%E5%AE%A3%E5%B8%83%E7%BB%93%E7%9B%9F",
+      "title": "助力教育事业发展 福建漳州24家爱心企业捐赠1.45亿元",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-08/10745112.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国（江西）援外医疗队举行出征仪式 53名队员分赴突尼斯和乍得",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745110.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI从数字世界走向实体工业 亿脑万象发布工业物理大模型IIINNOW",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745126.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "纽约地铁悲剧折射美国治安困局",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745108.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从铺规模到提效能 宁夏交通迈入“精耕细作”发展周期",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745096.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "伊朗：感谢俄罗斯和中国的立场",
+      "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E6%84%9F%E8%B0%A2%E4%BF%84%E7%BD%97%E6%96%AF%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中俄一致认为要制止日本再武装图谋",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E4%BF%84%E4%B8%80%E8%87%B4%E8%AE%A4%E4%B8%BA%E8%A6%81%E5%88%B6%E6%AD%A2%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AD%A6%E8%A3%85%E5%9B%BE%E8%B0%8B",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "梁杰财代理律师：他一度深信美国梦",
+      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%BB%A3%E7%90%86%E5%BE%8B%E5%B8%88%EF%BC%9A%E4%BB%96%E4%B8%80%E5%BA%A6%E6%B7%B1%E4%BF%A1%E7%BE%8E%E5%9B%BD%E6%A2%A6",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "一批算力金属从美国运抵中国",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E6%89%B9%E7%AE%97%E5%8A%9B%E9%87%91%E5%B1%9E%E4%BB%8E%E7%BE%8E%E5%9B%BD%E8%BF%90%E6%8A%B5%E4%B8%AD%E5%9B%BD",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "微软AI CEO：我们是故意落后的",
+      "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E8%BD%AFAI+CEO%EF%BC%9A%E6%88%91%E4%BB%AC%E6%98%AF%E6%95%85%E6%84%8F%E8%90%BD%E5%90%8E%E7%9A%84",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -136,38 +176,18 @@
       ]
     },
     {
-      "title": "国家数据集团发布严正声明",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E9%9B%86%E5%9B%A2%E5%8F%91%E5%B8%83%E4%B8%A5%E6%AD%A3%E5%A3%B0%E6%98%8E",
+      "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤，警方通报",
+      "url": "http://baijiahao.baidu.com/s?id=1883989528626970728",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "hot",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "创业板指跌逾1% 量子科技方向领跌",
-      "url": "https://www.baidu.com/s?wd=%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E8%B7%8C%E9%80%BE1%25+%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E6%96%B9%E5%90%91%E9%A2%86%E8%B7%8C",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "港股AI概念股走弱 MINIMAX跌超5%",
-      "url": "https://www.baidu.com/s?wd=%E6%B8%AF%E8%82%A1AI%E6%A6%82%E5%BF%B5%E8%82%A1%E8%B5%B0%E5%BC%B1+MINIMAX%E8%B7%8C%E8%B6%855%25",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "是文艺的故事，也是时代的故事",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744680.shtml",
+      "title": "粤桂协作三十载 广西优质农产品畅销粤港澳大湾区",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745121.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +196,8 @@
       ]
     },
     {
-      "title": "滁河发生2026年第2号洪水",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
+      "title": "谷爱凌发文，为梁杰财发声",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745142.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +206,8 @@
       ]
     },
     {
-      "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
+      "title": "重庆市南岸区委常委、政法委书记刘永华接受审查调查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745131.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +216,8 @@
       ]
     },
     {
-      "title": "水利部原党组成员、副部长田学斌被提起公诉",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
+      "title": "习近平会见波兰总理图斯克",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213335.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +226,8 @@
       ]
     },
     {
-      "title": "大雪节气 广西南宁上演“冬日反差”",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744665.shtml",
+      "title": "12月8日夜读",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-08/10745133.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,28 +236,8 @@
       ]
     },
     {
-      "title": "《首善答卷·展翼十年∣落笔千年》",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744641.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "金价回涨 换金卖金小心“踩坑”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744669.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "港澳海关举行年会维持多元化业务合作",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744664.shtml",
+      "title": "赵乐际会见波兰总理图斯克",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745114.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
