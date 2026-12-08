@@ -1,53 +1,13 @@
 {
-  "date": "2026-12-07",
-  "time": "11:45",
-  "generatedAt": "2026-12-07T11:45:44.745Z",
+  "date": "2026-12-08",
+  "time": "02:18",
+  "generatedAt": "2026-12-08T02:18:53.573Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "定调2027年经济，中央政治局会议释放有力信号",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "全国教育专家羊城共话教育创新",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744419.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中央政治局：完善资本市场稳市机制",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
+      "title": "中央定调2027年经济 释放重要信号",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7",
       "source": "百度热搜",
       "cat": "policy",
       "score": 2,
@@ -56,28 +16,38 @@
       ]
     },
     {
-      "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
-      "source": "中国新闻网",
+      "title": "美股科技股重挫！特斯拉市值一夜蒸发1.1万亿元，闪迪跌超11%，Anthropic跌超8%，英伟达跌超5%；热门中概股拉升；国际油价下跌",
+      "url": "http://baijiahao.baidu.com/s?id=1883961621890755277",
+      "source": "百度热搜",
       "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI时代 手搓为何能成为年度流行语？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744679.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "光影为桥 第八届海南岛国际电影节“东盟单元”在三亚揭幕",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744417.shtml",
+      "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "两部门公布《全国社会保障基金境内投资管理办法》",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744399.shtml",
+      "title": "黑龙江省工商联亮出民营经济服务成绩单",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744667.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -86,8 +56,68 @@
       ]
     },
     {
-      "title": "法国外交部长巴罗将访华",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744398.shtml",
+      "title": "传承和平心声 南京航空航天大学话剧《生命》上演",
+      "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213218.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "【新阶层主题月】金普新区统战部召开“科创大连·OPC 赋能”新阶层创新力量分享会",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744657.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "宜丰县：以“统战+”激活乡村振兴“新动能”",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744651.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744661.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "飞行表演中战机拉的彩烟是什么？有没有污染？",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744658.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国人寿荣获第十六届中国证券“金紫荆奖”双项大奖 长期价值与治理效能获资本市场认可",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744646.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213198.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -96,20 +126,10 @@
       ]
     },
     {
-      "title": "习近平主持召开中共中央政治局会议",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E6%8C%81%E5%8F%AC%E5%BC%80%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE",
+      "title": "英伟达、微软、OpenAI宣布结盟",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%81%E5%BE%AE%E8%BD%AF%E3%80%81OpenAI%E5%AE%A3%E5%B8%83%E7%BB%93%E7%9B%9F",
       "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "神秘美国政府飞机夜间降落莫斯科",
-      "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E7%A7%98%E7%BE%8E%E5%9B%BD%E6%94%BF%E5%BA%9C%E9%A3%9E%E6%9C%BA%E5%A4%9C%E9%97%B4%E9%99%8D%E8%90%BD%E8%8E%AB%E6%96%AF%E7%A7%91",
-      "source": "百度热搜",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -126,48 +146,28 @@
       ]
     },
     {
-      "title": "高层会议1个月三提稳市",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B1%82%E4%BC%9A%E8%AE%AE1%E4%B8%AA%E6%9C%88%E4%B8%89%E6%8F%90%E7%A8%B3%E5%B8%82",
+      "title": "创业板指跌逾1% 量子科技方向领跌",
+      "url": "https://www.baidu.com/s?wd=%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E8%B7%8C%E9%80%BE1%25+%E9%87%8F%E5%AD%90%E7%A7%91%E6%8A%80%E6%96%B9%E5%90%91%E9%A2%86%E8%B7%8C",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "美国防部宣布停用“友军误击”",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%AE%A3%E5%B8%83%E5%81%9C%E7%94%A8%E2%80%9C%E5%8F%8B%E5%86%9B%E8%AF%AF%E5%87%BB%E2%80%9D",
+      "title": "港股AI概念股走弱 MINIMAX跌超5%",
+      "url": "https://www.baidu.com/s?wd=%E6%B8%AF%E8%82%A1AI%E6%A6%82%E5%BF%B5%E8%82%A1%E8%B5%B0%E5%BC%B1+MINIMAX%E8%B7%8C%E8%B6%855%25",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "梁杰财在纽约遇袭身亡 外交部回应",
-      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%9C%A8%E7%BA%BD%E7%BA%A6%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1+%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "1名华人厨师之死 暴露美国治安顽疾",
-      "url": "https://www.baidu.com/s?wd=1%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB+%E6%9A%B4%E9%9C%B2%E7%BE%8E%E5%9B%BD%E6%B2%BB%E5%AE%89%E9%A1%BD%E7%96%BE",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
+      "title": "是文艺的故事，也是时代的故事",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744680.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +176,8 @@
       ]
     },
     {
-      "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
+      "title": "滁河发生2026年第2号洪水",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +186,8 @@
       ]
     },
     {
-      "title": "民建会员深耕东盟职教合作 以技能为桥促民心相通",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744426.shtml",
+      "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +196,8 @@
       ]
     },
     {
-      "title": "中国—南亚东南亚商事法律合作论坛在云南昆明举办",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744407.shtml",
+      "title": "水利部原党组成员、副部长田学斌被提起公诉",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "从首尔到仁川，遇见中韩关系的过去、现在和未来",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744424.shtml",
+      "title": "大雪节气 广西南宁上演“冬日反差”",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744665.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "强冷空气南下 广东气温大幅下降并伴有强对流",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744414.shtml",
+      "title": "《首善答卷·展翼十年∣落笔千年》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744641.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "“95后”网络作家以川味小说致敬“中餐”申遗成功",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744413.shtml",
+      "title": "金价回涨 换金卖金小心“踩坑”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744669.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +236,8 @@
       ]
     },
     {
-      "title": "侨界新生代“入戏”浙江横店：让中国文化在海外更“圈粉”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744412.shtml",
+      "title": "港澳海关举行年会维持多元化业务合作",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744664.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
