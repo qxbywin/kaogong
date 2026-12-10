@@ -1,63 +1,23 @@
 {
-  "date": "2026-12-09",
-  "time": "12:56",
-  "generatedAt": "2026-12-09T12:56:04.910Z",
+  "date": "2026-12-10",
+  "time": "04:18",
+  "generatedAt": "2026-12-10T04:18:13.296Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "2026—2027赛季国际剑联花剑世界杯将在上海举行",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745741.shtml",
+      "title": "国际人士：在中国到处都能感受到面向未来的创新思路",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746045.shtml",
       "source": "中国新闻网",
       "cat": "international",
-      "score": 1,
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2026光伏储能产业发展大会在四川宜宾举行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745740.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "亚行预测亚太发展中经济体今明两年经济增长5%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745704.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "总投资78.96亿元 海南文昌16个重大项目建设启动",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745726.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "青海2030年体育产业总规模目标达13亿元以上",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745733.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "内塔尼亚胡遭“双重打击”：司法改革关键法律被废，总理职位面临挑战",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745737.shtml",
+      "title": "浙江推进统战理论政策进高校 统筹赋能高校统战与思政育人",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746062.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -66,28 +26,98 @@
       ]
     },
     {
-      "title": "医疗援疆迈入4.0阶段 第十二批浙江省医疗卫生援疆专科联盟成立",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745714.shtml",
+      "title": "从“装得多”到“用得好” 中国光伏产业探索光储融合新路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746052.shtml",
       "source": "中国新闻网",
-      "cat": "society",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "“茶楼伤人案致9死通报”系伪造",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8C%B6%E6%A5%BC%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B49%E6%AD%BB%E9%80%9A%E6%8A%A5%E2%80%9D%E7%B3%BB%E4%BC%AA%E9%80%A0",
+      "title": "“中餐”申遗成功庆祝活动亮相联合国教科文组织总部",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213593.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "CPI温和上涨 PPI涨幅有所回落——透视11月物价数据",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746060.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“北上追雪”拓宽冰雪消费新空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746059.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "印度学者：中国在人工智能的倡议和发展走在世界前列",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746053.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "日政府被曝企图绕开国会 强行修订“安保三文件”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746051.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "开局之年 动能向新 一图看懂中国经济如何“向新而行”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746041.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "创新既要“造锤子”，也要“找钉子”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746040.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "就业“蓄水池”又扩容了",
+      "url": "https://www.baidu.com/s?wd=%E5%B0%B1%E4%B8%9A%E2%80%9C%E8%93%84%E6%B0%B4%E6%B1%A0%E2%80%9D%E5%8F%88%E6%89%A9%E5%AE%B9%E4%BA%86",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "俄罗斯高颜值展团参加中国航展",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E9%AB%98%E9%A2%9C%E5%80%BC%E5%B1%95%E5%9B%A2%E5%8F%82%E5%8A%A0%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+      "title": "“美国队长”在8℃的上海穿短袖",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%BE%8E%E5%9B%BD%E9%98%9F%E9%95%BF%E2%80%9D%E5%9C%A88%E2%84%83%E7%9A%84%E4%B8%8A%E6%B5%B7%E7%A9%BF%E7%9F%AD%E8%A2%96",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -96,8 +126,38 @@
       ]
     },
     {
-      "title": "水箱厂改给AI降温 三星1000亿买了",
-      "url": "https://www.baidu.com/s?wd=%E6%B0%B4%E7%AE%B1%E5%8E%82%E6%94%B9%E7%BB%99AI%E9%99%8D%E6%B8%A9+%E4%B8%89%E6%98%9F1000%E4%BA%BF%E4%B9%B0%E4%BA%86",
+      "title": "联合国回应“梁杰财遇袭身亡”",
+      "url": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E5%9B%9E%E5%BA%94%E2%80%9C%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "漫威公告删除《复联5》见面会嘉宾名单",
+      "url": "https://www.baidu.com/s?wd=%E6%BC%AB%E5%A8%81%E5%85%AC%E5%91%8A%E5%88%A0%E9%99%A4%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E8%A7%81%E9%9D%A2%E4%BC%9A%E5%98%89%E5%AE%BE%E5%90%8D%E5%8D%95",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国游客在菲律宾当众割喉大学生",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%B8%B8%E5%AE%A2%E5%9C%A8%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%BD%93%E4%BC%97%E5%89%B2%E5%96%89%E5%A4%A7%E5%AD%A6%E7%94%9F",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI进入系统战",
+      "url": "https://www.baidu.com/s?wd=AI%E8%BF%9B%E5%85%A5%E7%B3%BB%E7%BB%9F%E6%88%98",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -106,18 +166,58 @@
       ]
     },
     {
-      "title": "安徽省政协原副主席姚玉舟被开除党籍",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E7%9C%81%E6%94%BF%E5%8D%8F%E5%8E%9F%E5%89%AF%E4%B8%BB%E5%B8%AD%E5%A7%9A%E7%8E%89%E8%88%9F%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D",
+      "title": "AI还没取代律师 已经开始收购律所了",
+      "url": "https://www.baidu.com/s?wd=AI%E8%BF%98%E6%B2%A1%E5%8F%96%E4%BB%A3%E5%BE%8B%E5%B8%88+%E5%B7%B2%E7%BB%8F%E5%BC%80%E5%A7%8B%E6%94%B6%E8%B4%AD%E5%BE%8B%E6%89%80%E4%BA%86",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2026空中舞蹈冠军赛在天津举行 舞者空中竞逐展风采",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745743.shtml",
+      "title": "12:0全票通过，美联储再次加息25个基点！预计2027年还要加2～3次；特朗普：应降息！凯文·沃什：通胀水平仍然过高，不应只关注股市",
+      "url": "http://baijiahao.baidu.com/s?id=1884138968291322698",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "联合国回应“梁杰财遇袭身亡”：对这一骇人听闻的消息深感悲痛",
+      "url": "http://baijiahao.baidu.com/s?id=1884157825741391094",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国众议员梅斯主张对害死的梁杰财17岁嫌犯判死刑、13岁嫌犯终身监禁；表弟吴继明：等待法律公正的审判",
+      "url": "http://baijiahao.baidu.com/s?id=1884139185213111882",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国亚裔律师协会主席拆解梁杰财案：未满13岁嫌疑人或仅矫治，呼吁检方评估“仇恨犯罪”指控",
+      "url": "http://baijiahao.baidu.com/s?id=1884105970596981686",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "河南年内进出口规模首次突破万亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746068.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +226,8 @@
       ]
     },
     {
-      "title": "中国航发系统机载产品系列和“太行”燃机矩阵在航展组团亮相",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745744.shtml",
+      "title": "体育盛会“邂逅”冬训热 广西北海绘体旅融合活力画卷",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746048.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,108 +236,8 @@
       ]
     },
     {
-      "title": "内塔尼亚胡或将失去总理职位",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745749.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "同济大学“熊猫叨叨”培训班开讲 赋能来华留学生讲好中国故事",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745739.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "韩国最高法院院长面临弹劾动议",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745709.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "聚焦低空安全与发展 “天行、天卫、天工”与同心圆计划联袂发布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745742.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "日本自民党总部及首相官邸遇袭案被告获刑15年",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745706.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "以官员称以黎将于10日举行新一轮军事层级会谈",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745748.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "别只怪手机和平板！这些习惯正在掏空孩子“视力存款”",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745747.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "第十六届中国航展：中国兵器馆人气旺",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213476.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "查出颈动脉斑块，就要吃阿司匹林……是真是假？",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745745.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国5个领域研究前沿热度指数领先！最新报告发布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745738.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745729.shtml",
+      "title": "吃个饭健个身，咋就成了“免费群演”？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745942.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
