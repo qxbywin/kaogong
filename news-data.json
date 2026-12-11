@@ -1,43 +1,13 @@
 {
-  "date": "2026-12-10",
-  "time": "19:53",
-  "generatedAt": "2026-12-10T19:53:36.362Z",
+  "date": "2026-12-11",
+  "time": "10:23",
+  "generatedAt": "2026-12-11T10:23:20.698Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "中央经济工作会议关注AI“就业影响”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%85%B3%E6%B3%A8AI%E2%80%9C%E5%B0%B1%E4%B8%9A%E5%BD%B1%E5%93%8D%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 3,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（经济观察）中央经济工作会议12字定调对外开放新格局",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "探访马中关丹国际物流园：马东铁打通物流脉络 重塑区域产业格局",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10746584.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746575.shtml",
+      "title": "京津冀科技金融联盟座谈会在津召开 共商三地协同创新",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747034.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 2,
@@ -46,10 +16,40 @@
       ]
     },
     {
-      "title": "中央经济工作会议在北京举行",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C",
-      "source": "百度热搜",
+      "title": "（经济观察）中央明确房地产新定位 新模式将进入“实施年”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747031.shtml",
+      "source": "中国新闻网",
       "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "视频丨中央经济工作会议给楼市划了哪些重点？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747015.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "读懂中央经济工作会议释放出的重磅信号",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746983.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "瑞幸咖啡亮相2027WAIC HK全球启新盛会，以数智化实践连接科创与消费",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747010.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
       "score": 2,
       "exams": [
         "申论素材"
@@ -66,28 +66,28 @@
       ]
     },
     {
-      "title": "中央经济工作会议再提降准降息",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%86%8D%E6%8F%90%E9%99%8D%E5%87%86%E9%99%8D%E6%81%AF",
+      "title": "黄仁勋承诺收紧AI芯片管控，外交部回应",
+      "url": "http://baijiahao.baidu.com/s?id=1884263979882909754",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "international",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中央经济工作会议重新定位房地产",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8D%E6%96%B0%E5%AE%9A%E4%BD%8D%E6%88%BF%E5%9C%B0%E4%BA%A7",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 2,
+      "title": "“北斗星”宣讲队：把党的创新理论讲到群众心坎上",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746996.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "普京“年度盘点”：俄安全保障依托“三大支柱” 大国对话能够达成共识",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746608.shtml",
+      "title": "中国水利代表团出席2026年联合国水大会",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747020.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -96,109 +96,9 @@
       ]
     },
     {
-      "title": "王毅会见慕尼黑安全会议主席伊辛格",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746605.shtml",
+      "title": "探访南京大屠杀幸存者｜刘民生：再也没有人敢来欺负我们中国人",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747017.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国11月CPI环比下降0.1%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "欧盟发布“多元化欧盟”一揽子方案 中国商务部：密切关注、持续评估",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "香港特区政府财政司司长率团访渝 冀两地加强企业对接",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746583.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "前11月广西外贸7929.8亿元 亚太市场拓展空间可期",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10746566.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（投资中国）全球水产巨头美威在天津投产三文鱼深加工生产线",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746564.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "黑龙江入境旅游推介会在哈举行 境外旅行商共拓冰雪海外市场",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746582.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "第23届粤港澳国际体育用品博览会在广州举办",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746580.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "四川眉山：“东坡文化月”暨“眉州冬韵”文旅消费季启动",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746574.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中央定调生育政策",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "高中学龄人口2029年达峰",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0",
-      "source": "百度热搜",
       "cat": "society",
       "score": 1,
       "exams": [
@@ -206,8 +106,48 @@
       ]
     },
     {
-      "title": "中国运动鞋服市场 越南制造越来越多",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%90%E5%8A%A8%E9%9E%8B%E6%9C%8D%E5%B8%82%E5%9C%BA+%E8%B6%8A%E5%8D%97%E5%88%B6%E9%80%A0%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A",
+      "title": "外媒关注2027年中国经济将“稳中求进”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747005.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "奋进“两个攀升”·新观察丨产业蝶变 向新攀高",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747003.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "（走进中国乡村）广西融安香杉撑起百亿产业 产品加速出海",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746995.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "习近平将赴美国出席G20峰会",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国汽车如何“扎根”全球市场",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA",
       "source": "百度热搜",
       "cat": "economy",
       "score": 1,
@@ -216,8 +156,28 @@
       ]
     },
     {
-      "title": "中央定调居民增收 这次信号不一样",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E5%B1%85%E6%B0%91%E5%A2%9E%E6%94%B6+%E8%BF%99%E6%AC%A1%E4%BF%A1%E5%8F%B7%E4%B8%8D%E4%B8%80%E6%A0%B7",
+      "title": "追踪濒死病猪宰销产业链",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E8%B8%AA%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E5%AE%B0%E9%94%80%E4%BA%A7%E4%B8%9A%E9%93%BE",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "英伟达芯片改售为租",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "高校教师称凭捐器官截图换考试资格",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E6%A0%A1%E6%95%99%E5%B8%88%E7%A7%B0%E5%87%AD%E6%8D%90%E5%99%A8%E5%AE%98%E6%88%AA%E5%9B%BE%E6%8D%A2%E8%80%83%E8%AF%95%E8%B5%84%E6%A0%BC",
       "source": "百度热搜",
       "cat": "policy",
       "score": 1,
@@ -226,18 +186,58 @@
       ]
     },
     {
-      "title": "中央：加大对地方转移支付力度",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%EF%BC%9A%E5%8A%A0%E5%A4%A7%E5%AF%B9%E5%9C%B0%E6%96%B9%E8%BD%AC%E7%A7%BB%E6%94%AF%E4%BB%98%E5%8A%9B%E5%BA%A6",
+      "title": "中方将出席G20峰会 外交部介绍情况",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A+%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E6%83%85%E5%86%B5",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中方：强烈敦促美方遵守国际经贸规则",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E9%81%B5%E5%AE%88%E5%9B%BD%E9%99%85%E7%BB%8F%E8%B4%B8%E8%A7%84%E5%88%99",
+      "title": "中方回应“黄仁勋承诺收紧芯片管控”",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AF%BA%E6%94%B6%E7%B4%A7%E8%8A%AF%E7%89%87%E7%AE%A1%E6%8E%A7%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新华社快讯：习近平将赴美国出席二十国集团领导人峰会",
+      "url": "http://baijiahao.baidu.com/s?id=1884262311036960067",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "视频丨习近平将赴美国出席二十国集团领导人峰会",
+      "url": "http://baijiahao.baidu.com/s?id=1884262370568902829",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "G20峰会重回美国 中国方案备受期待",
+      "url": "http://baijiahao.baidu.com/s?id=1884226710177237486",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国下月举办G20峰会期间，是否会举行第二次中俄美三国元首会晤，外交部回应",
+      "url": "http://baijiahao.baidu.com/s?id=1882361459939368911",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
