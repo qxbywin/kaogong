@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-13",
-  "time": "08:43",
-  "generatedAt": "2026-12-13T08:43:56.661Z",
+  "date": "2026-12-14",
+  "time": "01:07",
+  "generatedAt": "2026-12-14T01:07:04.149Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "一组数据看经济蓬勃新动能",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD",
-      "source": "百度热搜",
-      "cat": "economy",
+      "title": "多部门部署明年经济工作重点，信息量大→",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748082.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "财政部：将适当提高养老金",
-      "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91",
+      "title": "中央经济工作会议提到一个新词",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E6%8F%90%E5%88%B0%E4%B8%80%E4%B8%AA%E6%96%B0%E8%AF%8D",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "联合国前副秘书长：期待G20峰会推动合作共赢 中国绿色发展理念值得借鉴",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747862.shtml",
+      "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748072.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -36,58 +36,8 @@
       ]
     },
     {
-      "title": "广西首个侨乡国际传播中心揭牌成立",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-13/10747839.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "世界未来学校联盟在沪成立  探索数智时代学校教育的可能未来",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747838.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "陈金敦：大湾区正成为联通中国科创生态与泰国市场的关键纽带",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747840.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国际剑联花剑世界杯（上海站）开幕   中国选手张思琪获女子个人项目季军",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747832.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "三国人物“闯”浦东：AIGC招商微短剧海外“破圈”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747831.shtml",
+      "title": "什么样的思政教师不会被AI替代",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748063.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -96,8 +46,8 @@
       ]
     },
     {
-      "title": "光影架桥，和合共生：第八届海南岛国际电影节东南亚系列文化活动收官",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747830.shtml",
+      "title": "习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748060.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -106,138 +56,188 @@
       ]
     },
     {
-      "title": "美国纽约举行集会游行悼念梁杰财 纽约州参议员：我们需要正义、安全、追责、改变",
-      "url": "http://www.chinanews.com.cn/gj/shipin/cns-d/2026/12-13/news1077704.shtml",
+      "title": "习近平抵达迈阿密出席G20峰会",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "俄外长抵美 穿短袖牛仔裤走下舷梯",
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "1.5万件中央救灾物资驰援豫鄂湘",
+      "url": "https://www.baidu.com/s?wd=1.5%E4%B8%87%E4%BB%B6%E4%B8%AD%E5%A4%AE%E6%95%91%E7%81%BE%E7%89%A9%E8%B5%84%E9%A9%B0%E6%8F%B4%E8%B1%AB%E9%84%82%E6%B9%98",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "南京烛光祭现场AI重现东京审判",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E7%83%9B%E5%85%89%E7%A5%AD%E7%8E%B0%E5%9C%BAAI%E9%87%8D%E7%8E%B0%E4%B8%9C%E4%BA%AC%E5%AE%A1%E5%88%A4",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "数学家陶哲轩谈AI：人类不再是智力世界的中心，一场认知革命已经开始",
+      "url": "http://baijiahao.baidu.com/s?id=1884502755384079506",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+      "url": "http://baijiahao.baidu.com/s?id=1884428256485150147",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "大国外交最前线丨G20迈阿密峰会召开在即！",
+      "url": "http://baijiahao.baidu.com/s?id=1884470931248817198",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "甘肃会宁地震已致甘肃14人遇难",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748085.shtml",
       "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "G20峰会在即，世界期待中国声音",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747669.shtml",
+      "title": "复合业态经营场所违规接纳未成年人，该由谁来管？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
       "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "“洋创客”AI在中国",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747674.shtml",
+      "title": "讨薪遇上“老赖”，辛苦钱如何要回",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748080.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "G20峰会看点前瞻",
-      "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
+      "title": "中卢媒体圆桌会在基加利举行",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748079.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "90后靠AI宠物视频副业月入超10万",
-      "url": "https://www.baidu.com/s?wd=90%E5%90%8E%E9%9D%A0AI%E5%AE%A0%E7%89%A9%E8%A7%86%E9%A2%91%E5%89%AF%E4%B8%9A%E6%9C%88%E5%85%A5%E8%B6%8510%E4%B8%87",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
+      "title": "中国竞技体育从“重点突破”到“全面均衡”",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748078.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中国女孩买走国际农场八九成皮毛",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%AD%A9%E4%B9%B0%E8%B5%B0%E5%9B%BD%E9%99%85%E5%86%9C%E5%9C%BA%E5%85%AB%E4%B9%9D%E6%88%90%E7%9A%AE%E6%AF%9B",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
+      "title": "“挂不到号”“配不到药”窗口，让患者少跑空",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748077.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "央视曝光后 山西省召开警示教育大会",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E5%B1%B1%E8%A5%BF%E7%9C%81%E5%8F%AC%E5%BC%80%E8%AD%A6%E7%A4%BA%E6%95%99%E8%82%B2%E5%A4%A7%E4%BC%9A",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
+      "title": "没有物业，小区公共账怎么管？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748076.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "丈母娘疯抢的AI从业者不受大厂待见了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%88%E6%AF%8D%E5%A8%98%E7%96%AF%E6%8A%A2%E7%9A%84AI%E4%BB%8E%E4%B8%9A%E8%80%85%E4%B8%8D%E5%8F%97%E5%A4%A7%E5%8E%82%E5%BE%85%E8%A7%81%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
+      "title": "为什么一到冬天，就想吃点甜的？",
+      "url": "https://www.chinanews.com.cn/life/2026/12-14/10748075.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "男子以为理发师经济困难多付1000元",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E4%BB%A5%E4%B8%BA%E7%90%86%E5%8F%91%E5%B8%88%E7%BB%8F%E6%B5%8E%E5%9B%B0%E9%9A%BE%E5%A4%9A%E4%BB%981000%E5%85%83",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
+      "title": "习近平会见德国总理默茨",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748070.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "深圳澡堂办夜校 芯片大佬讲课",
-      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E6%BE%A1%E5%A0%82%E5%8A%9E%E5%A4%9C%E6%A0%A1+%E8%8A%AF%E7%89%87%E5%A4%A7%E4%BD%AC%E8%AE%B2%E8%AF%BE",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
+      "title": "已成功救出数名被困群众 甘肃会宁地震搜救工作全面展开",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748071.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "消息称三星会长李在镕长女李元珠已入职谷歌，担任数据科学家",
-      "url": "http://baijiahao.baidu.com/s?id=1884441692012193631",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
+      "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748066.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
-      "url": "http://baijiahao.baidu.com/s?id=1884426394620016881",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "视频丨外交部介绍习近平主席出席二十国集团领导人峰会安排",
-      "url": "http://baijiahao.baidu.com/s?id=1884263500772113035",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
+      "title": "从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
