@@ -1,23 +1,13 @@
 {
-  "date": "2026-12-14",
-  "time": "15:49",
-  "generatedAt": "2026-12-14T15:49:58.744Z",
+  "date": "2026-12-15",
+  "time": "12:48",
+  "generatedAt": "2026-12-15T12:48:31.584Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "联合国人口基金吁为青年提供更大决策参与空间",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748660.shtml",
+      "title": "“投资龙江-向北开放推介会”在哈尔滨举办 丽商共寻对俄合作机遇",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749259.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 2,
@@ -26,48 +16,68 @@
       ]
     },
     {
-      "title": "习近平出席二十国集团领导人第二十一次峰会",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748680.shtml",
+      "title": "北京顺义将加快建设临空经济先行区和产城融合国际新城",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749252.shtml",
       "source": "中国新闻网",
       "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“十五五”中国将推动更多中国认证检测机构走向国际市场",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749249.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "香港金管局和国际商会在港成立“全球贸易融资中心”",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749242.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI“长出”新岗位 AI训练数据催生就业新赛道",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749243.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749271.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "二十国集团领导人第二十一次峰会在迈阿密开幕",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213999.shtml",
+      "title": "（近观中国）为世界经济谋增长，习近平这12个字意味深长",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749264.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "美媒：多国领导人陆续抵达G20峰会主会场",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "G20迈阿密峰会国际媒体中心：媒体记者开展工作",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213996.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
+      "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749265.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -76,78 +86,28 @@
       ]
     },
     {
-      "title": "全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml",
+      "title": "拾光纪·“贸易畅通对全球经济‘肌体’健康至关重要”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749248.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "1.3万件中央救灾物资运抵甘肃、宁夏地震灾区",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml",
+      "title": "一见·从G20看完善全球经济治理的中国方案",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749244.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "G20迈阿密峰会国际媒体中心：媒体记者准备开展报道工作",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213991.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026中国品牌全球行在港举行 助力中国品牌走向国际",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748645.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "杭州工业智能创新生态基地成立",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748652.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广东已有25家港澳服务提供者开设或运营养老机构",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748623.shtml",
+      "title": "京川专家齐聚四川井研 “九乐合作”优质医疗资源下沉惠民生",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749257.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -156,9 +116,9 @@
       ]
     },
     {
-      "title": "习近平出席G20峰会",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
-      "source": "百度热搜",
+      "title": "香港国际机场获评2026年“全球最佳机场”",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749247.shtml",
+      "source": "中国新闻网",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -166,29 +126,9 @@
       ]
     },
     {
-      "title": "G20峰会两只中国媒体包同框",
-      "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "迈阿密迎来G20峰会时刻",
-      "url": "https://www.baidu.com/s?wd=%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%9D%A5G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E5%88%BB",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "提高养老金 向待遇较低群体倾斜",
-      "url": "https://www.baidu.com/s?wd=%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91+%E5%90%91%E5%BE%85%E9%81%87%E8%BE%83%E4%BD%8E%E7%BE%A4%E4%BD%93%E5%80%BE%E6%96%9C",
-      "source": "百度热搜",
+      "title": "河北加快构建雄安新区现代教育体系",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749241.shtml",
+      "source": "中国新闻网",
       "cat": "society",
       "score": 1,
       "exams": [
@@ -196,9 +136,9 @@
       ]
     },
     {
-      "title": "G20峰会特朗普请谁不请谁有讲究",
-      "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B7%E8%B0%81%E4%B8%8D%E8%AF%B7%E8%B0%81%E6%9C%89%E8%AE%B2%E7%A9%B6",
-      "source": "百度热搜",
+      "title": "台湾垦丁野外梅花鹿逾3600只  人鹿冲突引关注",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749239.shtml",
+      "source": "中国新闻网",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -206,8 +146,8 @@
       ]
     },
     {
-      "title": "八个维度读懂明年经济工作“施工图”",
-      "url": "https://www.baidu.com/s?wd=%E5%85%AB%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E2%80%9C%E6%96%BD%E5%B7%A5%E5%9B%BE%E2%80%9D",
+      "title": "消费税新政落地带来哪些变化",
+      "url": "https://www.baidu.com/s?wd=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96",
       "source": "百度热搜",
       "cat": "economy",
       "score": 1,
@@ -216,8 +156,48 @@
       ]
     },
     {
-      "title": "高市贴了美国冷屁股 日媒哑巴了",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E8%B4%B4%E4%BA%86%E7%BE%8E%E5%9B%BD%E5%86%B7%E5%B1%81%E8%82%A1+%E6%97%A5%E5%AA%92%E5%93%91%E5%B7%B4%E4%BA%86",
+      "title": "浙大博士称彻底解决JEPA引爆AI圈",
+      "url": "https://www.baidu.com/s?wd=%E6%B5%99%E5%A4%A7%E5%8D%9A%E5%A3%AB%E7%A7%B0%E5%BD%BB%E5%BA%95%E8%A7%A3%E5%86%B3JEPA%E5%BC%95%E7%88%86AI%E5%9C%88",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "武汉教育局：12月16日再停课一天",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中方回应特朗普称将延长贸易休战",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国足球值不值得投资？宋凯回应",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%B6%B3%E7%90%83%E5%80%BC%E4%B8%8D%E5%80%BC%E5%BE%97%E6%8A%95%E8%B5%84%EF%BC%9F%E5%AE%8B%E5%87%AF%E5%9B%9E%E5%BA%94",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "G20迈阿密峰会首日，习近平主席日程繁忙",
+      "url": "http://baijiahao.baidu.com/s?id=1884642331175400734",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -226,21 +206,41 @@
       ]
     },
     {
-      "title": "中央财办重磅发声 信息量很大",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%B4%A2%E5%8A%9E%E9%87%8D%E7%A3%85%E5%8F%91%E5%A3%B0+%E4%BF%A1%E6%81%AF%E9%87%8F%E5%BE%88%E5%A4%A7",
+      "title": "新华图讯｜习近平出席二十国集团领导人峰会欢迎晚宴",
+      "url": "http://baijiahao.baidu.com/s?id=1884618262178591640",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中国成功发射卫星互联网低轨31组卫星",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%8D%AB%E6%98%9F%E4%BA%92%E8%81%94%E7%BD%91%E4%BD%8E%E8%BD%A831%E7%BB%84%E5%8D%AB%E6%98%9F",
+      "title": "特朗普与梅拉尼娅在G20晚宴欢迎来宾；特朗普亲自安排晚宴座次，菜单包括海鲈鱼、苹果慕斯；马斯克、奥尔特曼、库克等科技巨头计划出席",
+      "url": "http://baijiahao.baidu.com/s?id=1884602621039417853",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749267.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "赵乐际对阿尔及利亚进行正式友好访问",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749224.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
