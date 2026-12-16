@@ -1,85 +1,175 @@
 {
   "date": "2026-12-16",
-  "time": "06:39",
-  "generatedAt": "2026-12-16T06:39:16.746Z",
+  "time": "18:06",
+  "generatedAt": "2026-12-16T18:06:44.290Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "建行，发布两项科技金融方案！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749644.shtml",
+      "title": "中央定调明年经济工作主线 这三类群体迎民生利好",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "policy",
+      "score": 3,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "特朗普：美国愿向中国出口更多芯片",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87",
+      "title": "解读中央经济工作会议：新动能“新”在哪",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国际足联维持2030年世界杯48支参赛队规模",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750069.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI如何成为媒体进化动能？这场论坛输出可复制实践路径",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750058.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "根特大学汉学家：中国传统智慧为国际协作提供启示",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750026.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750020.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "第三期经济、社会及文化权利人才研修班活动走进杭州",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750010.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "多国领事及商协会代表四川共话合作：深耕产业互补 畅通双向对接",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750047.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“十五五”开局之年，看中国经济向新向优向好答卷",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750049.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国际组织加速集聚北京朝阳 第四使馆区建设高标准推进",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750041.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "数读消费市场新动向",
+      "url": "https://www.baidu.com/s?wd=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "高市早苗G20峰会6个鞠躬被批作秀",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B3%B0%E4%BC%9A6%E4%B8%AA%E9%9E%A0%E8%BA%AC%E8%A2%AB%E6%89%B9%E4%BD%9C%E7%A7%80",
       "source": "百度热搜",
       "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "台陆委会称没有“台独”问题 国台办：误导国际社会的伎俩",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749651.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "今年1-11月中国职工医保费收入同比增长6.9%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749650.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "业内探讨推动消费纠纷处置从被动接诉转向前置化解",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749643.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "近镜头｜习近平主席把脉全球经济“肌体”健康",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749606.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "欧盟移单释放积极信号 美欧制裁清单应当继续动态调整",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749637.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749630.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
+      "title": "能猜密码、复原碎纸，OpenAI新模型开始挑战人类的隐私防线",
+      "url": "http://baijiahao.baidu.com/s?id=1884708894357925073",
+      "source": "百度热搜",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -87,7 +177,7 @@
     },
     {
       "title": "习近平出席美国总统特朗普举行的晚宴",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4",
+      "url": "http://baijiahao.baidu.com/s?id=1884704448473085743",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -96,138 +186,8 @@
       ]
     },
     {
-      "title": "11月国民经济成绩单公布",
-      "url": "https://www.baidu.com/s?wd=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "经济发展不断上“新”",
-      "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%B8%8D%E6%96%AD%E4%B8%8A%E2%80%9C%E6%96%B0%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "特朗普：乌克兰永远不会加入北约",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%8A%A0%E5%85%A5%E5%8C%97%E7%BA%A6",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "吉林省委常委、统战部部长邱江被查",
-      "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%E7%9C%81%E5%A7%94%E5%B8%B8%E5%A7%94%E3%80%81%E7%BB%9F%E6%88%98%E9%83%A8%E9%83%A8%E9%95%BF%E9%82%B1%E6%B1%9F%E8%A2%AB%E6%9F%A5",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "特朗普称英伟达损害了经济",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8D%9F%E5%AE%B3%E4%BA%86%E7%BB%8F%E6%B5%8E",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "濒死病猪事件冲击哈尔滨红肠产业",
-      "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B6%E5%86%B2%E5%87%BB%E5%93%88%E5%B0%94%E6%BB%A8%E7%BA%A2%E8%82%A0%E4%BA%A7%E4%B8%9A",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "特朗普回应为何没在G20峰会批评普京",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E4%B8%BA%E4%BD%95%E6%B2%A1%E5%9C%A8G20%E5%B3%B0%E4%BC%9A%E6%89%B9%E8%AF%84%E6%99%AE%E4%BA%AC",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "食堂打包被通报批评扣奖金 公司回应",
-      "url": "https://www.baidu.com/s?wd=%E9%A3%9F%E5%A0%82%E6%89%93%E5%8C%85%E8%A2%AB%E9%80%9A%E6%8A%A5%E6%89%B9%E8%AF%84%E6%89%A3%E5%A5%96%E9%87%91+%E5%85%AC%E5%8F%B8%E5%9B%9E%E5%BA%94",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "《复联5》有人夸有人懵：剧情像AI拼凑",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E6%9C%89%E4%BA%BA%E5%A4%B8%E6%9C%89%E4%BA%BA%E6%87%B5%EF%BC%9A%E5%89%A7%E6%83%85%E5%83%8FAI%E6%8B%BC%E5%87%91",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "联合国或迎60余年来首位临时掌门人",
-      "url": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E6%88%96%E8%BF%8E60%E4%BD%99%E5%B9%B4%E6%9D%A5%E9%A6%96%E4%BD%8D%E4%B8%B4%E6%97%B6%E6%8E%8C%E9%97%A8%E4%BA%BA",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "特朗普再为黄仁勋辩护：他是芯片天才，但其他方面或许没那么出色",
-      "url": "http://baijiahao.baidu.com/s?id=1884688132501761215",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "濒死病猪事件冲击哈尔滨红肠产业，老字号直播间急晒肉源供应商，有消费者半路拦截快递退货",
-      "url": "http://baijiahao.baidu.com/s?id=1884657005655746766",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "拾光纪·G20峰会现场，两只来自中国的媒体包同框了",
-      "url": "http://baijiahao.baidu.com/s?id=1884554105523127106",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "直播海报：走进《冰雪奇缘》、打卡中外地标……冰雪大世界给你“整”个世界",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749667.shtml",
+      "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +196,48 @@
       ]
     },
     {
-      "title": "收到“车辆召回”短信别急着点！警方拆解新型诈骗套路",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749653.shtml",
+      "title": "光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "麦家：文学和新闻本是一体同源",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750057.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
