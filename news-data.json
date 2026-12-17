@@ -1,13 +1,33 @@
 {
   "date": "2026-12-17",
-  "time": "06:13",
-  "generatedAt": "2026-12-17T06:13:10.366Z",
+  "time": "13:28",
+  "generatedAt": "2026-12-17T13:28:41.569Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "我国核技术应用产业发展目标公布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750279.shtml",
+      "title": "涉案逾2亿美元：美国警方追回被盗英伟达芯片，逮捕两名非法入境印度公民",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750668.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "努力稳住房地产市场，这个“稳”字怎么看",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750667.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "低空数智产业人才培养与专业建设“产教融合面对面”活动在安徽举行",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750662.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -16,28 +36,28 @@
       ]
     },
     {
-      "title": "新疆兵团科技创新大会暨科技奖励大会召开",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750270.shtml",
+      "title": "兰州百合“鲜”到美国",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750661.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml",
+      "title": "欧盟对俄罗斯发起第22轮制裁",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750628.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "海南已启动761个城市更新项目 总投资5200亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750246.shtml",
+      "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -46,8 +66,18 @@
       ]
     },
     {
-      "title": "APEC深圳时刻 中国银行全链条金融服务赋能亚太合作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750243.shtml",
+      "title": "APEC会议周出彩的“广东三道茶”亮相深圳茶博会",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750650.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国低空装备“飞入”多元场景 产业化提速",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750649.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,38 +86,18 @@
       ]
     },
     {
-      "title": "中国国际商会会员系列活动—国别沙龙· 马来西亚专场经贸交流会",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750241.shtml",
+      "title": "政策红利加速释放 海口开放动能跃升",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "延安设立“港澳青少年爱国主义教育基地”",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750235.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（近观中国）支持创新，习近平强调避免马太效应",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750228.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "习近平圆满结束出席G20峰会",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+      "title": "习近平主席的G20峰会时间",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E9%97%B4",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -96,58 +106,28 @@
       ]
     },
     {
-      "title": "特朗普：若美不卖 中国很快能造好芯片",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8B%A5%E7%BE%8E%E4%B8%8D%E5%8D%96+%E4%B8%AD%E5%9B%BD%E5%BE%88%E5%BF%AB%E8%83%BD%E9%80%A0%E5%A5%BD%E8%8A%AF%E7%89%87",
+      "title": "为世界经济开辟更广阔的发展空间",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "火箭雄鹿爆发冲突",
-      "url": "https://www.baidu.com/s?wd=%E7%81%AB%E7%AE%AD%E9%9B%84%E9%B9%BF%E7%88%86%E5%8F%91%E5%86%B2%E7%AA%81",
+      "title": "国务院食安办挂牌督办哈尔滨猪肉事件",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E9%A3%9F%E5%AE%89%E5%8A%9E%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "多名落马官员违规使用虚假身份证件",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%90%8D%E8%90%BD%E9%A9%AC%E5%AE%98%E5%91%98%E8%BF%9D%E8%A7%84%E4%BD%BF%E7%94%A8%E8%99%9A%E5%81%87%E8%BA%AB%E4%BB%BD%E8%AF%81%E4%BB%B6",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI短剧《卿本红尘却相宜》爆火",
-      "url": "https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E3%80%8A%E5%8D%BF%E6%9C%AC%E7%BA%A2%E5%B0%98%E5%8D%B4%E7%9B%B8%E5%AE%9C%E3%80%8B%E7%88%86%E7%81%AB",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "个人养老金1.2万元额度将清零",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AA%E4%BA%BA%E5%85%BB%E8%80%81%E9%87%911.2%E4%B8%87%E5%85%83%E9%A2%9D%E5%BA%A6%E5%B0%86%E6%B8%85%E9%9B%B6",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "联合国已无限逼近“无掌门人”状态",
-      "url": "https://www.baidu.com/s?wd=%E8%81%94%E5%90%88%E5%9B%BD%E5%B7%B2%E6%97%A0%E9%99%90%E9%80%BC%E8%BF%91%E2%80%9C%E6%97%A0%E6%8E%8C%E9%97%A8%E4%BA%BA%E2%80%9D%E7%8A%B6%E6%80%81",
+      "title": "TikTok回应欧盟委员会罚款19.1亿欧元",
+      "url": "https://www.baidu.com/s?wd=TikTok%E5%9B%9E%E5%BA%94%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E7%BD%9A%E6%AC%BE19.1%E4%BA%BF%E6%AC%A7%E5%85%83",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -156,8 +136,18 @@
       ]
     },
     {
-      "title": "NY Post Top News｜关于加州非法印度人2亿美元英伟达芯片盗窃案的新细节浮出水面，该案引发了国家安全担忧",
-      "url": "http://baijiahao.baidu.com/s?id=1884774402065609599",
+      "title": "加拿大总理拿美国席牌逗笑特朗普",
+      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%80%BB%E7%90%86%E6%8B%BF%E7%BE%8E%E5%9B%BD%E5%B8%AD%E7%89%8C%E9%80%97%E7%AC%91%E7%89%B9%E6%9C%97%E6%99%AE",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "英伟达价值逾2亿美元芯片被盗",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%BB%B7%E5%80%BC%E9%80%BE2%E4%BA%BF%E7%BE%8E%E5%85%83%E8%8A%AF%E7%89%87%E8%A2%AB%E7%9B%97",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -166,18 +156,38 @@
       ]
     },
     {
-      "title": "消息称SpaceX联手博通开发AI芯片，降低对英伟达依赖",
-      "url": "http://baijiahao.baidu.com/s?id=1884773318832041591",
+      "title": "外交部：敦促日方停止在台湾问题挑衅",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E6%95%A6%E4%BF%83%E6%97%A5%E6%96%B9%E5%81%9C%E6%AD%A2%E5%9C%A8%E5%8F%B0%E6%B9%BE%E9%97%AE%E9%A2%98%E6%8C%91%E8%A1%85",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "国家标准委公布首批全国标准实施监测点名单",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750277.shtml",
+      "title": "泽连斯基称停战即刻卸任，绝非软弱认怂，倒逼俄美做最终的选择",
+      "url": "http://baijiahao.baidu.com/s?id=1884769071374343748",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "北京昌平警方通报荣梓杉案：荣某某、周某某涉嫌强奸罪被刑拘",
+      "url": "http://baijiahao.baidu.com/s?id=1884819444988646564",
+      "source": "百度热搜",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +196,8 @@
       ]
     },
     {
-      "title": "太湖南岸，生态优势如何“长”成发展范式？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750272.shtml",
+      "title": "“十五五”高铁建设，重在联网补网强链",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750669.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +206,8 @@
       ]
     },
     {
-      "title": "民调显示：近七成台湾民众支持岛内政党就台湾未来走向举行辩论",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750260.shtml",
+      "title": "印度矿难遇难人数升至33人",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750657.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +216,8 @@
       ]
     },
     {
-      "title": "CBA常规赛第14轮：广州队胜四川队",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750266.shtml",
+      "title": "马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750638.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +226,8 @@
       ]
     },
     {
-      "title": "从“一袋洗衣粉”到全球行业龙头，这家民企做对了什么？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750263.shtml",
+      "title": "菲律宾副总统莎拉遭弹劾 永久取消担任公职资格",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750625.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,18 +236,8 @@
       ]
     },
     {
-      "title": "不烧秸秆、少施化肥，农民腰包反倒更鼓了？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750262.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "一片落叶的“高光时刻”：唐山乡村课堂刻出“人间万象”",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-17/10750254.shtml",
+      "title": "马来西亚单日新增386例登革热病例",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750621.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
