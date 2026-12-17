@@ -1,10 +1,20 @@
 {
   "date": "2026-12-17",
-  "time": "19:07",
-  "generatedAt": "2026-12-17T19:07:26.063Z",
+  "time": "22:53",
+  "generatedAt": "2026-12-17T22:53:49.405Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
+    {
+      "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
     {
       "title": "德国专家：中国倡议为全球经济治理改革注入新动力",
       "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750700.shtml",
@@ -86,16 +96,6 @@
       ]
     },
     {
-      "title": "菲律宾中东部9处海域受赤潮影响 贝类及小虾禁采禁食",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "习近平主席的G20峰会时间",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%84G20%E5%B3%B0%E4%BC%9A%E6%97%B6%E9%97%B4",
       "source": "百度热搜",
@@ -146,11 +146,31 @@
       ]
     },
     {
+      "title": "加拿大总理拿美国席牌逗笑特朗普",
+      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%80%BB%E7%90%86%E6%8B%BF%E7%BE%8E%E5%9B%BD%E5%B8%AD%E7%89%8C%E9%80%97%E7%AC%91%E7%89%B9%E6%9C%97%E6%99%AE",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
       "title": "泽连斯基称停战即刻卸任，绝非软弱认怂，倒逼俄美做最终的选择",
       "url": "http://baijiahao.baidu.com/s?id=1884769071374343748",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国团队分子筛“极微观”研究获突破 实现从“推测”到原子尺度“观测”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
@@ -218,26 +238,6 @@
     {
       "title": "杭州2026年入境过夜游客突破200万人次",
       "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750718.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750717.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
