@@ -1,53 +1,33 @@
 {
   "date": "2026-12-17",
-  "time": "13:28",
-  "generatedAt": "2026-12-17T13:28:41.569Z",
+  "time": "19:07",
+  "generatedAt": "2026-12-17T19:07:26.063Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "涉案逾2亿美元：美国警方追回被盗英伟达芯片，逮捕两名非法入境印度公民",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750668.shtml",
+      "title": "德国专家：中国倡议为全球经济治理改革注入新动力",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750700.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "努力稳住房地产市场，这个“稳”字怎么看",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750667.shtml",
+      "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "低空数智产业人才培养与专业建设“产教融合面对面”活动在安徽举行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750662.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "兰州百合“鲜”到美国",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750661.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
       "title": "欧盟对俄罗斯发起第22轮制裁",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750628.shtml",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -56,8 +36,8 @@
       ]
     },
     {
-      "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
+      "title": "第三期经济、社会及文化权利人才研修班外方学员在浙江杭州参观",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750716.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -66,8 +46,8 @@
       ]
     },
     {
-      "title": "APEC会议周出彩的“广东三道茶”亮相深圳茶博会",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750650.shtml",
+      "title": "日本广岛市通过决议 要求坚持“无核三原则”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750711.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -76,8 +56,28 @@
       ]
     },
     {
-      "title": "中国低空装备“飞入”多元场景 产业化提速",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750649.shtml",
+      "title": "北京朝阳聚力建设“国际潮玩之都” 持续完善文化出海服务体系",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750705.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新加坡国立大学高级副校长：中国创新生态带来机遇",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750708.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "平陆运河赋能 广西多地加速拓展东盟市场",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750703.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -86,10 +86,10 @@
       ]
     },
     {
-      "title": "政策红利加速释放 海口开放动能跃升",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
+      "title": "菲律宾中东部9处海域受赤潮影响 贝类及小虾禁采禁食",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
@@ -116,16 +116,6 @@
       ]
     },
     {
-      "title": "国务院食安办挂牌督办哈尔滨猪肉事件",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E9%A3%9F%E5%AE%89%E5%8A%9E%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "TikTok回应欧盟委员会罚款19.1亿欧元",
       "url": "https://www.baidu.com/s?wd=TikTok%E5%9B%9E%E5%BA%94%E6%AC%A7%E7%9B%9F%E5%A7%94%E5%91%98%E4%BC%9A%E7%BD%9A%E6%AC%BE19.1%E4%BA%BF%E6%AC%A7%E5%85%83",
       "source": "百度热搜",
@@ -136,20 +126,10 @@
       ]
     },
     {
-      "title": "加拿大总理拿美国席牌逗笑特朗普",
-      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%80%BB%E7%90%86%E6%8B%BF%E7%BE%8E%E5%9B%BD%E5%B8%AD%E7%89%8C%E9%80%97%E7%AC%91%E7%89%B9%E6%9C%97%E6%99%AE",
+      "title": "国务院食安办挂牌督办哈尔滨猪肉事件",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E9%A3%9F%E5%AE%89%E5%8A%9E%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E%E5%93%88%E5%B0%94%E6%BB%A8%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6",
       "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "英伟达价值逾2亿美元芯片被盗",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%BB%B7%E5%80%BC%E9%80%BE2%E4%BA%BF%E7%BE%8E%E5%85%83%E8%8A%AF%E7%89%87%E8%A2%AB%E7%9B%97",
-      "source": "百度热搜",
-      "cat": "tech",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
@@ -176,18 +156,8 @@
       ]
     },
     {
-      "title": "北京昌平警方通报荣梓杉案：荣某某、周某某涉嫌强奸罪被刑拘",
-      "url": "http://baijiahao.baidu.com/s?id=1884819444988646564",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml",
+      "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +166,8 @@
       ]
     },
     {
-      "title": "“十五五”高铁建设，重在联网补网强链",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750669.shtml",
+      "title": "东盟香港经贸中心成立 搭建区域性经贸合作平台",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750727.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +176,8 @@
       ]
     },
     {
-      "title": "印度矿难遇难人数升至33人",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750657.shtml",
+      "title": "第十三届大江论坛吁推动两岸交流、共图民族复兴",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750723.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +186,8 @@
       ]
     },
     {
-      "title": "马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750638.shtml",
+      "title": "博主伪造百万捐款截图、实际仅捐0.1元，法律责任如何认定？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750722.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +196,8 @@
       ]
     },
     {
-      "title": "菲律宾副总统莎拉遭弹劾 永久取消担任公职资格",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750625.shtml",
+      "title": "2030年世界杯名额分配方案确定 中国队“抢票”难度几何？",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750720.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +206,38 @@
       ]
     },
     {
-      "title": "马来西亚单日新增386例登革热病例",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750621.shtml",
+      "title": "今年入境杭州外国人超49万人次  创历史新高",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750715.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "杭州2026年入境过夜游客突破200万人次",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750718.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750717.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
