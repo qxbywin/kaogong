@@ -1,16 +1,26 @@
 {
-  "date": "2026-12-18",
-  "time": "20:39",
-  "generatedAt": "2026-12-18T20:39:34.112Z",
+  "date": "2026-12-19",
+  "time": "00:41",
+  "generatedAt": "2026-12-19T00:41:40.330Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml",
+      "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
       "source": "中国新闻网",
       "cat": "international",
-      "score": 2,
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
@@ -86,40 +96,50 @@
       ]
     },
     {
-      "title": "山西长治能源转型嵌入产业升级 瞄准传统、新兴和未来",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "四川省磷产业高质量发展供需对接活动在犍为举行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751413.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "今年谷爱凌收入1.68亿郑钦文1.64亿",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E8%B0%B7%E7%88%B1%E5%87%8C%E6%94%B6%E5%85%A51.68%E4%BA%BF%E9%83%91%E9%92%A6%E6%96%871.64%E4%BA%BF",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "外交部谈日拟通过新版“安保三文件”：国际社会将密切关注日方后续行动",
-      "url": "http://baijiahao.baidu.com/s?id=1884898260927498487",
+      "title": "外交部连发4个严重",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D",
       "source": "百度热搜",
       "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "日本民众集会反对修订“安保三文件”",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%B0%91%E4%BC%97%E9%9B%86%E4%BC%9A%E5%8F%8D%E5%AF%B9%E4%BF%AE%E8%AE%A2%E2%80%9C%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "部分国际航班值机不用再排柜台",
+      "url": "https://www.baidu.com/s?wd=%E9%83%A8%E5%88%86%E5%9B%BD%E9%99%85%E8%88%AA%E7%8F%AD%E5%80%BC%E6%9C%BA%E4%B8%8D%E7%94%A8%E5%86%8D%E6%8E%92%E6%9F%9C%E5%8F%B0",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话、能说普通话",
+      "url": "http://baijiahao.baidu.com/s?id=1884946436543651550",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美股收盘：三大指数集体涨超1%；存储概念股大跌，美光科技跌超6%，闪迪跌超4%；Anthropic大涨近13%，市值破2万亿美元；金银下跌",
+      "url": "http://baijiahao.baidu.com/s?id=1884957970011969112",
+      "source": "百度热搜",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -136,108 +156,88 @@
       ]
     },
     {
+      "title": "“剧宿”火了！住酒店还能当演员？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "孩子得了流感，抗病毒药什么时候吃、吃多久？有些家长做错了！",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751453.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美参议院通过约1.4万亿美元农业法案",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "12月19日新闻早报",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-19/10751449.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751448.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "今日考研！这份提示出门前必看",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "首艘、首次、首台！本周多领域硬核成果上新",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
       "title": "我国成功发射遥感五十号05星",
       "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
-      "url": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "新疆留学生规模较2023年增长3.5倍",
-      "url": "https://www.chinanews.com.cn/ydyl/2026/12-18/10751430.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "小学生写个“估计”都被画红线？台湾这场“用语纠察”，查的根本不是语言",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751429.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "马来西亚最大电子钱包将向商家收取手续费",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
