@@ -1,63 +1,33 @@
 {
   "date": "2026-12-20",
-  "time": "06:36",
-  "generatedAt": "2026-12-20T06:36:55.346Z",
+  "time": "13:33",
+  "generatedAt": "2026-12-20T13:33:48.954Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "一组数据感受中国经济稳健前行的底气",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E5%8F%97%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%A8%B3%E5%81%A5%E5%89%8D%E8%A1%8C%E7%9A%84%E5%BA%95%E6%B0%94",
-      "source": "百度热搜",
-      "cat": "economy",
+      "title": "聚焦生命健康前沿领域 良渚生命科技会议推动创新转化",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752097.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "西安赛格国际购物中心一顾客坠楼死亡，警方通报",
-      "url": "http://baijiahao.baidu.com/s?id=1885007664753731068",
+      "title": "韩文秀：2027年财政政策要从量和质两方面更好发力",
+      "url": "http://baijiahao.baidu.com/s?id=1885062973886915854",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "policy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "今年前11个月泉州对中亚五国进出口值同比增长27.3%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751928.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026年北京TOP游泳国际公开赛开幕",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751926.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "陈耀：民营经济发展环境“向优而进”需政府企业双向发力",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751922.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "钟惠波：新质生产力驱动因素正由资本转向数据与创新",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751921.shtml",
+      "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -66,18 +36,28 @@
       ]
     },
     {
-      "title": "一个负责任大国自信站在世界舞台中央",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751869.shtml",
+      "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "董煜：优化民营经济发展环境法治要先行",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-20/10751915.shtml",
+      "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -86,8 +66,8 @@
       ]
     },
     {
-      "title": "宗良：四方面发力激活民营经济活力",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751909.shtml",
+      "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -96,40 +76,20 @@
       ]
     },
     {
-      "title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751872.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "白岩松谈疑似病猪肉流向市场",
-      "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E7%96%91%E4%BC%BC%E7%97%85%E7%8C%AA%E8%82%89%E6%B5%81%E5%90%91%E5%B8%82%E5%9C%BA",
+      "title": "AI入侵服务器 半路变网瘾少年玩游戏",
+      "url": "https://www.baidu.com/s?wd=AI%E5%85%A5%E4%BE%B5%E6%9C%8D%E5%8A%A1%E5%99%A8+%E5%8D%8A%E8%B7%AF%E5%8F%98%E7%BD%91%E7%98%BE%E5%B0%91%E5%B9%B4%E7%8E%A9%E6%B8%B8%E6%88%8F",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "养老金明年将适当提高",
-      "url": "https://www.baidu.com/s?wd=%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98",
+      "title": "千禧年7大难题AI或已拿下5个",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%83%E7%A6%A7%E5%B9%B47%E5%A4%A7%E9%9A%BE%E9%A2%98AI%E6%88%96%E5%B7%B2%E6%8B%BF%E4%B8%8B5%E4%B8%AA",
       "source": "百度热搜",
-      "cat": "society",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -146,8 +106,18 @@
       ]
     },
     {
-      "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-      "url": "http://baijiahao.baidu.com/s?id=1884964352664579325",
+      "title": "千万粉丝博主日食记回应AI生成质疑",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%83%E4%B8%87%E7%B2%89%E4%B8%9D%E5%8D%9A%E4%B8%BB%E6%97%A5%E9%A3%9F%E8%AE%B0%E5%9B%9E%E5%BA%94AI%E7%94%9F%E6%88%90%E8%B4%A8%E7%96%91",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "胡冰被查 曾在国家信访局工作多年",
+      "url": "https://www.baidu.com/s?wd=%E8%83%A1%E5%86%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9C%A8%E5%9B%BD%E5%AE%B6%E4%BF%A1%E8%AE%BF%E5%B1%80%E5%B7%A5%E4%BD%9C%E5%A4%9A%E5%B9%B4",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -156,8 +126,18 @@
       ]
     },
     {
-      "title": "莆籍侨领陈永辉获圣保罗市议会嘉奖：缘起湄洲 情牵巴西",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-20/10751943.shtml",
+      "title": "中国社科院预测中国明年GDP增速",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A4%BE%E7%A7%91%E9%99%A2%E9%A2%84%E6%B5%8B%E4%B8%AD%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%80%9F",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从“工业牙齿”到“工业味精”   湖南“硬核之链”迈向价值链上游",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +146,8 @@
       ]
     },
     {
-      "title": "长三角地区外贸连续21个月保持增长",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml",
+      "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +156,8 @@
       ]
     },
     {
-      "title": "会宁受灾群众安置工作加紧进行 完成应急评估12000多户",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751944.shtml",
+      "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +166,8 @@
       ]
     },
     {
-      "title": "北京落叶去哪儿了？园林废弃物的“重生之路”→",
-      "url": "https://www.chinanews.com.cn/life/2026/12-20/10751942.shtml",
+      "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +176,8 @@
       ]
     },
     {
-      "title": "斯诺克苏格兰公开赛：中国球手会师决赛",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751939.shtml",
+      "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +186,8 @@
       ]
     },
     {
-      "title": "广西调拨1.44万件御寒物资 支撑做好救灾应急准备工作",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751941.shtml",
+      "title": "广西三江：雪后初霁风光美",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +196,8 @@
       ]
     },
     {
-      "title": "两周时间上涨近3米  鄱阳湖水位重回12米",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751938.shtml",
+      "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +206,8 @@
       ]
     },
     {
-      "title": "2026广州马拉松开跑 沃利伊、朴雪京夺冠",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751937.shtml",
+      "title": "南海救助局救起8名遇险渔民",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +216,28 @@
       ]
     },
     {
-      "title": "第三届芙蓉文学双年榜揭晓 20部作品书写时代变迁与人间冷暖",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751932.shtml",
+      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
