@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "time": "13:33",
-  "generatedAt": "2026-12-20T13:33:48.954Z",
+  "time": "18:37",
+  "generatedAt": "2026-12-20T18:37:03.877Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
@@ -66,26 +66,6 @@
       ]
     },
     {
-      "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI入侵服务器 半路变网瘾少年玩游戏",
-      "url": "https://www.baidu.com/s?wd=AI%E5%85%A5%E4%BE%B5%E6%9C%8D%E5%8A%A1%E5%99%A8+%E5%8D%8A%E8%B7%AF%E5%8F%98%E7%BD%91%E7%98%BE%E5%B0%91%E5%B9%B4%E7%8E%A9%E6%B8%B8%E6%88%8F",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "千禧年7大难题AI或已拿下5个",
       "url": "https://www.baidu.com/s?wd=%E5%8D%83%E7%A6%A7%E5%B9%B47%E5%A4%A7%E9%9A%BE%E9%A2%98AI%E6%88%96%E5%B7%B2%E6%8B%BF%E4%B8%8B5%E4%B8%AA",
       "source": "百度热搜",
@@ -96,8 +76,28 @@
       ]
     },
     {
-      "title": "硅谷大佬长文刷屏：明年AI十倍加速",
-      "url": "https://www.baidu.com/s?wd=%E7%A1%85%E8%B0%B7%E5%A4%A7%E4%BD%AC%E9%95%BF%E6%96%87%E5%88%B7%E5%B1%8F%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%8D%81%E5%80%8D%E5%8A%A0%E9%80%9F",
+      "title": "当AI不再稀缺 什么才是最值钱的资源",
+      "url": "https://www.baidu.com/s?wd=%E5%BD%93AI%E4%B8%8D%E5%86%8D%E7%A8%80%E7%BC%BA+%E4%BB%80%E4%B9%88%E6%89%8D%E6%98%AF%E6%9C%80%E5%80%BC%E9%92%B1%E7%9A%84%E8%B5%84%E6%BA%90",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI生成“体育生男友”网恋诈骗3万元",
+      "url": "https://www.baidu.com/s?wd=AI%E7%94%9F%E6%88%90%E2%80%9C%E4%BD%93%E8%82%B2%E7%94%9F%E7%94%B7%E5%8F%8B%E2%80%9D%E7%BD%91%E6%81%8B%E8%AF%88%E9%AA%973%E4%B8%87%E5%85%83",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI生意告别按token算账",
+      "url": "https://www.baidu.com/s?wd=AI%E7%94%9F%E6%84%8F%E5%91%8A%E5%88%AB%E6%8C%89token%E7%AE%97%E8%B4%A6",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,11 +126,91 @@
       ]
     },
     {
-      "title": "中国社科院预测中国明年GDP增速",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%A4%BE%E7%A7%91%E9%99%A2%E9%A2%84%E6%B5%8B%E4%B8%AD%E5%9B%BD%E6%98%8E%E5%B9%B4GDP%E5%A2%9E%E9%80%9F",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
+      "title": "甘肃会宁震区搭建完成2200套板房",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "内地对澳门送电量突破870亿千瓦时",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "澳门青年范定的甬城“球事”",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“霾”字当选2026年马来西亚年度汉字",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
@@ -158,86 +238,6 @@
     {
       "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
       "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西三江：雪后初霁风光美",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "南海救助局救起8名遇险渔民",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
