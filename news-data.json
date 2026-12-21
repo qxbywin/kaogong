@@ -1,53 +1,33 @@
 {
   "date": "2026-12-21",
-  "time": "02:20",
-  "generatedAt": "2026-12-21T02:20:41.803Z",
+  "time": "09:15",
+  "generatedAt": "2026-12-21T09:15:16.382Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "欧美日韩富豪的儿女都跑去卷AI赛道",
-      "url": "https://www.baidu.com/s?wd=%E6%AC%A7%E7%BE%8E%E6%97%A5%E9%9F%A9%E5%AF%8C%E8%B1%AA%E7%9A%84%E5%84%BF%E5%A5%B3%E9%83%BD%E8%B7%91%E5%8E%BB%E5%8D%B7AI%E8%B5%9B%E9%81%93",
+      "title": "美参院通过AI芯片出口管制法案，外交部：敦促美方尊重市场经济规律",
+      "url": "http://baijiahao.baidu.com/s?id=1885170062104488297",
       "source": "百度热搜",
       "cat": "international",
-      "score": 2,
+      "score": 3,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "商务部：推动消费扩容提质，优化消费品以旧换新政策",
-      "url": "http://baijiahao.baidu.com/s?id=1885105035010656264",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "为规范携宠消费服务 中消协等联合发出倡议",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752224.shtml",
+      "title": "英媒：AI赋能中国污水处理技术快速发展",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752394.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "我国中东部现近两年来最强低温雨雪冰冻过程 多地降水量破极值",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752227.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山西省人大常委会原副主任岳普煜被提起公诉",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
+      "title": "河北省政协原副主席姜德果一审被判无期徒刑",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752428.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -56,48 +36,18 @@
       ]
     },
     {
-      "title": "数据要素如何成为企业发展新资源？专家浙江绍兴对话",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752212.shtml",
+      "title": "闲置园所“变身”聚人气 漳州龙文探索民生服务综合体新“玩”法",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752419.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "深赣共建产业园招商对接会举行 产业合作迈向纵深",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752190.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "柴达木新能源大基地配套煤电项目开工 为清洁能源外送添“稳定器”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752186.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI时代 高校艺术人才培养的破题路径",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752215.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "大国元首外交，跨山越海再谱新篇",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752196.shtml",
+      "title": "中国和乌兹别克斯坦继续联合考古中亚代表性古城址",
+      "url": "https://www.chinanews.com.cn/ydyl/2026/12-21/10752416.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -106,8 +56,18 @@
       ]
     },
     {
-      "title": "贵阳：老城烟火里长出新消费",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752213.shtml",
+      "title": "中国篮球协会技术部副部长张密接受纪律审查和监察调查",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752418.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "世界银行上调2026年中国经济增速预期",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752401.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -116,8 +76,18 @@
       ]
     },
     {
-      "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml",
+      "title": "“四看”中国经济有底气",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752398.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "东风奕派品牌升级 把AI写进整车架构",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752402.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -126,9 +96,89 @@
       ]
     },
     {
-      "title": "当AI接手基础工作，年轻人如何成长",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml",
+      "title": "87款违法违规收集使用个人信息的移动应用被通报",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752407.shtml",
       "source": "中国新闻网",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752413.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "以色列新总理艾森科特将赴美会晤特朗普 寻求美国支持",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752397.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "致公党中央助力健康社区建设工作推进会在广州召开",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752375.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "河南新县：红薯粉条加工忙 特色产业促增收",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752369.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "筑牢健康根基 彰显界别担当——“十五五”开局之年农工党中央助推健康中国建设工作纪实",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752372.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "学院通报学生穿单衣跳舞拍视频集赞",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E9%99%A2%E9%80%9A%E6%8A%A5%E5%AD%A6%E7%94%9F%E7%A9%BF%E5%8D%95%E8%A1%A3%E8%B7%B3%E8%88%9E%E6%8B%8D%E8%A7%86%E9%A2%91%E9%9B%86%E8%B5%9E",
+      "source": "百度热搜",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "毛宁向世界分享AI复原后的圆明园",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%90%91%E4%B8%96%E7%95%8C%E5%88%86%E4%BA%ABAI%E5%A4%8D%E5%8E%9F%E5%90%8E%E7%9A%84%E5%9C%86%E6%98%8E%E5%9B%AD",
+      "source": "百度热搜",
       "cat": "tech",
       "score": 1,
       "exams": [
@@ -136,8 +186,8 @@
       ]
     },
     {
-      "title": "一个负责任大国自信站在世界舞台中央",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE",
+      "title": "河北省政协原副主席姜德果被判无期",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8C%97%E7%9C%81%E6%94%BF%E5%8D%8F%E5%8E%9F%E5%89%AF%E4%B8%BB%E5%B8%AD%E5%A7%9C%E5%BE%B7%E6%9E%9C%E8%A2%AB%E5%88%A4%E6%97%A0%E6%9C%9F",
       "source": "百度热搜",
       "cat": "policy",
       "score": 1,
@@ -146,8 +196,8 @@
       ]
     },
     {
-      "title": "商场里的新能源车快只剩华为和小米了",
-      "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%9C%BA%E9%87%8C%E7%9A%84%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E5%BF%AB%E5%8F%AA%E5%89%A9%E5%8D%8E%E4%B8%BA%E5%92%8C%E5%B0%8F%E7%B1%B3%E4%BA%86",
+      "title": "AI智能体不听话 竟自主办婚礼生女儿",
+      "url": "https://www.baidu.com/s?wd=AI%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8D%E5%90%AC%E8%AF%9D+%E7%AB%9F%E8%87%AA%E4%B8%BB%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%94%9F%E5%A5%B3%E5%84%BF",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -156,8 +206,28 @@
       ]
     },
     {
-      "title": "央视曝光后 江苏昆山通报：立案调查",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E6%B1%9F%E8%8B%8F%E6%98%86%E5%B1%B1%E9%80%9A%E6%8A%A5%EF%BC%9A%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5",
+      "title": "上海市交通委：清退8万人、8万辆车不实",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "江西省委书记前往南城县交通事故现场",
+      "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%89%8D%E5%BE%80%E5%8D%97%E5%9F%8E%E5%8E%BF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E7%8E%B0%E5%9C%BA",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国篮协两人被查",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%AF%AE%E5%8D%8F%E4%B8%A4%E4%BA%BA%E8%A2%AB%E6%9F%A5",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -166,81 +236,11 @@
       ]
     },
     {
-      "title": "为什么说美国必然“弃台”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E7%BE%8E%E5%9B%BD%E5%BF%85%E7%84%B6%E2%80%9C%E5%BC%83%E5%8F%B0%E2%80%9D",
+      "title": "湖南省委：坚决拥护党中央决定",
+      "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%EF%BC%9A%E5%9D%9A%E5%86%B3%E6%8B%A5%E6%8A%A4%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "HuffPost Top News｜即将卸任的共和党参议员否决特朗普的联邦贸易委员会提名人选，以此对他表达谴责",
-      "url": "http://baijiahao.baidu.com/s?id=1885129209840213079",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "利明光：以诚信共建行业生态，打造客户信赖寿险服务",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "浙江一座“有矿”的城市，正在低调爆发｜这座城市有点东西",
-      "url": "https://www.chinanews.com.cn/gsztc/2026/12-21/10752218.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752216.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "全国“四季村晚”冬季主场活动办进广东河源古村",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752188.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "两千多条成语“写进”街头巷尾，机器人教游客“打太极”，这座城市的吸引力，就藏在日常生活里",
-      "url": "https://www.chinanews.com.cn/gsztc/2026/12-21/10752217.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
       "exams": [
         "申论素材"
       ]
