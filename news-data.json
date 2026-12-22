@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "time": "16:58",
-  "generatedAt": "2026-12-22T16:58:30.204Z",
+  "time": "22:11",
+  "generatedAt": "2026-12-22T22:11:13.034Z",
   "source_summary": "中国新闻网(30) · 百度热搜(55)",
   "count": 24,
   "items": [
@@ -11,6 +11,16 @@
       "source": "中国新闻网",
       "cat": "international",
       "score": 3,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国12月消费者信心指数环比降至92.2",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753223.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
@@ -26,11 +36,11 @@
       ]
     },
     {
-      "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml",
+      "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml",
       "source": "中国新闻网",
-      "cat": "international",
-      "score": 2,
+      "cat": "economy",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
@@ -136,11 +146,21 @@
       ]
     },
     {
-      "title": "李乃文：把演戏交给AI不甘心",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%EF%BC%9A%E6%8A%8A%E6%BC%94%E6%88%8F%E4%BA%A4%E7%BB%99AI%E4%B8%8D%E7%94%98%E5%BF%83",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
+      "title": "真相来了丨代缴社保成生意 起底“社保挂靠代缴”黑灰链条",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753224.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "巴西年末狂欢将至 多举措严防猴痘疫情",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753222.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
       "exams": [
         "申论素材"
       ]
@@ -218,26 +238,6 @@
     {
       "title": "【好评中国】2026“数”说奋进：“好日子”里大国发展底气和信心扑面而来",
       "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753211.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "日本民众集会 反对政府加速推进军事扩张",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
