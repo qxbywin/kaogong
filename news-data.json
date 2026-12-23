@@ -1,53 +1,33 @@
 {
   "date": "2026-12-23",
-  "time": "10:27",
-  "generatedAt": "2026-12-23T10:27:57.492Z",
+  "time": "17:58",
+  "generatedAt": "2026-12-23T17:58:09.191Z",
   "source_summary": "中国新闻网(30) · 百度热搜(56)",
   "count": 24,
   "items": [
     {
-      "title": "国务院食安办印发通知部署做好元旦、春节期间食品安全工作",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
+      "title": "沪皖智力联动助力科创和产业创新深度融合",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "economy",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "乘组为外籍航天员编制专业词汇表 收录术语上千个",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753615.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国人口开始入不敷出",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%BA%E5%8F%A3%E5%BC%80%E5%A7%8B%E5%85%A5%E4%B8%8D%E6%95%B7%E5%87%BA",
+      "title": "央视曝光后 湖北通报丹水河污染问题",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E+%E6%B9%96%E5%8C%97%E9%80%9A%E6%8A%A5%E4%B8%B9%E6%B0%B4%E6%B2%B3%E6%B1%A1%E6%9F%93%E9%97%AE%E9%A2%98",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "society",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "“改革开放反腐第一案”细节披露",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%94%B9%E9%9D%A9%E5%BC%80%E6%94%BE%E5%8F%8D%E8%85%90%E7%AC%AC%E4%B8%80%E6%A1%88%E2%80%9D%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
+      "title": "最新调查显示：柬埔寨全国人口约1780万",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -56,18 +36,68 @@
       ]
     },
     {
-      "title": "广东省广州市人大常委会原副主任彭高峰接受审查调查",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753630.shtml",
+      "title": "接得住、管得细、随访实 让优质医疗资源在基层扎下根",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
+      "title": "一“码”一“单”见证金融高水平开放步伐加快",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753827.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2025年香港本地创新活动总开支达540.57亿港元　同比上升5%",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国发起并举办首次余震预测技术国际大赛",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -76,28 +106,28 @@
       ]
     },
     {
-      "title": "海南披露商事仲裁与调解阶段性数据",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753624.shtml",
+      "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "新疆科协举办2026中外科技工作者年末科技人文交流活动",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753623.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
+      "title": "居民类养老金中位数125元",
+      "url": "https://www.baidu.com/s?wd=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83",
+      "source": "百度热搜",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中国半导体行业协会：不要再抱幻想",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%EF%BC%9A%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8A%B1%E5%B9%BB%E6%83%B3",
+      "title": "AI短剧会过时吗",
+      "url": "https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E4%BC%9A%E8%BF%87%E6%97%B6%E5%90%97",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -106,18 +136,8 @@
       ]
     },
     {
-      "title": "学生课堂吃馒头被停课1个月 官方通报",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E8%AF%BE%E5%A0%82%E5%90%83%E9%A6%92%E5%A4%B4%E8%A2%AB%E5%81%9C%E8%AF%BE1%E4%B8%AA%E6%9C%88+%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中方回应特朗普考虑否决输华芯片法案",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%90%A6%E5%86%B3%E8%BE%93%E5%8D%8E%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88",
+      "title": "外籍航天员从空间站带回甘薯叶薄荷叶",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%E4%BB%8E%E7%A9%BA%E9%97%B4%E7%AB%99%E5%B8%A6%E5%9B%9E%E7%94%98%E8%96%AF%E5%8F%B6%E8%96%84%E8%8D%B7%E5%8F%B6",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,20 +146,10 @@
       ]
     },
     {
-      "title": "数学家王虹再获国际大奖",
-      "url": "https://www.baidu.com/s?wd=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%8E%8B%E8%99%B9%E5%86%8D%E8%8E%B7%E5%9B%BD%E9%99%85%E5%A4%A7%E5%A5%96",
+      "title": "深交所：全力维护市场平稳运行",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E4%BA%A4%E6%89%80%EF%BC%9A%E5%85%A8%E5%8A%9B%E7%BB%B4%E6%8A%A4%E5%B8%82%E5%9C%BA%E5%B9%B3%E7%A8%B3%E8%BF%90%E8%A1%8C",
       "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "巴航天员回地球后公开亮相",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%9B%9E%E5%9C%B0%E7%90%83%E5%90%8E%E5%85%AC%E5%BC%80%E4%BA%AE%E7%9B%B8",
-      "source": "百度热搜",
-      "cat": "tech",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
@@ -166,8 +176,8 @@
       ]
     },
     {
-      "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
+      "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +186,8 @@
       ]
     },
     {
-      "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
+      "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +196,8 @@
       ]
     },
     {
-      "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
+      "title": "山西新绛一化工企业发生爆炸  处置正在进行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +206,8 @@
       ]
     },
     {
-      "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
+      "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +216,8 @@
       ]
     },
     {
-      "title": "标普上调上海电气发行人评级至A- 展望为稳定",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
+      "title": "李家超为“香港女儿”黎家盈自豪　盼其经历鼓舞青年追梦",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +226,8 @@
       ]
     },
     {
-      "title": "《两京十五日》在台带动“历史热”升温 国台办：体现传统文化吸引力",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
+      "title": "马上评｜让世界看见“我们的节日”",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,18 +236,8 @@
       ]
     },
     {
-      "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "截至今年9月中国网民规模达11.34亿人",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
+      "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
