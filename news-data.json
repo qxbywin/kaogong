@@ -1,13 +1,23 @@
 {
   "date": "2026-12-23",
-  "time": "17:58",
-  "generatedAt": "2026-12-23T17:58:09.191Z",
+  "time": "23:15",
+  "generatedAt": "2026-12-23T23:15:13.738Z",
   "source_summary": "中国新闻网(30) · 百度热搜(56)",
   "count": 24,
   "items": [
     {
-      "title": "沪皖智力联动助力科创和产业创新深度融合",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753782.shtml",
+      "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“AI+消费”多点开花，打开市场增长新空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 2,
@@ -21,6 +31,36 @@
       "source": "百度热搜",
       "cat": "society",
       "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新能源汽车出海，这些城市是“隐性搭子”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
@@ -96,26 +136,6 @@
       ]
     },
     {
-      "title": "中国发起并举办首次余震预测技术国际大赛",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "居民类养老金中位数125元",
       "url": "https://www.baidu.com/s?wd=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83",
       "source": "百度热搜",
@@ -128,16 +148,6 @@
     {
       "title": "AI短剧会过时吗",
       "url": "https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E4%BC%9A%E8%BF%87%E6%97%B6%E5%90%97",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "外籍航天员从空间站带回甘薯叶薄荷叶",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%E4%BB%8E%E7%A9%BA%E9%97%B4%E7%AB%99%E5%B8%A6%E5%9B%9E%E7%94%98%E8%96%AF%E5%8F%B6%E8%96%84%E8%8D%B7%E5%8F%B6",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -176,68 +186,58 @@
       ]
     },
     {
+      "title": "12月24日新闻早报",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-24/10753858.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "山西新绛一化工厂发生爆炸 事故造成5人失联",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753857.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026，你的时间都去哪儿了",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "法国官方将2027年总统选举投票日期提前一周",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "山西新绛化工厂爆炸 目前已救出9人",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
       "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
       "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山西新绛一化工企业发生爆炸  处置正在进行",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "李家超为“香港女儿”黎家盈自豪　盼其经历鼓舞青年追梦",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "马上评｜让世界看见“我们的节日”",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
