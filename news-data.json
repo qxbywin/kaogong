@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
-  "time": "14:54",
-  "generatedAt": "2026-12-25T14:54:18.345Z",
+  "time": "20:39",
+  "generatedAt": "2026-12-25T20:39:51.221Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
@@ -26,11 +26,51 @@
       ]
     },
     {
-      "title": "平潭进出口税收政策优化 推动产业提质升级",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755071.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
+      "title": "外交部：若美芯片法案生效 中方必反制",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E8%8B%A5%E7%BE%8E%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88+%E4%B8%AD%E6%96%B9%E5%BF%85%E5%8F%8D%E5%88%B6",
+      "source": "百度热搜",
+      "cat": "international",
       "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
@@ -66,48 +106,8 @@
       ]
     },
     {
-      "title": "浙江湖州：青年+AI，“一人公司”如何闯出新天地？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754980.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "长沙搭建专利转化平台  助力创新成果落地",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754979.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "33部作品在第二届大学生AI影像创作节上获奖",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754993.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "中共中央政治局召开民主生活会",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "冯巩不再担任民革中央副主席",
-      "url": "https://www.baidu.com/s?wd=%E5%86%AF%E5%B7%A9%E4%B8%8D%E5%86%8D%E6%8B%85%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD",
       "source": "百度热搜",
       "cat": "policy",
       "score": 1,
@@ -136,20 +136,40 @@
       ]
     },
     {
-      "title": "美国女子猪肾移植一年无透析创纪录",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%A5%B3%E5%AD%90%E7%8C%AA%E8%82%BE%E7%A7%BB%E6%A4%8D%E4%B8%80%E5%B9%B4%E6%97%A0%E9%80%8F%E6%9E%90%E5%88%9B%E7%BA%AA%E5%BD%95",
+      "title": "全国高中学龄人口2029年达峰",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "全国高中学龄人口2029年达峰",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0",
+      "title": "冯巩不再担任民革中央副主席",
+      "url": "https://www.baidu.com/s?wd=%E5%86%AF%E5%B7%A9%E4%B8%8D%E5%86%8D%E6%8B%85%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD",
       "source": "百度热搜",
-      "cat": "society",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中方回应“特朗普称将签署芯片法案”",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国女子猪肾移植一年无透析创纪录",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%A5%B3%E5%AD%90%E7%8C%AA%E8%82%BE%E7%A7%BB%E6%A4%8D%E4%B8%80%E5%B9%B4%E6%97%A0%E9%80%8F%E6%9E%90%E5%88%9B%E7%BA%AA%E5%BD%95",
+      "source": "百度热搜",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
@@ -206,8 +226,8 @@
       ]
     },
     {
-      "title": "人民论坛实评 | 遇事不慌、谋事有方、干事有效",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml",
+      "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,28 +236,8 @@
       ]
     },
     {
-      "title": "民革十四届五中全会在北京召开",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
+      "title": "一图读懂·公益诉讼检察工作情况",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
