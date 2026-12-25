@@ -1,14 +1,24 @@
 {
-  "date": "2026-12-24",
-  "time": "23:36",
-  "generatedAt": "2026-12-24T23:36:21.824Z",
+  "date": "2026-12-25",
+  "time": "06:28",
+  "generatedAt": "2026-12-25T06:28:54.172Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "美国30年期贷款利率升至7.21%",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
-      "source": "中国新闻网",
+      "title": "财政部：2027年要适当提高养老金",
+      "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A2027%E5%B9%B4%E8%A6%81%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国经济衰退的“金丝雀”叫了",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A1%B0%E9%80%80%E7%9A%84%E2%80%9C%E9%87%91%E4%B8%9D%E9%9B%80%E2%80%9D%E5%8F%AB%E4%BA%86",
+      "source": "百度热搜",
       "cat": "international",
       "score": 2,
       "exams": [
@@ -16,8 +26,18 @@
       ]
     },
     {
-      "title": "涉水利、交通等多领域 一系列重大工程项目迎关键节点",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754481.shtml",
+      "title": "“深汇保”汇率避险支持政策惠及超2.5万中小微企业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754720.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "瞄准“世界区域性高等教育中心”，广东高教要建“四个一流”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754718.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -26,18 +46,18 @@
       ]
     },
     {
-      "title": "2026，教育直面重构",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "title": "羽绒服带火商超渠道 商超自有品牌如何从货架边缘走向舞台中央",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754711.shtml",
       "source": "中国新闻网",
-      "cat": "society",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "情绪消费如何撬动大市场？记者多地探访",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+      "title": "人均GDP超10万元意味什么",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754704.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -46,18 +66,18 @@
       ]
     },
     {
-      "title": "柬埔寨拓展国际航线推动旅游业复苏",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+      "title": "2027年抓好粮食保供稳价 全国粮食和物资储备工作会议召开",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754698.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
+      "title": "年终报道｜2026，中国科技创新惠及世界",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754669.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -66,8 +86,8 @@
       ]
     },
     {
-      "title": "【好评中国】中安时评 | 数说2026：从2.6亿款消费品品种看供需双向成就之道",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754465.shtml",
+      "title": "广湛园开放十大应用场景 以智慧农业助湛江特色农渔产业升级",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754694.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -76,68 +96,8 @@
       ]
     },
     {
-      "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "特朗普将签署芯片出口管制法案",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "1.6万亿增量市场来了",
-      "url": "https://www.baidu.com/s?wd=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "网民用AI编造“大厂裁员内幕”",
-      "url": "https://www.baidu.com/s?wd=%E7%BD%91%E6%B0%91%E7%94%A8AI%E7%BC%96%E9%80%A0%E2%80%9C%E5%A4%A7%E5%8E%82%E8%A3%81%E5%91%98%E5%86%85%E5%B9%95%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "这款中国玩具让美国孩子疯狂",
-      "url": "https://www.baidu.com/s?wd=%E8%BF%99%E6%AC%BE%E4%B8%AD%E5%9B%BD%E7%8E%A9%E5%85%B7%E8%AE%A9%E7%BE%8E%E5%9B%BD%E5%AD%A9%E5%AD%90%E7%96%AF%E7%8B%82",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "官方通报贵州一路面底下被扔数头死猪",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E8%B4%B5%E5%B7%9E%E4%B8%80%E8%B7%AF%E9%9D%A2%E5%BA%95%E4%B8%8B%E8%A2%AB%E6%89%94%E6%95%B0%E5%A4%B4%E6%AD%BB%E7%8C%AA",
+      "title": "医院通报15岁少年做CT摔落后身亡",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -146,28 +106,18 @@
       ]
     },
     {
-      "title": "警惕所谓“经济寒冬论”流感病毒",
-      "url": "https://www.baidu.com/s?wd=%E8%AD%A6%E6%83%95%E6%89%80%E8%B0%93%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92",
+      "title": "京东2026年终奖公告",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "俄乌互指对方违反停火",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "俄宣布无限期禁止15名日本人入境",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%AE%A3%E5%B8%83%E6%97%A0%E9%99%90%E6%9C%9F%E7%A6%81%E6%AD%A215%E5%90%8D%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%85%A5%E5%A2%83",
+      "title": "美国孕妇吸毒后身体歪曲似丧尸",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -176,8 +126,8 @@
       ]
     },
     {
-      "title": "网友吐槽AI恋综：八个人两张脸",
-      "url": "https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E5%90%90%E6%A7%BDAI%E6%81%8B%E7%BB%BC%EF%BC%9A%E5%85%AB%E4%B8%AA%E4%BA%BA%E4%B8%A4%E5%BC%A0%E8%84%B8",
+      "title": "地铁AI伪人广告 实在是看吐了",
+      "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%93%81AI%E4%BC%AA%E4%BA%BA%E5%B9%BF%E5%91%8A+%E5%AE%9E%E5%9C%A8%E6%98%AF%E7%9C%8B%E5%90%90%E4%BA%86",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -186,28 +136,8 @@
       ]
     },
     {
-      "title": "AI“明星恋人” 玩梗还是越界",
-      "url": "https://www.baidu.com/s?wd=AI%E2%80%9C%E6%98%8E%E6%98%9F%E6%81%8B%E4%BA%BA%E2%80%9D+%E7%8E%A9%E6%A2%97%E8%BF%98%E6%98%AF%E8%B6%8A%E7%95%8C",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "书籍不该成为AI时代的一次性燃料",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A6%E7%B1%8D%E4%B8%8D%E8%AF%A5%E6%88%90%E4%B8%BAAI%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%80%E6%AC%A1%E6%80%A7%E7%87%83%E6%96%99",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "人民日报：警惕！所谓“经济寒冬论”是流感病毒",
-      "url": "http://baijiahao.baidu.com/s?id=1885436331503309143",
+      "title": "人均GDP超10万元意味着什么",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%9D%87GDP%E8%B6%8510%E4%B8%87%E5%85%83%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88",
       "source": "百度热搜",
       "cat": "economy",
       "score": 1,
@@ -216,8 +146,18 @@
       ]
     },
     {
-      "title": "美媒称伊朗无人机有芯片通过中国和东南亚中间商供应，中方回应",
-      "url": "http://baijiahao.baidu.com/s?id=1885441614496624230",
+      "title": "普京会见俄商界代表 企业家只留背影",
+      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E4%BC%9A%E8%A7%81%E4%BF%84%E5%95%86%E7%95%8C%E4%BB%A3%E8%A1%A8+%E4%BC%81%E4%B8%9A%E5%AE%B6%E5%8F%AA%E7%95%99%E8%83%8C%E5%BD%B1",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普称不会否决芯片管制法案，“可能引发诸多问题，但我会签”",
+      "url": "http://baijiahao.baidu.com/s?id=1885497397036645685",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -226,8 +166,8 @@
       ]
     },
     {
-      "title": "OpenAI披露AI智能体“集体婚礼”：竟是一场中国仙侠风婚礼",
-      "url": "http://baijiahao.baidu.com/s?id=1885442133221821402",
+      "title": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高",
+      "url": "http://baijiahao.baidu.com/s?id=1885487671575474504",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -236,8 +176,68 @@
       ]
     },
     {
-      "title": "中国成功发射遥感五十一号01-03星",
-      "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-25/1214829.shtml",
+      "title": "在“风”里 感受重庆高铁的速度、温度、力度",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754717.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "多地通过更新改造修复城市生态系统、改善人居环境",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754719.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "共享同心福 携手赴新程——福建统战文化周越办越好",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754715.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“你的钱被拿去买猪了！” 揭开诈骗团伙买猪、屠宰、变现洗钱新套路",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754716.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从“消劣”到“幸福河湖” 三亚十年治水让生态优势变发展优势",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754713.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "韩国西南部海域两船相撞造成重油泄漏",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754707.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "从街头约妆到海外圈粉 国货美妆走出“双线走俏”进阶路",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754712.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
