@@ -1,10 +1,20 @@
 {
   "date": "2026-12-26",
-  "time": "19:28",
-  "generatedAt": "2026-12-26T19:28:55.507Z",
+  "time": "23:46",
+  "generatedAt": "2026-12-26T23:46:56.631Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
+    {
+      "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
     {
       "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
       "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
@@ -36,21 +46,31 @@
       ]
     },
     {
-      "title": "江西南昌举行智能经济展示体验活动 前沿科技可感可触",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755378.shtml",
+      "title": "二〇二六 当AI成为“文化合伙人”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
-      "score": 2,
+      "cat": "tech",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "美国公司“焚书”训AI遭抵制",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%85%AC%E5%8F%B8%E2%80%9C%E7%84%9A%E4%B9%A6%E2%80%9D%E8%AE%ADAI%E9%81%AD%E6%8A%B5%E5%88%B6",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 2,
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "巴西南部一养老院火灾致14人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
       "exams": [
         "申论素材"
       ]
@@ -116,26 +136,6 @@
       ]
     },
     {
-      "title": "停航巡查、护航设施农业……各地全力应对寒潮 “多点发力”保安全保民生",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中亚媒体走进新疆额敏天鹅湖 感受生态保护成效",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755377.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
       "title": "30项硬举措！护航民营经济再出招",
       "url": "https://www.baidu.com/s?wd=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B",
       "source": "百度热搜",
@@ -150,6 +150,16 @@
       "url": "https://www.baidu.com/s?wd=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE",
       "source": "百度热搜",
       "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "用AI辅助生成的图片有著作权吗",
+      "url": "https://www.baidu.com/s?wd=%E7%94%A8AI%E8%BE%85%E5%8A%A9%E7%94%9F%E6%88%90%E7%9A%84%E5%9B%BE%E7%89%87%E6%9C%89%E8%91%97%E4%BD%9C%E6%9D%83%E5%90%97",
+      "source": "百度热搜",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -186,58 +196,48 @@
       ]
     },
     {
+      "title": "12月27日新闻早报",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-27/10755435.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "以军称打死黎真主党武装总参谋长",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
       "title": "年底敬自己",
       "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "CBA常规赛：山西队终结青岛队四连胜",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "仓颉输入法发明人朱邦复离世 享年89岁",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "期待金砖“中国年”好戏连台",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "海外博主看中国｜中国农业无人机还能这么用？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
