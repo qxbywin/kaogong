@@ -1,33 +1,13 @@
 {
   "date": "2026-12-26",
-  "time": "01:22",
-  "generatedAt": "2026-12-26T01:22:01.080Z",
+  "time": "07:28",
+  "generatedAt": "2026-12-26T07:28:07.844Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "中国人民银行：推动货币政策操作框架改革完善",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“AI数学家”袭来，人类数学家何为",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
+      "title": "北京市大学生“人工智能+”创新大赛决赛举行",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214926.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -36,8 +16,18 @@
       ]
     },
     {
-      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
+      "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755230.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026第十三届时代记忆大会在津举行，共话中国产业新图景",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755222.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -46,58 +36,8 @@
       ]
     },
     {
-      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "定调！2027，云南经济工作这么干！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
+      "title": "“超级镜子发电站”落地 吉林新能源再添稳定电源",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755221.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -106,28 +46,18 @@
       ]
     },
     {
-      "title": "中共中央政治局召开民主生活会",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A",
-      "source": "百度热搜",
-      "cat": "policy",
+      "title": "剧作家罗怀谈创作：创新需要向源头回望",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755215.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "有钱不敢花？专家谈消费卡壳真正原因",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E9%92%B1%E4%B8%8D%E6%95%A2%E8%8A%B1%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%B0%88%E6%B6%88%E8%B4%B9%E5%8D%A1%E5%A3%B3%E7%9C%9F%E6%AD%A3%E5%8E%9F%E5%9B%A0",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "央企原董事长、原总经理同日被查",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%8E%9F%E8%91%A3%E4%BA%8B%E9%95%BF%E3%80%81%E5%8E%9F%E6%80%BB%E7%BB%8F%E7%90%86%E5%90%8C%E6%97%A5%E8%A2%AB%E6%9F%A5",
+      "title": "两名财经大V被查",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -136,8 +66,8 @@
       ]
     },
     {
-      "title": "马斯克：明年AI将几乎全方面超越人类",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -146,38 +76,8 @@
       ]
     },
     {
-      "title": "全国高中学龄人口2029年达峰",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%AB%98%E4%B8%AD%E5%AD%A6%E9%BE%84%E4%BA%BA%E5%8F%A32029%E5%B9%B4%E8%BE%BE%E5%B3%B0",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "马斯克预测5至10年迎全民高收入",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B5%E8%87%B310%E5%B9%B4%E8%BF%8E%E5%85%A8%E6%B0%91%E9%AB%98%E6%94%B6%E5%85%A5",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "冯巩不再担任民革中央副主席",
-      "url": "https://www.baidu.com/s?wd=%E5%86%AF%E5%B7%A9%E4%B8%8D%E5%86%8D%E6%8B%85%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "AI眼镜年底密集上新 价格打下来了",
-      "url": "https://www.baidu.com/s?wd=AI%E7%9C%BC%E9%95%9C%E5%B9%B4%E5%BA%95%E5%AF%86%E9%9B%86%E4%B8%8A%E6%96%B0+%E4%BB%B7%E6%A0%BC%E6%89%93%E4%B8%8B%E6%9D%A5%E4%BA%86",
+      "title": "AI巨头“扫书” 胶片磁带翻红",
+      "url": "https://www.baidu.com/s?wd=AI%E5%B7%A8%E5%A4%B4%E2%80%9C%E6%89%AB%E4%B9%A6%E2%80%9D+%E8%83%B6%E7%89%87%E7%A3%81%E5%B8%A6%E7%BF%BB%E7%BA%A2",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -216,8 +116,8 @@
       ]
     },
     {
-      "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+      "title": "2026年中国无人机竞速联赛成都站开赛 300余名飞手同台竞速",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755229.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +126,8 @@
       ]
     },
     {
-      "title": "12月26日新闻早报",
-      "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
+      "title": "广西最大侨乡玉林市容县通高铁",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755227.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +136,108 @@
       ]
     },
     {
-      "title": "一票难求！APEC盛会主会场开放预约",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
+      "title": "破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755220.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "河北省保定市产学研合作推进大会召开",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755226.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "当阿诗玛遇见阿里山 昆明石林台创园农文旅融合焕发新动能",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755225.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "冰雪竞渡、年味绵长：伊春汤旺推出沉浸式林区冬日体验",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755224.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "南珠高铁玉林北至岑溪东段开通运营 广西容县和岑溪市迈入高铁时代",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755223.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "（走进中国乡村）贵州深山鲟鱼走俏海外",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755216.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中新健康｜换了老花镜还是看不清？需警惕白内障",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755217.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026—2027年广西“县超”揭幕",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755218.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "安徽省文化馆和安徽省非物质文化遗产馆开启试运营",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755208.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "风浪之下，中国饭碗稳稳在手",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755214.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
