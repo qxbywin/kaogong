@@ -1,43 +1,23 @@
 {
   "date": "2026-12-27",
-  "time": "06:01",
-  "generatedAt": "2026-12-27T06:01:18.206Z",
+  "time": "13:39",
+  "generatedAt": "2026-12-27T13:39:13.005Z",
   "source_summary": "中国新闻网(30) · 百度热搜(56)",
   "count": 24,
   "items": [
     {
-      "title": "年薪460万 AI安全机构开启抢人大战",
-      "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E8%96%AA460%E4%B8%87+AI%E5%AE%89%E5%85%A8%E6%9C%BA%E6%9E%84%E5%BC%80%E5%90%AF%E6%8A%A2%E4%BA%BA%E5%A4%A7%E6%88%98",
-      "source": "百度热搜",
-      "cat": "policy",
+      "title": "中亚媒体人新疆阿勒泰感受冰雪产业新业态",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755674.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "报告：中国海洋垃圾污染态势得到有效遏制",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755533.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“收750元餐费月底清零”，陕西华山技师学院通报",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755531.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛在德宏圆满落幕",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755698.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -46,18 +26,18 @@
       ]
     },
     {
-      "title": "普京签令，宣布征召28.6万俄公民参军服役",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml",
+      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755478.shtml",
+      "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -66,8 +46,38 @@
       ]
     },
     {
-      "title": "我国海洋垃圾污染态势得到有效遏制 重点海湾清洁程度稳中向好",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755512.shtml",
+      "title": "第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755683.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755688.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "理响中国·党校微讲堂（第四季） | 第十二讲：我们未来靠什么养老？",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755686.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -76,18 +86,108 @@
       ]
     },
     {
-      "title": "海上一箭12星 中国成功发射吉利星座07组卫星",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml",
+      "title": "【好评中国·街巷新声】在街巷烟火里，探寻县域经济活力",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755685.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "习近平主席的2026外交足迹",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E7%9A%842026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9",
+      "title": "“北京观鹤季”开幕 国际鹤类摄影大赛开放报名",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755675.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "12月以来科创板超140项利好公告密集披露",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755672.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中亚媒体走进新疆乌伦古湖感受冰雪魅力",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755671.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "为世界经济开辟更广阔发展空间",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "乌克兰人口较战前减近一半",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%85%8B%E5%85%B0%E4%BA%BA%E5%8F%A3%E8%BE%83%E6%88%98%E5%89%8D%E5%87%8F%E8%BF%91%E4%B8%80%E5%8D%8A",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "江西省委原常委任珠峰被查",
+      "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%A7%94%E5%8E%9F%E5%B8%B8%E5%A7%94%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5",
+      "source": "百度热搜",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "全隐藏式门把手即将退出市场",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E9%9A%90%E8%97%8F%E5%BC%8F%E9%97%A8%E6%8A%8A%E6%89%8B%E5%8D%B3%E5%B0%86%E9%80%80%E5%87%BA%E5%B8%82%E5%9C%BA",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "事关收入 12月31日前务必确认",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E6%94%B6%E5%85%A5+12%E6%9C%8831%E6%97%A5%E5%89%8D%E5%8A%A1%E5%BF%85%E7%A1%AE%E8%AE%A4",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "三亚发布寒冷预警 俄游客穿短袖出门",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E4%BA%9A%E5%8F%91%E5%B8%83%E5%AF%92%E5%86%B7%E9%A2%84%E8%AD%A6+%E4%BF%84%E6%B8%B8%E5%AE%A2%E7%A9%BF%E7%9F%AD%E8%A2%96%E5%87%BA%E9%97%A8",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -96,8 +196,28 @@
       ]
     },
     {
-      "title": "一组数据看2026中国向上的轨迹",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9",
+      "title": "任珠峰被查 曾因39死火灾被问责",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3",
+      "source": "百度热搜",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中央考核巡查组杀回马枪暗访同一项目",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%80%83%E6%A0%B8%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%9D%80%E5%9B%9E%E9%A9%AC%E6%9E%AA%E6%9A%97%E8%AE%BF%E5%90%8C%E4%B8%80%E9%A1%B9%E7%9B%AE",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "Anthropic禁止AI杀害人类",
+      "url": "https://www.baidu.com/s?wd=Anthropic%E7%A6%81%E6%AD%A2AI%E6%9D%80%E5%AE%B3%E4%BA%BA%E7%B1%BB",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -106,18 +226,8 @@
       ]
     },
     {
-      "title": "缠斗近200年 美国为何死咬古巴不放",
-      "url": "https://www.baidu.com/s?wd=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“李乃文太委婉 有演员还不如AI”",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9D%8E%E4%B9%83%E6%96%87%E5%A4%AA%E5%A7%94%E5%A9%89+%E6%9C%89%E6%BC%94%E5%91%98%E8%BF%98%E4%B8%8D%E5%A6%82AI%E2%80%9D",
+      "title": "马斯克预判2027年AI走向",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E5%88%A42027%E5%B9%B4AI%E8%B5%B0%E5%90%91",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,121 +236,11 @@
       ]
     },
     {
-      "title": "AI反复提醒男子就医 查出颅内出血",
-      "url": "https://www.baidu.com/s?wd=AI%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB+%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80",
+      "title": "男子称祖传瓷器捐给上海古典园林秋霞圃后失踪，官方通报：时间跨度长、人员变动大，相关情况仍在核实中",
+      "url": "http://baijiahao.baidu.com/s?id=1885700635643240718",
       "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "教授把未发表研究聊给AI疑似被偷",
-      "url": "https://www.baidu.com/s?wd=%E6%95%99%E6%8E%88%E6%8A%8A%E6%9C%AA%E5%8F%91%E8%A1%A8%E7%A0%94%E7%A9%B6%E8%81%8A%E7%BB%99AI%E7%96%91%E4%BC%BC%E8%A2%AB%E5%81%B7",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "一辆新能源汽车到底可以被“卖”几次",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%BE%86%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%88%B0%E5%BA%95%E5%8F%AF%E4%BB%A5%E8%A2%AB%E2%80%9C%E5%8D%96%E2%80%9D%E5%87%A0%E6%AC%A1",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国真要对古巴动手吗",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%9C%9F%E8%A6%81%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%97",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "俄媒：约20架美国军机向佛罗里达州集结，该州与古巴最近距离仅150公里；美军远征移动基地舰现身古巴近海",
-      "url": "http://baijiahao.baidu.com/s?id=1885647816346764298",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了",
-      "url": "http://baijiahao.baidu.com/s?id=1885637481828622726",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "企业“出题”、青年科学家“答题” 物理智能走进现实世界",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755541.shtml",
-      "source": "中国新闻网",
       "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "越剧《红楼梦》续“新声”　赵志刚、方亚芬携弟子登台",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755540.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "青山是医案 广州累计开具超6万张“绿色处方”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755539.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "黑龙江嘉荫“最大规模的雪雕展示”吉尼斯世界纪录挑战成功 中外游客共赴冰雪之约",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755537.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "新年临近 河北多地工艺品迎出口高峰",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "前11月中国规模以上工业企业利润同比增14.8%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755535.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
+      "score": 1,
       "exams": [
         "申论素材"
       ]
