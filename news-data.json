@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "time": "18:57",
-  "generatedAt": "2026-12-27T18:57:40.156Z",
+  "time": "22:58",
+  "generatedAt": "2026-12-27T22:58:35.298Z",
   "source_summary": "中国新闻网(30) · 百度热搜(56)",
   "count": 24,
   "items": [
@@ -100,16 +100,6 @@
       "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755686.shtml",
       "source": "中国新闻网",
       "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "【好评中国·街巷新声】在街巷烟火里，探寻县域经济活力",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755685.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
@@ -226,8 +216,8 @@
       ]
     },
     {
-      "title": "喀麦隆首都发生踩踏事件致21死31伤",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+      "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +226,18 @@
       ]
     },
     {
-      "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
+      "title": "哪些职业资格证书可享个税专项附加扣除",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "喀麦隆首都发生踩踏事件致21死31伤",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
