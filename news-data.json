@@ -1,83 +1,23 @@
 {
-  "date": "2026-12-27",
-  "time": "22:58",
-  "generatedAt": "2026-12-27T22:58:35.298Z",
+  "date": "2026-12-28",
+  "time": "02:57",
+  "generatedAt": "2026-12-28T02:57:10.826Z",
   "source_summary": "中国新闻网(30) · 百度热搜(56)",
   "count": 24,
   "items": [
     {
-      "title": "AI跑得快，影视业不必慌",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
+      "cat": "policy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛在德宏圆满落幕",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755698.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "第四届高校缅甸语短视频大赛在昆明颁奖 新增AI创意赛道",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755683.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755688.shtml",
+      "title": "政策“含金量”提升发展获得感（大国小家这一年）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755836.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -86,18 +26,38 @@
       ]
     },
     {
-      "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+      "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "理响中国·党校微讲堂（第四季） | 第十二讲：我们未来靠什么养老？",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755686.shtml",
+      "title": "招标投标法修订草案二审 明确国家完善全链条全领域监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755815.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国人民银行法修订草案二审 明确宏观审慎管理目标",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755812.shtml",
+      "source": "中国新闻网",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "75项土壤污染源头防控任务分解落实 我国净土保卫战持续推进",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755807.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -106,8 +66,8 @@
       ]
     },
     {
-      "title": "为世界经济开辟更广阔发展空间",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4",
+      "title": "一片雪花撬动万亿产业",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A",
       "source": "百度热搜",
       "cat": "economy",
       "score": 1,
@@ -116,10 +76,30 @@
       ]
     },
     {
-      "title": "任珠峰被查 曾因39死火灾被问责",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3",
+      "title": "特朗普拒绝签署AI芯片出口法案",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普强调芯片是中国台湾制造",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普披露拒签芯片管制法案原因",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0",
+      "source": "百度热搜",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -136,18 +116,8 @@
       ]
     },
     {
-      "title": "乌克兰人口较战前减近一半",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%85%8B%E5%85%B0%E4%BA%BA%E5%8F%A3%E8%BE%83%E6%88%98%E5%89%8D%E5%87%8F%E8%BF%91%E4%B8%80%E5%8D%8A",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "聊天内容打码被AI轻松还原 民警提醒",
-      "url": "https://www.baidu.com/s?wd=%E8%81%8A%E5%A4%A9%E5%86%85%E5%AE%B9%E6%89%93%E7%A0%81%E8%A2%ABAI%E8%BD%BB%E6%9D%BE%E8%BF%98%E5%8E%9F+%E6%B0%91%E8%AD%A6%E6%8F%90%E9%86%92",
+      "title": "马斯克警告：2027年AI将全面超越人类",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%AD%A6%E5%91%8A%EF%BC%9A2027%E5%B9%B4AI%E5%B0%86%E5%85%A8%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -156,8 +126,8 @@
       ]
     },
     {
-      "title": "江西省委原常委任珠峰被查",
-      "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E7%9C%81%E5%A7%94%E5%8E%9F%E5%B8%B8%E5%A7%94%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5",
+      "title": "任珠峰被查 曾因39死火灾被问责",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -176,28 +146,8 @@
       ]
     },
     {
-      "title": "全国体育系统足球工作会议召开",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E4%BD%93%E8%82%B2%E7%B3%BB%E7%BB%9F%E8%B6%B3%E7%90%83%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%8F%AC%E5%BC%80",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中央考核巡查组杀回马枪暗访同一项目",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E8%80%83%E6%A0%B8%E5%B7%A1%E6%9F%A5%E7%BB%84%E6%9D%80%E5%9B%9E%E9%A9%AC%E6%9E%AA%E6%9A%97%E8%AE%BF%E5%90%8C%E4%B8%80%E9%A1%B9%E7%9B%AE",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "男子称祖传瓷器捐给上海古典园林秋霞圃后失踪，官方通报：时间跨度长、人员变动大，相关情况仍在核实中",
-      "url": "http://baijiahao.baidu.com/s?id=1885700635643240718",
+      "title": "江西省委原常委任珠峰被查，上月卸任副省长，2024年曾因致39人死亡的新余 “1・24” 特别重大火灾事故被问责",
+      "url": "http://baijiahao.baidu.com/s?id=1885732909885917899",
       "source": "百度热搜",
       "cat": "hot",
       "score": 1,
@@ -206,18 +156,18 @@
       ]
     },
     {
-      "title": "美驻联合国大使：古巴正摇摇欲坠；美前防长：对古动武或造成全面战争，不像抓捕马杜罗那么容易；古巴国家主席：不会投降，也不会措手不及",
-      "url": "http://baijiahao.baidu.com/s?id=1885696788907525891",
+      "title": "炸裂！Anthropic 内部文件曝光，项目明确：毁灭性扫描全球所有书籍！AI公司正在秘密切断人类文化传承",
+      "url": "http://baijiahao.baidu.com/s?id=1885687888269029770",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+      "title": "国铁郑州局实行新的列车运行图 开行规模增至1519列",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755818.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +176,8 @@
       ]
     },
     {
-      "title": "哪些职业资格证书可享个税专项附加扣除",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
+      "title": "哈尔滨铁路增开多趟列车保障假期运力",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755816.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +186,58 @@
       ]
     },
     {
-      "title": "喀麦隆首都发生踩踏事件致21死31伤",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+      "title": "“揭榜挂帅”，江苏一企业与科研机构联合攻关",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755838.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "（年终特稿）一张蓝图，绘就香港发展新未来",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755819.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "服务送到街头、矛盾化解在源头（贯彻五中全会精神一线见闻）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755814.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "（乡村行·看振兴）从“猫冬”到“忙冬”  梅里斯达斡尔族区敖宝村平菇抢鲜出棚",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755811.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国家消防救援人员法草案三审 进一步充实监督规定",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755839.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "2026年度生活关键词",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755790.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
