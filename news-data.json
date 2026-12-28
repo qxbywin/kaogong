@@ -1,53 +1,13 @@
 {
   "date": "2026-12-28",
-  "time": "11:54",
-  "generatedAt": "2026-12-28T11:54:10.608Z",
+  "time": "22:44",
+  "generatedAt": "2026-12-28T22:44:00.644Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "清华大学联合美国哥伦比亚大学推出AI金融硕士双学位项目",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756155.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 3,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中亚媒体走进新疆阿勒泰 了解当地特色食品加工产业",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756173.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "甘肃“科技副总”下沉企业一线赋能产业创新",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756162.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "河南织密零碳运输通道 “十五五”布局257座新能源重卡充换电站",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756154.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "古巴国家主席说将尽一切努力避免军事冲突升级",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756186.shtml",
+      "title": "普京：俄导弹因技术故障侵入芬兰领空",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -56,8 +16,38 @@
       ]
     },
     {
-      "title": "河北乐亭建筑支护产业集群 “架”起外贸“出海桥”",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756172.shtml",
+      "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "联合国秘书长谴责美国袭击古巴",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "泰国新年假期旅游收入预计超200亿泰铢",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756336.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -66,58 +56,8 @@
       ]
     },
     {
-      "title": "外交部提醒中国公民近期暂勿前往古巴",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756184.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "古巴外交部将举行新闻发布会",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756180.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "外交部发言人就美国对古巴发动打击答记者问",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756177.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "中国新疆—中亚媒体沙龙在新疆阿勒泰市举办",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756176.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国军事打击古巴，两国紧张关系时间线一览",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756174.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "制度供给机制创新 青海加快推动生态优势转为发展优势",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756157.shtml",
+      "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -126,18 +66,8 @@
       ]
     },
     {
-      "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756168.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（年终特稿）国产算力撑起中国AI下一程",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+      "title": "承接宇宙能量的“能量金字塔”里装着啥——办案法官揭示案件中“科技概念”骗局",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756329.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -146,28 +76,58 @@
       ]
     },
     {
-      "title": "海南创新不动产登记服务：产权不断档 资产可盘活",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756156.shtml",
+      "title": "我国冬季旅游市场南北两旺",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中央军委发出通知 部署军队出席党的二十一大代表选举工作",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756150.shtml",
+      "title": "财经老王丨我们的2026：两个字读懂中国经济",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中国农用地土壤重金属污染风险呈下降态势",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756159.shtml",
+      "title": "2026中国经济回眸｜激发“进”的动能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756325.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "研究建议推动更多公共财富用于保障和改善民生",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756321.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -176,9 +136,29 @@
       ]
     },
     {
-      "title": "美国打击古巴",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-      "source": "百度热搜",
+      "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "古巴宣布与美国断交",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215129.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普就美国对古巴发动打击举行记者会",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215128.shtml",
+      "source": "中国新闻网",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -196,28 +176,8 @@
       ]
     },
     {
-      "title": "美国打击古巴“时机耐人寻味”",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%E2%80%9C%E6%97%B6%E6%9C%BA%E8%80%90%E4%BA%BA%E5%AF%BB%E5%91%B3%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "古巴国家主席：努力避免军事冲突升级",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%EF%BC%9A%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81%E5%8D%87%E7%BA%A7",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "44岁AI公司创始人黄斌坠楼身亡",
-      "url": "https://www.baidu.com/s?wd=44%E5%B2%81AI%E5%85%AC%E5%8F%B8%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%BB%84%E6%96%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1",
+      "title": "AI攻破银企直连 有企业现千万级损失",
+      "url": "https://www.baidu.com/s?wd=AI%E6%94%BB%E7%A0%B4%E9%93%B6%E4%BC%81%E7%9B%B4%E8%BF%9E+%E6%9C%89%E4%BC%81%E4%B8%9A%E7%8E%B0%E5%8D%83%E4%B8%87%E7%BA%A7%E6%8D%9F%E5%A4%B1",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -226,8 +186,8 @@
       ]
     },
     {
-      "title": "对古巴开战 美国不会是赢家",
-      "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%88%98+%E7%BE%8E%E5%9B%BD%E4%B8%8D%E4%BC%9A%E6%98%AF%E8%B5%A2%E5%AE%B6",
+      "title": "美国可能会对古巴进行更多军事打击",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E4%BC%9A%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BF%9B%E8%A1%8C%E6%9B%B4%E5%A4%9A%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -236,8 +196,48 @@
       ]
     },
     {
-      "title": "三问美国对古巴发动军事打击",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E9%97%AE%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
+      "title": "多国公开谴责美国对古巴发动袭击",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9B%BD%E5%85%AC%E5%BC%80%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "古巴：美国外交人员必须立即撤离古巴",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%EF%BC%9A%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E4%BA%BA%E5%91%98%E5%BF%85%E9%A1%BB%E7%AB%8B%E5%8D%B3%E6%92%A4%E7%A6%BB%E5%8F%A4%E5%B7%B4",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美使馆要求在古巴美国公民就地避险",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E4%BD%BF%E9%A6%86%E8%A6%81%E6%B1%82%E5%9C%A8%E5%8F%A4%E5%B7%B4%E7%BE%8E%E5%9B%BD%E5%85%AC%E6%B0%91%E5%B0%B1%E5%9C%B0%E9%81%BF%E9%99%A9",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "外交部提醒中国公民近期暂勿前往古巴",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E6%8F%90%E9%86%92%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E8%BF%91%E6%9C%9F%E6%9A%82%E5%8B%BF%E5%89%8D%E5%BE%80%E5%8F%A4%E5%B7%B4",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "马克龙：美国违反国际法",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%85%8B%E9%BE%99%EF%BC%9A%E7%BE%8E%E5%9B%BD%E8%BF%9D%E5%8F%8D%E5%9B%BD%E9%99%85%E6%B3%95",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
