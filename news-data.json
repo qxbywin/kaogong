@@ -1,33 +1,53 @@
 {
   "date": "2026-12-28",
-  "time": "02:57",
-  "generatedAt": "2026-12-28T02:57:10.826Z",
-  "source_summary": "中国新闻网(30) · 百度热搜(56)",
+  "time": "11:54",
+  "generatedAt": "2026-12-28T11:54:10.608Z",
+  "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "人工智能法草案提请全国人大常委会会议初次审议",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml",
+      "title": "清华大学联合美国哥伦比亚大学推出AI金融硕士双学位项目",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756155.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "international",
+      "score": 3,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中亚媒体走进新疆阿勒泰 了解当地特色食品加工产业",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756173.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "政策“含金量”提升发展获得感（大国小家这一年）",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755836.shtml",
+      "title": "甘肃“科技副总”下沉企业一线赋能产业创新",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756162.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
+      "cat": "economy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
+      "title": "河南织密零碳运输通道 “十五五”布局257座新能源重卡充换电站",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756154.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "古巴国家主席说将尽一切努力避免军事冲突升级",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756186.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -36,8 +56,78 @@
       ]
     },
     {
-      "title": "招标投标法修订草案二审 明确国家完善全链条全领域监管",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755815.shtml",
+      "title": "河北乐亭建筑支护产业集群 “架”起外贸“出海桥”",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756172.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "外交部提醒中国公民近期暂勿前往古巴",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756184.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "古巴外交部将举行新闻发布会",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756180.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "外交部发言人就美国对古巴发动打击答记者问",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756177.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国新疆—中亚媒体沙龙在新疆阿勒泰市举办",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756176.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国军事打击古巴，两国紧张关系时间线一览",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756174.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "制度供给机制创新 青海加快推动生态优势转为发展优势",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756157.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756168.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -46,8 +136,28 @@
       ]
     },
     {
-      "title": "中国人民银行法修订草案二审 明确宏观审慎管理目标",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755812.shtml",
+      "title": "（年终特稿）国产算力撑起中国AI下一程",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "海南创新不动产登记服务：产权不断档 资产可盘活",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756156.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中央军委发出通知 部署军队出席党的二十一大代表选举工作",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756150.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 1,
@@ -56,8 +166,8 @@
       ]
     },
     {
-      "title": "75项土壤污染源头防控任务分解落实 我国净土保卫战持续推进",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755807.shtml",
+      "title": "中国农用地土壤重金属污染风险呈下降态势",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756159.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -66,58 +176,48 @@
       ]
     },
     {
-      "title": "一片雪花撬动万亿产业",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A",
+      "title": "美国打击古巴",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "特朗普拒绝签署AI芯片出口法案",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2AI%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%B3%95%E6%A1%88",
+      "title": "中方强烈谴责美国对古巴发动打击",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E6%89%93%E5%87%BB",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "特朗普强调芯片是中国台湾制造",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%BA%E8%B0%83%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0",
+      "title": "美国打击古巴“时机耐人寻味”",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%E2%80%9C%E6%97%B6%E6%9C%BA%E8%80%90%E4%BA%BA%E5%AF%BB%E5%91%B3%E2%80%9D",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "特朗普披露拒签芯片管制法案原因",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%AB%E9%9C%B2%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0",
+      "title": "古巴国家主席：努力避免军事冲突升级",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%EF%BC%9A%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9B%E4%BA%8B%E5%86%B2%E7%AA%81%E5%8D%87%E7%BA%A7",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "上海警方通报16岁女生持刀伤人事件",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A516%E5%B2%81%E5%A5%B3%E7%94%9F%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E4%BA%8B%E4%BB%B6",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "马斯克警告：2027年AI将全面超越人类",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%AD%A6%E5%91%8A%EF%BC%9A2027%E5%B9%B4AI%E5%B0%86%E5%85%A8%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB",
+      "title": "44岁AI公司创始人黄斌坠楼身亡",
+      "url": "https://www.baidu.com/s?wd=44%E5%B2%81AI%E5%85%AC%E5%8F%B8%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%BB%84%E6%96%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,121 +226,21 @@
       ]
     },
     {
-      "title": "任珠峰被查 曾因39死火灾被问责",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%BB%E7%8F%A0%E5%B3%B0%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%9B%A039%E6%AD%BB%E7%81%AB%E7%81%BE%E8%A2%AB%E9%97%AE%E8%B4%A3",
+      "title": "对古巴开战 美国不会是赢家",
+      "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%88%98+%E7%BE%8E%E5%9B%BD%E4%B8%8D%E4%BC%9A%E6%98%AF%E8%B5%A2%E5%AE%B6",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "官方通报“一企业员工踩踏胡萝卜”",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E2%80%9C%E4%B8%80%E4%BC%81%E4%B8%9A%E5%91%98%E5%B7%A5%E8%B8%A9%E8%B8%8F%E8%83%A1%E8%90%9D%E5%8D%9C%E2%80%9D",
+      "title": "三问美国对古巴发动军事打击",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E9%97%AE%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "international",
       "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "江西省委原常委任珠峰被查，上月卸任副省长，2024年曾因致39人死亡的新余 “1・24” 特别重大火灾事故被问责",
-      "url": "http://baijiahao.baidu.com/s?id=1885732909885917899",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "炸裂！Anthropic 内部文件曝光，项目明确：毁灭性扫描全球所有书籍！AI公司正在秘密切断人类文化传承",
-      "url": "http://baijiahao.baidu.com/s?id=1885687888269029770",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国铁郑州局实行新的列车运行图 开行规模增至1519列",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755818.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "哈尔滨铁路增开多趟列车保障假期运力",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755816.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“揭榜挂帅”，江苏一企业与科研机构联合攻关",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755838.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（年终特稿）一张蓝图，绘就香港发展新未来",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755819.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "服务送到街头、矛盾化解在源头（贯彻五中全会精神一线见闻）",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755814.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（乡村行·看振兴）从“猫冬”到“忙冬”  梅里斯达斡尔族区敖宝村平菇抢鲜出棚",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755811.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国家消防救援人员法草案三审 进一步充实监督规定",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755839.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026年度生活关键词",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755790.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
       "exams": [
         "申论素材"
       ]
