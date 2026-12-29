@@ -1,13 +1,23 @@
 {
   "date": "2026-12-29",
-  "time": "13:43",
-  "generatedAt": "2026-12-29T13:43:18.507Z",
+  "time": "21:20",
+  "generatedAt": "2026-12-29T21:20:54.120Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "宁夏失业保险政策直达 稳住就业基本盘",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756888.shtml",
+      "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "今年这些民生政策直达家门口 呵护“一老一小”更暖心",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756946.shtml",
       "source": "中国新闻网",
       "cat": "policy",
       "score": 2,
@@ -16,38 +26,18 @@
       ]
     },
     {
-      "title": "人工智能时代如何阅读？“我喜欢你读书的样子” 科学文化演讲举办",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756889.shtml",
+      "title": "联合国安理会就古巴局势举行紧急会议",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756926.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
+      "cat": "international",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "福建宁德推出8亿元“台企招商贷” 进一步服务台商在宁投资兴业",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756887.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "广西持续发行林业碳票 “碳汇+”应用链条延伸",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756883.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "高市早苗遭日本政界批评：对美国依附到是非不分的地步",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756870.shtml",
+      "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -56,38 +46,68 @@
       ]
     },
     {
-      "title": "国务院报告：2025年全国公立医院卫生人员总数达717万人",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756849.shtml",
+      "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2027年中国“两新”政策“上新” 突出精准化精细化要求",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+      "title": "江西企业家畅谈社会责任：以实干护民生 以责任促发展",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756847.shtml",
+      "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "国务院国资委：将加大回购增持力度",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%9B%BD%E8%B5%84%E5%A7%94%EF%BC%9A%E5%B0%86%E5%8A%A0%E5%A4%A7%E5%9B%9E%E8%B4%AD%E5%A2%9E%E6%8C%81%E5%8A%9B%E5%BA%A6",
+      "title": "宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "浙江力争2030年专利密集型产业增加值占GDP比重达25%",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中亚媒体看新疆：冰雪运动架起交流新通道",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756928.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "近亲被判刑不得聘为辅警？人大纠错",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%91%E4%BA%B2%E8%A2%AB%E5%88%A4%E5%88%91%E4%B8%8D%E5%BE%97%E8%81%98%E4%B8%BA%E8%BE%85%E8%AD%A6%EF%BC%9F%E4%BA%BA%E5%A4%A7%E7%BA%A0%E9%94%99",
       "source": "百度热搜",
       "cat": "policy",
       "score": 1,
@@ -96,20 +116,10 @@
       ]
     },
     {
-      "title": "官方通报“疑似学生欺负教师”事件",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E2%80%9C%E7%96%91%E4%BC%BC%E5%AD%A6%E7%94%9F%E6%AC%BA%E8%B4%9F%E6%95%99%E5%B8%88%E2%80%9D%E4%BA%8B%E4%BB%B6",
+      "title": "河南新野通报在编教师吃空饷",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E6%96%B0%E9%87%8E%E9%80%9A%E6%8A%A5%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E5%90%83%E7%A9%BA%E9%A5%B7",
       "source": "百度热搜",
       "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "明年新购新能源乘用车最高补1.3万",
-      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E6%96%B0%E8%B4%AD%E6%96%B0%E8%83%BD%E6%BA%90%E4%B9%98%E7%94%A8%E8%BD%A6%E6%9C%80%E9%AB%98%E8%A1%A51.3%E4%B8%87",
-      "source": "百度热搜",
-      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
@@ -126,10 +136,10 @@
       ]
     },
     {
-      "title": "美国袭击古巴后的24小时",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4%E5%90%8E%E7%9A%8424%E5%B0%8F%E6%97%B6",
+      "title": "官方通报“疑似学生欺负教师”事件",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E2%80%9C%E7%96%91%E4%BC%BC%E5%AD%A6%E7%94%9F%E6%AC%BA%E8%B4%9F%E6%95%99%E5%B8%88%E2%80%9D%E4%BA%8B%E4%BB%B6",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "hot",
       "score": 1,
       "exams": [
         "申论素材"
@@ -146,8 +156,28 @@
       ]
     },
     {
-      "title": "美国对古巴军事打击细节：32分钟结束",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB%E7%BB%86%E8%8A%82%EF%BC%9A32%E5%88%86%E9%92%9F%E7%BB%93%E6%9D%9F",
+      "title": "周鸿祎：必须以AI对抗AI",
+      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E9%B8%BF%E7%A5%8E%EF%BC%9A%E5%BF%85%E9%A1%BB%E4%BB%A5AI%E5%AF%B9%E6%8A%97AI",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "明年新购新能源乘用车最高补1.3万",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E6%96%B0%E8%B4%AD%E6%96%B0%E8%83%BD%E6%BA%90%E4%B9%98%E7%94%A8%E8%BD%A6%E6%9C%80%E9%AB%98%E8%A1%A51.3%E4%B8%87",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国袭击古巴后的24小时",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4%E5%90%8E%E7%9A%8424%E5%B0%8F%E6%97%B6",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -156,10 +186,10 @@
       ]
     },
     {
-      "title": "高清卫星影像直击古巴遇袭前后",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E6%B8%85%E5%8D%AB%E6%98%9F%E5%BD%B1%E5%83%8F%E7%9B%B4%E5%87%BB%E5%8F%A4%E5%B7%B4%E9%81%87%E8%A2%AD%E5%89%8D%E5%90%8E",
+      "title": "国务院国资委：将加大回购增持力度",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%9B%BD%E8%B5%84%E5%A7%94%EF%BC%9A%E5%B0%86%E5%8A%A0%E5%A4%A7%E5%9B%9E%E8%B4%AD%E5%A2%9E%E6%8C%81%E5%8A%9B%E5%BA%A6",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
@@ -176,10 +206,10 @@
       ]
     },
     {
-      "title": "长短剧、AI漫剧集体瞄上聊斋",
-      "url": "https://www.baidu.com/s?wd=%E9%95%BF%E7%9F%AD%E5%89%A7%E3%80%81AI%E6%BC%AB%E5%89%A7%E9%9B%86%E4%BD%93%E7%9E%84%E4%B8%8A%E8%81%8A%E6%96%8B",
+      "title": "美国对古巴动手后 最尴尬的人出现了",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E5%90%8E+%E6%9C%80%E5%B0%B4%E5%B0%AC%E7%9A%84%E4%BA%BA%E5%87%BA%E7%8E%B0%E4%BA%86",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
@@ -196,8 +226,8 @@
       ]
     },
     {
-      "title": "近镜头·总书记的2026｜步履所至 牵挂绵长",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756874.shtml",
+      "title": "这样的“保险”很有风险！警惕几类骗局→",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,38 +236,8 @@
       ]
     },
     {
-      "title": "二〇二六，世界目光里的中国商业力量",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756891.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "四川彭州：彭π旱雪中心迎来首批体验者",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756878.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "探访海南新盈红树林国家湿地公园：独特热带滨海风光",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756886.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "元旦假期广州边检口岸预计出入境旅客约19万人次",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756890.shtml",
+      "title": "距今约2700年 我国最早古琴实物修复后首次亮相",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
