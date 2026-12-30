@@ -1,53 +1,33 @@
 {
   "date": "2026-12-30",
-  "time": "09:34",
-  "generatedAt": "2026-12-30T09:34:18.135Z",
+  "time": "17:47",
+  "generatedAt": "2026-12-30T17:47:32.049Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "国务院任免国家工作人员",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757404.shtml",
+      "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
+      "cat": "economy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "国家卫生健康委：全国范围内已实现常住人口6万人以上的县均能提供血透服务",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757363.shtml",
+      "title": "云南推动标准融入产业链创新链 四类产业各有一把“标尺”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757600.shtml",
       "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
+      "cat": "economy",
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "河北滦南：科技进校园 点亮少年科创梦",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757374.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "山西修订地名管理办法 深化地名文化保护",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757387.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "芬兰总统：普京就俄导弹误入芬兰领空道歉，“这很罕见”",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757394.shtml",
+      "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -56,8 +36,8 @@
       ]
     },
     {
-      "title": "逾千件摄影作品亮相第八届深圳国际摄影大展",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757386.shtml",
+      "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -66,8 +46,8 @@
       ]
     },
     {
-      "title": "青海省多举措主动服务和融入全国统一大市场",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757393.shtml",
+      "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -76,8 +56,8 @@
       ]
     },
     {
-      "title": "从千年古树到特色产业 西藏加查打造核桃文化馆",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757392.shtml",
+      "title": "北京亦庄首个公共文化服务综合体开放 京城东南书院尽显“产业气质”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757603.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -86,18 +66,8 @@
       ]
     },
     {
-      "title": "解读五中全会部署⑤：驰而不息正风肃纪｜理论及时语",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757368.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027年财政的钱怎么花？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757372.shtml",
+      "title": "四川“蜀里安逸·百县迎春”消费季在眉山市仁寿县启幕",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757601.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -106,59 +76,9 @@
       ]
     },
     {
-      "title": "福建省纪委原书记魏晓奎被查",
-      "url": "https://www.baidu.com/s?wd=%E7%A6%8F%E5%BB%BA%E7%9C%81%E7%BA%AA%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E9%AD%8F%E6%99%93%E5%A5%8E%E8%A2%AB%E6%9F%A5",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "大理通报“女孩在精神病医院被猥亵”",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E7%90%86%E9%80%9A%E6%8A%A5%E2%80%9C%E5%A5%B3%E5%AD%A9%E5%9C%A8%E7%B2%BE%E7%A5%9E%E7%97%85%E5%8C%BB%E9%99%A2%E8%A2%AB%E7%8C%A5%E4%BA%B5%E2%80%9D",
-      "source": "百度热搜",
-      "cat": "hot",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国打古巴为什么日元先崩了",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027年首位访华的欧洲领导人是她",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E9%A6%96%E4%BD%8D%E8%AE%BF%E5%8D%8E%E7%9A%84%E6%AC%A7%E6%B4%B2%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%98%AF%E5%A5%B9",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国人体验中国医院就医 美网友破防",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%BA%E4%BD%93%E9%AA%8C%E4%B8%AD%E5%9B%BD%E5%8C%BB%E9%99%A2%E5%B0%B1%E5%8C%BB+%E7%BE%8E%E7%BD%91%E5%8F%8B%E7%A0%B4%E9%98%B2",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "A股收盘：全市场超4100只个股下挫",
-      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%85%A8%E5%B8%82%E5%9C%BA%E8%B6%854100%E5%8F%AA%E4%B8%AA%E8%82%A1%E4%B8%8B%E6%8C%AB",
-      "source": "百度热搜",
+      "title": "6N氦气破垄断 山西兴县加快资源型经济转型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
+      "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
       "exams": [
@@ -166,18 +86,8 @@
       ]
     },
     {
-      "title": "外交部回应安理会讨论美国打击古巴",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E5%AE%89%E7%90%86%E4%BC%9A%E8%AE%A8%E8%AE%BA%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "孙红雷：表演不行就会被AI“秒杀”",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%99%E7%BA%A2%E9%9B%B7%EF%BC%9A%E8%A1%A8%E6%BC%94%E4%B8%8D%E8%A1%8C%E5%B0%B1%E4%BC%9A%E8%A2%ABAI%E2%80%9C%E7%A7%92%E6%9D%80%E2%80%9D",
+      "title": "2026 看中国创新滚烫时刻",
+      "url": "https://www.baidu.com/s?wd=2026+%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%88%9B%E6%96%B0%E6%BB%9A%E7%83%AB%E6%97%B6%E5%88%BB",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -186,8 +96,8 @@
       ]
     },
     {
-      "title": "洪磊任外交部副部长",
-      "url": "https://www.baidu.com/s?wd=%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF",
+      "title": "特朗普称其与普京通话 讨论俄乌战事",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%85%B6%E4%B8%8E%E6%99%AE%E4%BA%AC%E9%80%9A%E8%AF%9D+%E8%AE%A8%E8%AE%BA%E4%BF%84%E4%B9%8C%E6%88%98%E4%BA%8B",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -196,8 +106,78 @@
       ]
     },
     {
-      "title": "嘉禾大地，“共富之花”何以遍及城乡？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757396.shtml",
+      "title": "大雾大风寒潮！中央气象台三预警齐发",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%9B%BE%E5%A4%A7%E9%A3%8E%E5%AF%92%E6%BD%AE%EF%BC%81%E4%B8%AD%E5%A4%AE%E6%B0%94%E8%B1%A1%E5%8F%B0%E4%B8%89%E9%A2%84%E8%AD%A6%E9%BD%90%E5%8F%91",
+      "source": "百度热搜",
+      "cat": "policy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美国空袭古巴又是以色列在背后拱火吗",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%8F%88%E6%98%AF%E4%BB%A5%E8%89%B2%E5%88%97%E5%9C%A8%E8%83%8C%E5%90%8E%E6%8B%B1%E7%81%AB%E5%90%97",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "27年是否是买新能源最合适的一年",
+      "url": "https://www.baidu.com/s?wd=27%E5%B9%B4%E6%98%AF%E5%90%A6%E6%98%AF%E4%B9%B0%E6%96%B0%E8%83%BD%E6%BA%90%E6%9C%80%E5%90%88%E9%80%82%E7%9A%84%E4%B8%80%E5%B9%B4",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "Gucci总裁：我们坑了消费者",
+      "url": "https://www.baidu.com/s?wd=Gucci%E6%80%BB%E8%A3%81%EF%BC%9A%E6%88%91%E4%BB%AC%E5%9D%91%E4%BA%86%E6%B6%88%E8%B4%B9%E8%80%85",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI热股深演智能疑遭资金暴力操盘",
+      "url": "https://www.baidu.com/s?wd=AI%E7%83%AD%E8%82%A1%E6%B7%B1%E6%BC%94%E6%99%BA%E8%83%BD%E7%96%91%E9%81%AD%E8%B5%84%E9%87%91%E6%9A%B4%E5%8A%9B%E6%93%8D%E7%9B%98",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "AI让唐宋诗人“开口唱歌”",
+      "url": "https://www.baidu.com/s?wd=AI%E8%AE%A9%E5%94%90%E5%AE%8B%E8%AF%97%E4%BA%BA%E2%80%9C%E5%BC%80%E5%8F%A3%E5%94%B1%E6%AD%8C%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "航天员会被AI替代吗",
+      "url": "https://www.baidu.com/s?wd=%E8%88%AA%E5%A4%A9%E5%91%98%E4%BC%9A%E8%A2%ABAI%E6%9B%BF%E4%BB%A3%E5%90%97",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +186,8 @@
       ]
     },
     {
-      "title": "国产贺岁片走过近30年，中国电影如何迎接2027年开门红？",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757405.shtml",
+      "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +196,8 @@
       ]
     },
     {
-      "title": "一个月5家银行遭网络攻击，印度强制要求各银行模拟20多种攻击和欺诈场景",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757402.shtml",
+      "title": "App生成个人年度报告会否泄露隐私？背后是怎样的互动策略？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +206,8 @@
       ]
     },
     {
-      "title": "“我爱母亲河·姐弟二人黄河行摄影作品展”在山东省实验中学开展",
-      "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215261.shtml",
+      "title": "元旦高速不免费 三个短时出行高峰要注意→",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +216,28 @@
       ]
     },
     {
-      "title": "品牌给出援疆答案",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757398.shtml",
+      "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "东西问丨中外专家论道“文明的力量”",
+      "url": "https://www.chinanews.com.cn/dxw/2026/12-30/10757599.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "新年将至 多地年宵花热销 监管护航安心购",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
