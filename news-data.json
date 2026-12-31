@@ -1,53 +1,43 @@
 {
   "date": "2026-12-31",
-  "time": "06:51",
-  "generatedAt": "2026-12-31T06:51:57.873Z",
+  "time": "15:28",
+  "generatedAt": "2026-12-31T15:28:38.256Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "跨越山海的中国温度，哈啰国际爱心单车捐赠已覆盖六国",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757911.shtml",
+      "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
       "source": "中国新闻网",
       "cat": "international",
-      "score": 1,
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "聚焦“囤词元”等五大科学热词 中国科技馆推出2027科学文化跨年对谈",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757870.shtml",
+      "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "横跨拉美、中东、非洲！一分钟看懂：2026年美国都在哪动过武？",
-      "url": "http://www.chinanews.com.cn/shipin/2026/12-31/news1079529.shtml",
+      "title": "2027年全国民政工作会议召开",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758251.shtml",
       "source": "中国新闻网",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "多家银企直联账户遭AI攻击，我们的钱还安全吗？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "小蘑菇拓展大市场 湖南安仁山村做活特色产业",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757866.shtml",
+      "title": "“暖冰热雪 嗨游辽宁——相约十五冬”2026—2027冬游辽宁消费季在沈阳启幕",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758256.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,8 +46,8 @@
       ]
     },
     {
-      "title": "湖北首条零碳公路运输通道建成",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757864.shtml",
+      "title": "当学位开始“潮汐” 浙江探路均衡教育动态解法",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758248.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -66,58 +56,18 @@
       ]
     },
     {
-      "title": "总投资6.2亿元 湖北嘉鱼簰洲湾堤整险加固提速",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757861.shtml",
+      "title": "中国速度，世界共享！四个关键词回望中国AI这一年",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758254.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2026年最后一天 美国又“退群”了",
-      "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9+%E7%BE%8E%E5%9B%BD%E5%8F%88%E2%80%9C%E9%80%80%E7%BE%A4%E2%80%9D%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027“国补”政策更精准更有温度",
-      "url": "https://www.baidu.com/s?wd=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "金正恩：中国国际地位提升鼓舞朝鲜",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美议员：每任总统都坚持一个中国政策",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%AF%8F%E4%BB%BB%E6%80%BB%E7%BB%9F%E9%83%BD%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "84岁老太认定AI男星看上自己",
-      "url": "https://www.baidu.com/s?wd=84%E5%B2%81%E8%80%81%E5%A4%AA%E8%AE%A4%E5%AE%9AAI%E7%94%B7%E6%98%9F%E7%9C%8B%E4%B8%8A%E8%87%AA%E5%B7%B1",
+      "title": "称人类“太蠢”引争议，Meta首席AI官公开道歉：措辞愚蠢且错误，但报道断章取义",
+      "url": "http://baijiahao.baidu.com/s?id=1885960350052015654",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -126,18 +76,28 @@
       ]
     },
     {
-      "title": "中国大模型将迎来国产芯片适配新成效",
-      "url": "http://baijiahao.baidu.com/s?id=1886007426817129286",
+      "title": "2026年最后一天，美国又“退群”了",
+      "url": "http://baijiahao.baidu.com/s?id=1886066099908677534",
       "source": "百度热搜",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2027年元旦假期西安机场预计运送旅客30.2万人次",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757867.shtml",
+      "title": "倒计时不到1天，联合国进入新时期！中国压力山大，但咱们一步都不会退！",
+      "url": "http://baijiahao.baidu.com/s?id=1886061337648990697",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中国人民解放军驻香港部队完成第二十八批军官轮换",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758275.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +106,8 @@
       ]
     },
     {
-      "title": "上海工业博物馆A馆主体钢结构全面完工",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757868.shtml",
+      "title": "李家超展望2027：推进香港第一个五年规划落实到位 巩固发展动能",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758274.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +116,8 @@
       ]
     },
     {
-      "title": "“客娘·新韵”2027年河源市新年晚会奏响新年乐章",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757869.shtml",
+      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +126,8 @@
       ]
     },
     {
-      "title": "从“冷资源”到“热体验” 海外华裔青少年辽宁寻根",
-      "url": "https://www.chinanews.com.cn/hr/2026/12-31/10757871.shtml",
+      "title": "受权发布丨全国人民代表大会常务委员会任免名单",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +136,8 @@
       ]
     },
     {
-      "title": "全球首次兆瓦级海水无淡化直接电解制氢技术海试",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757872.shtml",
+      "title": "受权发布丨全国人民代表大会常务委员会免职名单",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758270.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +146,8 @@
       ]
     },
     {
-      "title": "美出口管制法案损人害己",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+      "title": "受权发布丨全国人民代表大会常务委员会决定任命的名单",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758269.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +156,8 @@
       ]
     },
     {
-      "title": "众多艺人领衔 广东今起举办37场大型演出迎新",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757874.shtml",
+      "title": "【外链】通栏图：学习贯彻党的二十届五中全会精神",
+      "url": "https://www.chinanews.com.cn/iframe/2026/10-27/10721721.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +166,8 @@
       ]
     },
     {
-      "title": "元旦假期国铁太原局加开48对客列 日均增席3.88万个",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757875.shtml",
+      "title": "元旦临近 大江南北装扮一新喜迎新年",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758266.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +176,8 @@
       ]
     },
     {
-      "title": "从中国首演到第100场 法语音乐剧《莫里哀》重返上海",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757876.shtml",
+      "title": "专访 | 中非携手70载 合作底气从何来？",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +186,8 @@
       ]
     },
     {
-      "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
+      "title": "南非兰特汇率跌破18关口 创2021年以来最大年度跌幅",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +196,48 @@
       ]
     },
     {
-      "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
+      "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中柬合作共赢 湄公河流域茶胶省“借水而兴”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758250.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "习言道｜中华儿女无论身在何方，血脉始终相连",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758219.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "习言道｜老百姓关切的事，总书记一直惦念着",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758217.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "1440名越南旅客乘动车赴云南跨年迎新",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758255.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
