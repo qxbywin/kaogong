@@ -1,94 +1,24 @@
 {
   "date": "2027-01-01",
-  "time": "11:27",
-  "generatedAt": "2027-01-01T11:27:42.511Z",
+  "time": "20:04",
+  "generatedAt": "2027-01-01T20:04:42.317Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "新中式童装走俏 “中国童装之都”织出产业新风尚",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
+      "title": "云南算力聚合平台上线 助力AI产业发展",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
       "source": "中国新闻网",
       "cat": "economy",
-      "score": 1,
+      "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
+      "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（粤港澳大湾区）跨年夜客流涌动 广深地铁客运量创新高",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758642.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "浙江义乌市场新年首日忙开单",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "海南跨境金融新规1月1日施行：EF账户、跨境资管等获法定支撑",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758615.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "告别冬季限定 屋顶旱雪道打造南方四季滑雪消费场景",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758620.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "国足终于不是“养老院”了",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%B6%B3%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%98%AF%E2%80%9C%E5%85%BB%E8%80%81%E9%99%A2%E2%80%9D%E4%BA%86",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "泽连斯基新年致辞嘲讽俄罗斯",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E%E5%98%B2%E8%AE%BD%E4%BF%84%E7%BD%97%E6%96%AF",
-      "source": "百度热搜",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -96,9 +26,19 @@
       ]
     },
     {
-      "title": "春联纸卖爆了 1张红纸贴出亿元大产业",
-      "url": "https://www.baidu.com/s?wd=%E6%98%A5%E8%81%94%E7%BA%B8%E5%8D%96%E7%88%86%E4%BA%86+1%E5%BC%A0%E7%BA%A2%E7%BA%B8%E8%B4%B4%E5%87%BA%E4%BA%BF%E5%85%83%E5%A4%A7%E4%BA%A7%E4%B8%9A",
-      "source": "百度热搜",
+      "title": "上海新能源车牌新政落地 个人免费申领专用牌照延续至2027年底",
+      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml",
+      "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
       "exams": [
@@ -106,10 +46,10 @@
       ]
     },
     {
-      "title": "安徽卫视跨年主持人演员观众都是AI",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI",
-      "source": "百度热搜",
-      "cat": "tech",
+      "title": "浙江医疗观察：优质资源如何在基层扎根",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758767.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
       "score": 1,
       "exams": [
         "申论素材"
@@ -126,10 +66,40 @@
       ]
     },
     {
+      "title": "安徽卫视跨年主持人演员观众都是AI",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "深圳水贝人多到像“菜市场”",
+      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E6%B0%B4%E8%B4%9D%E4%BA%BA%E5%A4%9A%E5%88%B0%E5%83%8F%E2%80%9C%E8%8F%9C%E5%B8%82%E5%9C%BA%E2%80%9D",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
       "title": "用AI手搓价值三万块的软件",
       "url": "https://www.baidu.com/s?wd=%E7%94%A8AI%E6%89%8B%E6%90%93%E4%BB%B7%E5%80%BC%E4%B8%89%E4%B8%87%E5%9D%97%E7%9A%84%E8%BD%AF%E4%BB%B6",
       "source": "百度热搜",
       "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "英国“无烟世代”政策生效",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E2%80%9C%E6%97%A0%E7%83%9F%E4%B8%96%E4%BB%A3%E2%80%9D%E6%94%BF%E7%AD%96%E7%94%9F%E6%95%88",
+      "source": "百度热搜",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
@@ -156,8 +126,28 @@
       ]
     },
     {
-      "title": "移花接木造谣杭州临平银泰城气球爆燃 多名网民传谣被处罚",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758651.shtml",
+      "title": "《医疗保障法》1月1日起实施",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95%E3%80%8B1%E6%9C%881%E6%97%A5%E8%B5%B7%E5%AE%9E%E6%96%BD",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "跨年消费这笔账 地方开始放长线",
+      "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%B6%88%E8%B4%B9%E8%BF%99%E7%AC%94%E8%B4%A6+%E5%9C%B0%E6%96%B9%E5%BC%80%E5%A7%8B%E6%94%BE%E9%95%BF%E7%BA%BF",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +156,8 @@
       ]
     },
     {
-      "title": "粤见先进制造：一道微米级胶线 照见民企自主突围",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
+      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +166,8 @@
       ]
     },
     {
-      "title": "从“咸的玩笑”到外卖路上的诗 人文社跨年盛典让文学回归日常",
-      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758647.shtml",
+      "title": "军属电子凭证让优待服务和实惠触手可及",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +176,8 @@
       ]
     },
     {
-      "title": "万名跑者齐聚F1赛道  2027蒸蒸日上迎新跑鸣笛开赛",
-      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758645.shtml",
+      "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +186,8 @@
       ]
     },
     {
-      "title": "（神州写真）“银龄主理人”在杭州街区开启“第二人生”",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758638.shtml",
+      "title": "习言道｜2027，一起出发",
+      "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +196,8 @@
       ]
     },
     {
-      "title": "元旦采新芽 贵州早春茶抢“鲜”上市",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758636.shtml",
+      "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +206,8 @@
       ]
     },
     {
-      "title": "“Z世代”迷上方寸造景  一张贴纸“贴”出亿元新赛道",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758635.shtml",
+      "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +216,8 @@
       ]
     },
     {
-      "title": "青藏高原铁路2026年旅客发送量创20年最高",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758634.shtml",
+      "title": "四十载灯火映长安 西安城墙新春灯会启幕",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +226,18 @@
       ]
     },
     {
-      "title": "中国首个藏语大模型DeepZang完成升级",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
+      "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
+      "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "足迹·2026",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
