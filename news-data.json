@@ -1,14 +1,24 @@
 {
-  "date": "2026-12-31",
-  "time": "21:57",
-  "generatedAt": "2026-12-31T21:57:54.107Z",
+  "date": "2027-01-01",
+  "time": "02:53",
+  "generatedAt": "2027-01-01T02:53:30.526Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+      "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
       "source": "中国新闻网",
+      "cat": "policy",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "HuffPost Top News｜特朗普签署法案，禁止中国汽车进入美国市场至少15年",
+      "url": "http://baijiahao.baidu.com/s?id=1886098556731791740",
+      "source": "百度热搜",
       "cat": "international",
       "score": 2,
       "exams": [
@@ -16,38 +26,8 @@
       ]
     },
     {
-      "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758280.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "从这些数字，看2026年健康“账本”里的民生温度",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758279.shtml",
-      "source": "中国新闻网",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
+      "title": "这一年，中国的航天答卷",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -56,28 +36,48 @@
       ]
     },
     {
-      "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
+      "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758358.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "2027年全国民政工作会议召开",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758251.shtml",
+      "title": "看中国经济三本账：读懂韧性与活力",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
       "source": "中国新闻网",
-      "cat": "policy",
+      "cat": "economy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "称人类“太蠢”引争议，Meta首席AI官公开道歉：措辞愚蠢且错误，但报道断章取义",
-      "url": "http://baijiahao.baidu.com/s?id=1885960350052015654",
+      "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "参加婚礼发现是AI主持",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%82%E5%8A%A0%E5%A9%9A%E7%A4%BC%E5%8F%91%E7%8E%B0%E6%98%AFAI%E4%B8%BB%E6%8C%81",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -86,28 +86,28 @@
       ]
     },
     {
-      "title": "2026年最后一天，美国又“退群”了",
-      "url": "http://baijiahao.baidu.com/s?id=1886066099908677534",
+      "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
+      "url": "http://baijiahao.baidu.com/s?id=1886134967525245759",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "tech",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "倒计时不到1天，联合国进入新时期！中国压力山大，但咱们一步都不会退！",
-      "url": "http://baijiahao.baidu.com/s?id=1886061337648990697",
+      "title": "李强主持召开国务院常务会议 部署“两重”建设有关工作",
+      "url": "http://baijiahao.baidu.com/s?id=1886092995278703941",
       "source": "百度热搜",
-      "cat": "international",
+      "cat": "policy",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "5个健康提醒转给家人 出现这些症状需警惕",
-      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
+      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -116,8 +116,8 @@
       ]
     },
     {
-      "title": "特写：璀璨烟花映维港 香港跨年启新章",
-      "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758290.shtml",
+      "title": "中国机遇清单",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +126,8 @@
       ]
     },
     {
-      "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+      "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +136,8 @@
       ]
     },
     {
-      "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
+      "title": "外籍创业者逐梦海南自贸港",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +146,8 @@
       ]
     },
     {
-      "title": "2027年的第一篇推文，写给你",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
+      "title": "谈及古美对话，古巴国家主席最新发声",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +156,8 @@
       ]
     },
     {
-      "title": "2027，幸会~",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml",
+      "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +166,8 @@
       ]
     },
     {
-      "title": "直播外链：天安门广场举行2027年元旦升国旗仪式",
-      "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758286.shtml",
+      "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +176,8 @@
       ]
     },
     {
-      "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
+      "title": "2027北京新年倒计时活动举办  钟鼓齐鸣上演“时间接力”",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +186,8 @@
       ]
     },
     {
-      "title": "2027，来签到！",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758283.shtml",
+      "title": "第十一届全国医务人员摄影大展在湘启幕",
+      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +196,8 @@
       ]
     },
     {
-      "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml",
+      "title": "四川西昌至云南昭通高速公路正式通车试运行",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +206,8 @@
       ]
     },
     {
-      "title": "回眸2026 中国人的文化生活蒸蒸日上",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml",
+      "title": "“新阶层建设力”何以在边疆基层回响",
+      "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758354.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "title": "中国人民解放军驻香港部队完成第二十八批军官轮换",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758275.shtml",
+      "title": "2027全球华侨华人迎新联欢会播出",
+      "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758356.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +226,8 @@
       ]
     },
     {
-      "title": "李家超展望2027：推进香港第一个五年规划落实到位 巩固发展动能",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758274.shtml",
+      "title": "多国举行跨年庆典 烟花璀璨迎接2027年",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215365.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +236,8 @@
       ]
     },
     {
-      "title": "国产商用飞机C909和C919载客超5000万人次",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+      "title": "县委书记的爱好别让全县买单",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758315.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
