@@ -1,53 +1,13 @@
 {
   "date": "2027-01-01",
-  "time": "02:53",
-  "generatedAt": "2027-01-01T02:53:30.526Z",
+  "time": "11:27",
+  "generatedAt": "2027-01-01T11:27:42.511Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
-      "source": "中国新闻网",
-      "cat": "policy",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "HuffPost Top News｜特朗普签署法案，禁止中国汽车进入美国市场至少15年",
-      "url": "http://baijiahao.baidu.com/s?id=1886098556731791740",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 2,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "这一年，中国的航天答卷",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
-      "source": "中国新闻网",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2026年上海两大国际机场旅客吞吐量超过1.39亿人次",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758358.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "看中国经济三本账：读懂韧性与活力",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
+      "title": "新中式童装走俏 “中国童装之都”织出产业新风尚",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -56,8 +16,8 @@
       ]
     },
     {
-      "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
+      "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
       "source": "中国新闻网",
       "cat": "economy",
       "score": 1,
@@ -66,9 +26,69 @@
       ]
     },
     {
-      "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
+      "title": "（粤港澳大湾区）跨年夜客流涌动 广深地铁客运量创新高",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758642.shtml",
       "source": "中国新闻网",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "浙江义乌市场新年首日忙开单",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "海南跨境金融新规1月1日施行：EF账户、跨境资管等获法定支撑",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "海外人士关注习近平新年贺词：展现中国经济持续增长 向世界传递信心",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758615.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "告别冬季限定 屋顶旱雪道打造南方四季滑雪消费场景",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758620.shtml",
+      "source": "中国新闻网",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "国足终于不是“养老院”了",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%B6%B3%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%98%AF%E2%80%9C%E5%85%BB%E8%80%81%E9%99%A2%E2%80%9D%E4%BA%86",
+      "source": "百度热搜",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "泽连斯基新年致辞嘲讽俄罗斯",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E%E5%98%B2%E8%AE%BD%E4%BF%84%E7%BD%97%E6%96%AF",
+      "source": "百度热搜",
       "cat": "international",
       "score": 1,
       "exams": [
@@ -76,8 +96,18 @@
       ]
     },
     {
-      "title": "参加婚礼发现是AI主持",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%82%E5%8A%A0%E5%A9%9A%E7%A4%BC%E5%8F%91%E7%8E%B0%E6%98%AFAI%E4%B8%BB%E6%8C%81",
+      "title": "春联纸卖爆了 1张红纸贴出亿元大产业",
+      "url": "https://www.baidu.com/s?wd=%E6%98%A5%E8%81%94%E7%BA%B8%E5%8D%96%E7%88%86%E4%BA%86+1%E5%BC%A0%E7%BA%A2%E7%BA%B8%E8%B4%B4%E5%87%BA%E4%BA%BF%E5%85%83%E5%A4%A7%E4%BA%A7%E4%B8%9A",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "安徽卫视跨年主持人演员观众都是AI",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -86,8 +116,18 @@
       ]
     },
     {
-      "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？",
-      "url": "http://baijiahao.baidu.com/s?id=1886134967525245759",
+      "title": "西安交警通报车辆冲撞收费车道",
+      "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E4%BA%A4%E8%AD%A6%E9%80%9A%E6%8A%A5%E8%BD%A6%E8%BE%86%E5%86%B2%E6%92%9E%E6%94%B6%E8%B4%B9%E8%BD%A6%E9%81%93",
+      "source": "百度热搜",
+      "cat": "hot",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "用AI手搓价值三万块的软件",
+      "url": "https://www.baidu.com/s?wd=%E7%94%A8AI%E6%89%8B%E6%90%93%E4%BB%B7%E5%80%BC%E4%B8%89%E4%B8%87%E5%9D%97%E7%9A%84%E8%BD%AF%E4%BB%B6",
       "source": "百度热搜",
       "cat": "tech",
       "score": 1,
@@ -96,18 +136,28 @@
       ]
     },
     {
-      "title": "李强主持召开国务院常务会议 部署“两重”建设有关工作",
-      "url": "http://baijiahao.baidu.com/s?id=1886092995278703941",
+      "title": "美国将加拿大汽车关税提高至35%",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%B0%86%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BD%A6%E5%85%B3%E7%A8%8E%E6%8F%90%E9%AB%98%E8%87%B335%25",
       "source": "百度热搜",
-      "cat": "policy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
+      "title": "美加汽车贸易战为何再起",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%8A%A0%E6%B1%BD%E8%BD%A6%E8%B4%B8%E6%98%93%E6%88%98%E4%B8%BA%E4%BD%95%E5%86%8D%E8%B5%B7",
+      "source": "百度热搜",
+      "cat": "economy",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "移花接木造谣杭州临平银泰城气球爆燃 多名网民传谣被处罚",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758651.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -116,8 +166,8 @@
       ]
     },
     {
-      "title": "中国机遇清单",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+      "title": "粤见先进制造：一道微米级胶线 照见民企自主突围",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +176,8 @@
       ]
     },
     {
-      "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
+      "title": "从“咸的玩笑”到外卖路上的诗 人文社跨年盛典让文学回归日常",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758647.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +186,8 @@
       ]
     },
     {
-      "title": "外籍创业者逐梦海南自贸港",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+      "title": "万名跑者齐聚F1赛道  2027蒸蒸日上迎新跑鸣笛开赛",
+      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758645.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +196,8 @@
       ]
     },
     {
-      "title": "谈及古美对话，古巴国家主席最新发声",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+      "title": "（神州写真）“银龄主理人”在杭州街区开启“第二人生”",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758638.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +206,8 @@
       ]
     },
     {
-      "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
-      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
+      "title": "元旦采新芽 贵州早春茶抢“鲜”上市",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758636.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +216,8 @@
       ]
     },
     {
-      "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
+      "title": "“Z世代”迷上方寸造景  一张贴纸“贴”出亿元新赛道",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758635.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +226,8 @@
       ]
     },
     {
-      "title": "2027北京新年倒计时活动举办  钟鼓齐鸣上演“时间接力”",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
+      "title": "青藏高原铁路2026年旅客发送量创20年最高",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758634.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,58 +236,8 @@
       ]
     },
     {
-      "title": "第十一届全国医务人员摄影大展在湘启幕",
-      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "四川西昌至云南昭通高速公路正式通车试运行",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "“新阶层建设力”何以在边疆基层回响",
-      "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758354.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "2027全球华侨华人迎新联欢会播出",
-      "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758356.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "多国举行跨年庆典 烟花璀璨迎接2027年",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215365.shtml",
-      "source": "中国新闻网",
-      "cat": "hot",
-      "score": 0,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "县委书记的爱好别让全县买单",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758315.shtml",
+      "title": "中国首个藏语大模型DeepZang完成升级",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
