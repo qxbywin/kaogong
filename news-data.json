@@ -1,13 +1,63 @@
 {
   "date": "2027-01-02",
-  "time": "07:52",
-  "generatedAt": "2027-01-02T07:52:52.797Z",
+  "time": "15:30",
+  "generatedAt": "2027-01-02T15:30:35.866Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "琼州海峡单日运送车辆1.6万台次 新能源车需求持续攀升",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758957.shtml",
+      "title": "全球媒体聚焦 | 外媒：这项禁令最终损害的是美国消费者",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759099.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普称“美国正在赢得战争”，公布自己的“胜利”目标、指控伊朗密谋刺杀自己、对伊朗经济制裁将长期持续……特朗普新闻发布会一文速览",
+      "url": "http://baijiahao.baidu.com/s?id=1886286030042286440",
+      "source": "百度热搜",
+      "cat": "international",
+      "score": 2,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "请查收！2027年，这一份份实打实民生福利正陆续送到你我手里→",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759122.shtml",
+      "source": "中国新闻网",
+      "cat": "society",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "中东局势升级波及中亚多国航空运输",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759110.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "俄外交部发表声明强烈谴责美以对伊朗军事打击",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759109.shtml",
+      "source": "中国新闻网",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "香港导演唐季礼：AI时代更要产出能打动人、有艺术水准的内容",
+      "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759105.shtml",
       "source": "中国新闻网",
       "cat": "tech",
       "score": 1,
@@ -16,8 +66,8 @@
       ]
     },
     {
-      "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
+      "title": "东西问｜牛新春：美以对伊朗发动新一轮军事打击 冲突规模很可能扩大",
+      "url": "https://www.chinanews.com.cn/dxw/2027/01-02/10759100.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,19 +76,9 @@
       ]
     },
     {
-      "title": "俄罗斯首都莫斯科：新年第一天",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215470.shtml",
-      "source": "中国新闻网",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "经济日报评论员：积聚奋发向上的时代力量——学习习近平主席二〇二七年新年贺词",
-      "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758915.shtml",
-      "source": "中国新闻网",
+      "title": "开年全球能源市场先慌了",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%80%E5%B9%B4%E5%85%A8%E7%90%83%E8%83%BD%E6%BA%90%E5%B8%82%E5%9C%BA%E5%85%88%E6%85%8C%E4%BA%86",
+      "source": "百度热搜",
       "cat": "economy",
       "score": 1,
       "exams": [
@@ -46,78 +86,8 @@
       ]
     },
     {
-      "title": "理响中国·党校微讲堂（第四季） | 第十五讲：如何增强居民消费能力改善消费意愿？",
-      "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758902.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "（经济观察）福建古雷加快建设世界一流石化基地",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
-      "source": "中国新闻网",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "韦东奕7年一剑论文差点被AI抢发",
-      "url": "https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国驻伊拉克使馆遭无人机袭击",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%8B%89%E5%85%8B%E4%BD%BF%E9%A6%86%E9%81%AD%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%A2%AD%E5%87%BB",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国以色列再袭伊朗 为何是现在",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "伊朗外长：美国是一个流氓国家",
-      "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%A4%96%E9%95%BF%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%98%AF%E4%B8%80%E4%B8%AA%E6%B5%81%E6%B0%93%E5%9B%BD%E5%AE%B6",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "NY Post Top News｜特朗普证实美国对伊朗实施打击，并警告伊朗政权能源基础设施可能被“彻底摧毁”",
-      "url": "http://baijiahao.baidu.com/s?id=1886228257567719473",
-      "source": "百度热搜",
-      "cat": "international",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "好戏连台 成都青白江城厢古城沉浸式戏剧体验解锁新年韵味",
-      "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758961.shtml",
+      "title": "美军称对伊朗军事行动“第一枪”是发动太空和网络攻击",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759123.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -126,8 +96,8 @@
       ]
     },
     {
-      "title": "迎香港特区成立30周年 约2000人齐练八段锦挑战吉尼斯纪录",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758954.shtml",
+      "title": "美以再袭伊朗，开打容易收场难",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759120.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -136,8 +106,8 @@
       ]
     },
     {
-      "title": "雪雕映新岁 哈尔滨太阳岛雪博会元旦迎客来",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758951.shtml",
+      "title": "国旗升起，2027向我们走来",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759121.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -146,8 +116,8 @@
       ]
     },
     {
-      "title": "上海多区文商旅联动点亮“迎新季”",
-      "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758949.shtml",
+      "title": "元旦假期铁路客流高位运行 多地加密公交地铁衔接“最后一公里”",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759119.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +126,8 @@
       ]
     },
     {
-      "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
+      "title": "特朗普宣称美军将继续打击伊朗",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759118.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +136,8 @@
       ]
     },
     {
-      "title": "CBA常规赛第21轮：广州队险胜江苏队",
-      "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758947.shtml",
+      "title": "特朗普称此次对伊打击规模远超“史诗怒火”行动初期",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759117.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +146,8 @@
       ]
     },
     {
-      "title": "2027新年音乐会奏响广州大剧院",
-      "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758946.shtml",
+      "title": "美以袭击造成伊朗161人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759113.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +156,8 @@
       ]
     },
     {
-      "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
-      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215477.shtml",
+      "title": "美以伊战火重燃第一天 以色列评估伊最高领袖是否死亡 伊朗列出更多打击目标",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759108.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +166,8 @@
       ]
     },
     {
-      "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml",
+      "title": "连续多月保持两位数增长 我国区域外贸成绩亮眼",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +176,8 @@
       ]
     },
     {
-      "title": "伊朗总统称将对侵略者予以有力回击",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758944.shtml",
+      "title": "两岸年礼市集杭州开市 宝岛好物“增色”大陆年味",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759106.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +186,8 @@
       ]
     },
     {
-      "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml",
+      "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕”",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759104.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +196,8 @@
       ]
     },
     {
-      "title": "青春之火燃动冰雪双城——长春大冬会火炬传递活动侧记",
-      "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758941.shtml",
+      "title": "让我们带着热爱和期许，一起奔赴2027（望海楼·共读新年贺词 汲取奋进力量）",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759092.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +206,38 @@
       ]
     },
     {
-      "title": "述评丨开放合作是通往共同繁荣的必由之路——RCEP生效实施五周年成果启示",
-      "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758940.shtml",
+      "title": "元旦假期北京什刹海冰场人气旺",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215501.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“新新三样”擦亮中国名片",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759089.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "【讲习所·2026和合共生】从习主席复信中感悟“以心相交者，成其久远”",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759082.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "“硬支撑+软衔接+心相通”服务全球来客 感知大湾区科创活力与烟火气息",
+      "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759102.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
