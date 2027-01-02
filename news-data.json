@@ -1,23 +1,23 @@
 {
-  "date": "2027-01-01",
-  "time": "20:04",
-  "generatedAt": "2027-01-01T20:04:42.317Z",
+  "date": "2027-01-02",
+  "time": "01:19",
+  "generatedAt": "2027-01-02T01:19:08.563Z",
   "source_summary": "中国新闻网(30) · 百度热搜(59)",
   "count": 24,
   "items": [
     {
-      "title": "云南算力聚合平台上线 助力AI产业发展",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "title": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "tech",
       "score": 2,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
+      "title": "特朗普发声明：美国对伊朗发动导弹、空中和无人机袭击，“规模罕见”",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758825.shtml",
       "source": "中国新闻网",
       "cat": "international",
       "score": 1,
@@ -26,28 +26,28 @@
       ]
     },
     {
-      "title": "上海新能源车牌新政落地 个人免费申领专用牌照延续至2027年底",
-      "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml",
+      "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml",
       "source": "中国新闻网",
-      "cat": "tech",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
       "source": "中国新闻网",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "浙江医疗观察：优质资源如何在基层扎根",
-      "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758767.shtml",
+      "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
       "source": "中国新闻网",
       "cat": "society",
       "score": 1,
@@ -56,10 +56,30 @@
       ]
     },
     {
-      "title": "西安交警通报车辆冲撞收费车道",
-      "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E4%BA%A4%E8%AD%A6%E9%80%9A%E6%8A%A5%E8%BD%A6%E8%BE%86%E5%86%B2%E6%92%9E%E6%94%B6%E8%B4%B9%E8%BD%A6%E9%81%93",
+      "title": "美国对伊朗发动新一轮大规模空袭",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
       "source": "百度热搜",
-      "cat": "hot",
+      "cat": "international",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "比亚迪登顶全球新能源车销冠",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%99%BB%E9%A1%B6%E5%85%A8%E7%90%83%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E9%94%80%E5%86%A0",
+      "source": "百度热搜",
+      "cat": "tech",
+      "score": 1,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "特朗普称伊朗企图暗杀美国公职人员",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%BC%8A%E6%9C%97%E4%BC%81%E5%9B%BE%E6%9A%97%E6%9D%80%E7%BE%8E%E5%9B%BD%E5%85%AC%E8%81%8C%E4%BA%BA%E5%91%98",
+      "source": "百度热搜",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
@@ -76,38 +96,18 @@
       ]
     },
     {
-      "title": "深圳水贝人多到像“菜市场”",
-      "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E6%B0%B4%E8%B4%9D%E4%BA%BA%E5%A4%9A%E5%88%B0%E5%83%8F%E2%80%9C%E8%8F%9C%E5%B8%82%E5%9C%BA%E2%80%9D",
+      "title": "西安交警通报车辆冲撞收费车道",
+      "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E4%BA%A4%E8%AD%A6%E9%80%9A%E6%8A%A5%E8%BD%A6%E8%BE%86%E5%86%B2%E6%92%9E%E6%94%B6%E8%B4%B9%E8%BD%A6%E9%81%93",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "hot",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "用AI手搓价值三万块的软件",
-      "url": "https://www.baidu.com/s?wd=%E7%94%A8AI%E6%89%8B%E6%90%93%E4%BB%B7%E5%80%BC%E4%B8%89%E4%B8%87%E5%9D%97%E7%9A%84%E8%BD%AF%E4%BB%B6",
-      "source": "百度热搜",
-      "cat": "tech",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "英国“无烟世代”政策生效",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E2%80%9C%E6%97%A0%E7%83%9F%E4%B8%96%E4%BB%A3%E2%80%9D%E6%94%BF%E7%AD%96%E7%94%9F%E6%95%88",
-      "source": "百度热搜",
-      "cat": "policy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "美国将加拿大汽车关税提高至35%",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%B0%86%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BD%A6%E5%85%B3%E7%A8%8E%E6%8F%90%E9%AB%98%E8%87%B335%25",
+      "title": "NY Post Top News｜特朗普证实美国对伊朗实施打击，并警告伊朗政权能源基础设施可能被“彻底摧毁”",
+      "url": "http://baijiahao.baidu.com/s?id=1886228257567719473",
       "source": "百度热搜",
       "cat": "international",
       "score": 1,
@@ -116,38 +116,18 @@
       ]
     },
     {
-      "title": "美加汽车贸易战为何再起",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%8A%A0%E6%B1%BD%E8%BD%A6%E8%B4%B8%E6%98%93%E6%88%98%E4%B8%BA%E4%BD%95%E5%86%8D%E8%B5%B7",
+      "title": "特朗普证实：美国动用导弹、航空力量和无人机，对伊朗发动袭击，规模实属罕见；以色列：与美国正开展代号“真正同盟”军事行动",
+      "url": "http://baijiahao.baidu.com/s?id=1886227444700913327",
       "source": "百度热搜",
-      "cat": "economy",
+      "cat": "international",
       "score": 1,
       "exams": [
         "申论素材"
       ]
     },
     {
-      "title": "《医疗保障法》1月1日起实施",
-      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%8C%BB%E7%96%97%E4%BF%9D%E9%9A%9C%E6%B3%95%E3%80%8B1%E6%9C%881%E6%97%A5%E8%B5%B7%E5%AE%9E%E6%96%BD",
-      "source": "百度热搜",
-      "cat": "society",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "跨年消费这笔账 地方开始放长线",
-      "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%B6%88%E8%B4%B9%E8%BF%99%E7%AC%94%E8%B4%A6+%E5%9C%B0%E6%96%B9%E5%BC%80%E5%A7%8B%E6%94%BE%E9%95%BF%E7%BA%BF",
-      "source": "百度热搜",
-      "cat": "economy",
-      "score": 1,
-      "exams": [
-        "申论素材"
-      ]
-    },
-    {
-      "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
-      "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
+      "title": "外媒：美以袭击已致伊朗至少两人死亡，另有20人受伤",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -156,8 +136,8 @@
       ]
     },
     {
-      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "title": "1月5日起国内航线燃油附加费将下调 买春运机票最多降低60元",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758824.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -166,8 +146,8 @@
       ]
     },
     {
-      "title": "军属电子凭证让优待服务和实惠触手可及",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
+      "title": "伊斯兰革命卫队：对美以发动代号为“明确胜利”的首轮反击",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758822.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -176,8 +156,8 @@
       ]
     },
     {
-      "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
-      "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
+      "title": "伊朗再遭军事打击 驻伊使馆提醒在伊中国公民加强安全防范",
+      "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758821.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -186,8 +166,8 @@
       ]
     },
     {
-      "title": "习言道｜2027，一起出发",
-      "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
+      "title": "伊朗首都德黑兰传出爆炸声",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215441.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -196,8 +176,8 @@
       ]
     },
     {
-      "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
+      "title": "特朗普宣布对伊朗发动新一轮打击",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -206,8 +186,8 @@
       ]
     },
     {
-      "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
+      "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -216,8 +196,8 @@
       ]
     },
     {
-      "title": "四十载灯火映长安 西安城墙新春灯会启幕",
-      "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml",
+      "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758817.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -226,8 +206,8 @@
       ]
     },
     {
-      "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
-      "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
+      "title": "美以袭击伊朗马什哈德造成2人死亡",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758816.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
@@ -236,8 +216,28 @@
       ]
     },
     {
-      "title": "足迹·2026",
-      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
+      "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "美媒：美以对伊朗军事打击将持续数天",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
+      "source": "中国新闻网",
+      "cat": "hot",
+      "score": 0,
+      "exams": [
+        "申论素材"
+      ]
+    },
+    {
+      "title": "伊拉克首都巴格达传出爆炸声",
+      "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml",
       "source": "中国新闻网",
       "cat": "hot",
       "score": 0,
